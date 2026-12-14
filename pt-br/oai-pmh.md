@@ -20,7 +20,7 @@ Cada pedido ao endpoint usa um verbo, passado no parâmetro `verb`:
 |-------|---------------|
 | `?verb=Identify` | Informações sobre o repositório |
 | `?verb=ListMetadataFormats` | Os formatos de metadados disponíveis |
-| `?verb=ListSets` | Os conjuntos (sets), que correspondem às coleções |
+| `?verb=ListSets` | Os conjuntos (sets) em que os registros estão agrupados |
 | `?verb=ListRecords` | Os registros (itens) com seus metadados |
 | `?verb=GetRecord` | Um registro específico |
 
@@ -30,4 +30,4 @@ Exemplo: `https://seusite.org/wp-json/tainacan/v2/oai/?verb=Identify`
 
 Os registros são entregues no formato `oai_dc` (Dublin Core simples), seguindo o **mapeamento para Dublin Core** configurado em cada coleção. Por isso, para que os metadados saiam corretamente, mapeie os metadados da coleção para o Dublin Core nas configurações dos [metadados](/pt-br/metadata.md).
 
-> Nota: Apenas itens e coleções públicos ficam disponíveis pelo protocolo.
+> Nota: Antes de informar o endereço a um agregador, abra `?verb=ListRecords&metadataPrefix=oai_dc` no navegador para conferir quais itens e metadados estão sendo expostos.
