@@ -1,0 +1,46 @@
+# Conhecendo o Painel Administrativo
+
+A versão 1.0 do Tainacan trouxe uma interface administrativa nova. Esta página apresenta as partes do painel e como navegar por ele. Para personalizar o que cada função de usuário vê, consulte [Aparência do Admin](/pt-br/admin-appearance.md).
+
+Para abrir o painel, acesse o painel de controle do WordPress e clique em “Tainacan”, na barra lateral esquerda.
+
+## Painel inicial (Dashboard)
+
+A tela inicial do Tainacan é formada por **cartões**:
+
+- Um cartão do **repositório**, com atalhos para as áreas gerais;
+- Um cartão para **cada coleção**, com atalhos para os itens, metadados, filtros e configurações dela;
+- Um cartão com **conteúdos de apoio**, com links para esta Wiki e para o fórum da comunidade;
+- Um cartão com as **notícias de lançamento** do Tainacan.
+
+Os cartões podem ser recolhidos e reordenados, e a arrumação fica salva para cada usuário. Para esconder um cartão, use “Opções de tela”, no canto superior direito, e desmarque o cartão. Desenvolvedores podem acrescentar cartões próprios.
+
+## Menu lateral
+
+Todo o Tainacan é acessado por um menu lateral único, organizado em seções:
+
+- **Coleções**: a lista de coleções, a lista de todos os itens e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, metadados, filtros, atividades, relatórios e configurações);
+- **Repositório**: os metadados, filtros e taxonomias do repositório, as atividades, os **[Processos](/pt-br/activities.md#processos-em-segundo-plano)** (importações, exportações e outras tarefas em segundo plano), os importadores, os exportadores e os [Relatórios](/pt-br/reports.md);
+- **Outros**: a [Página de Configurações](/pt-br/settings-page.md), a configuração de [Aparência do Admin](/pt-br/admin-appearance.md) por função de usuário, as Ferramentas de gerenciamento e o Diagnóstico do sistema.
+
+O menu pode ser recolhido; nesse caso, os submenus abrem como painéis flutuantes ao clicar. No modo de tela cheia, o menu mostra também um link de volta para o painel do WordPress e um link para o site público.
+
+> Nota: Cada usuário pode esconder a navegação do WordPress e ficar só com a do Tainacan. A opção fica em “Opções de tela”, na parte de integração com o painel do WordPress.
+
+## Meus itens
+
+O link **“Meus itens”**, no nível do repositório e de cada coleção, mostra apenas os itens criados pelo usuário atual, com os filtros e as abas de status disponíveis. Funções de usuário podem ser configuradas para esconder o botão “Todos os itens”; nesse caso, ao terminar de editar um item, o usuário volta para “Meus itens”.
+
+## Links para o site público
+
+Em várias telas, no canto superior direito da área branca, há **links de acesso externo**, que abrem a versão pública do conteúdo que está sendo visto (a coleção, o item, o termo etc.).
+
+## Listas, ordenação e status
+
+- As listas têm um único botão de **ordenação**, que abre uma janela para escolher o metadado e a direção da ordem;
+- Os formulários de itens, coleções e taxonomias têm um seletor de **status** que explica brevemente o que significa cada um (veja [Itens](/pt-br/items.md));
+- As janelas de confirmação de exclusão dizem o nome do que será removido.
+
+## Paleta de comandos
+
+A partir da versão 1.0.2, com o WordPress 6.9 ou superior, é possível navegar pelo teclado: em qualquer tela do painel do WordPress, pressione `Ctrl` + `K` (ou `Cmd` + `K` no Mac), digite o nome de uma tela do Tainacan e pressione Enter para ir até ela.

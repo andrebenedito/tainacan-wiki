@@ -11,6 +11,7 @@
   - [Hospedagem](pt-br/hosting.md 'Opções de Hospedagem do Plugin Tainacan - Tainacan Wiki')
   - [Tainacan CLI](pt-br/tainacan-cli.md.md 'Tainacan WP-CLI')
 - Usando o Tainacan
+  - [Conhecendo o Painel](pt-br/admin-panel.md 'Conheça o painel administrativo do Tainacan - Tainacan Wiki')
   - [Coleções](pt-br/collections.md 'O que são e como gerenciar Coleções no Tainacan - Tainacan Wiki')
   - [Itens](pt-br/items.md 'O que são e como gerenciar Itens no Tainacan  - Tainacan Wiki')
   - [Metadados](pt-br/metadata.md 'O que são e como gerenciar Metadados no Tainacan  - Tainacan Wiki')
