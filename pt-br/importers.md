@@ -69,6 +69,10 @@ e. **“special_comment_status”**: permite que o usuário informe se os “ite
 
 ○ **“closed”** (fechado para comentários).
 
+f. **“special_item_author”** (a partir da versão 0.21.12): informa o autor do “item”, pelo nome de usuário (login) do WordPress;
+
+g. **“special_item_slug”** (a partir da versão 0.21.12): informa o slug do “item”, a parte do endereço (URL) que o identifica. Se o valor já existir, o Tainacan acrescenta “-2”, “-3” e assim por diante.
+
 > **Nota**: Se nas configurações da “coleção” não estiver habilitada a função “Permitir comentários”, não será possível um usuário fazer comentários num “item”, por mais que ele tenha sido importado utilizando o valor “open” para esta coluna especial.
 
 **Exemplo**:
@@ -101,6 +105,8 @@ Um arquivo, Uma imagem, Um áudio, file:http://example.com/image.jpg | file:http
 Um vídeo do youtube, Um objeto externo, url:http://youtube.com/?w=123456
 Um texto,text:This is a sample text
 ```
+
+> **Nota**: A partir da versão 0.21.12, links diretos de arquivos do Google Drive também são aceitos como URL. O arquivo precisa estar compartilhado para qualquer pessoa com o link.
 
 Os valores para “special_attachments” são apenas uma lista de arquivos. Se você deseja adicionar muitos anexos, use o caractere separador que você definiu na opção de “separador de células multivaloradas” do seu arquivo “.csv”. Nos dois casos, você pode apontar um arquivo usando uma “URL”, ou apenas o nome do arquivo. Para apontar o nome do arquivo, você deve configurar essa opção para o Tainacan localizar os arquivos no seu servidor. Você pode enviar eles diretamente (via FTP, por exemplo) e o Tainacan irá adicioná-los aos seus “itens”.
 
@@ -242,6 +248,8 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
    ![Acesse o painel de controle](_assets\images\Importador_Parametros_Importacao.png)
 
 9. Clique em “Próximo”;
+
+   > Nota: A partir da versão 1.4, o arquivo “.csv” enviado é apagado do servidor automaticamente quando o processo de importação termina ou falha.
 
    ![Acesse o painel de controle](_assets\images\Importador_CSV_Proximo.png)
 

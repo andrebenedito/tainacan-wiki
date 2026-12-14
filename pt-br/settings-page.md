@@ -17,18 +17,31 @@ Esta seção contém opções que podem impactar o tempo de resposta e performan
 - **Padrão**: 96 itens
 - **Impacto**: Números maiores devem ser evitados pois impactam o tempo de carregamento do servidor
 - **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_API_MAX_ITEMS_PER_PAGE`
+- **Itens por página da coleção**: A partir da versão 1.2, cada coleção pode definir, nas suas configurações, quantos itens são mostrados por página (padrão 12), até o limite definido aqui.
 
 **Conteúdo PDF**
 - **Descrição**: Quando habilitado, o Tainacan tentará indexar conteúdo textual de arquivos PDF nos resultados de busca. A indexação acontece quando o item é atualizado e depende de certas configurações do servidor para funcionar bem. Para saber mais sobre indexação de PDF, consulte [esta página](pt-br/indexing-pdf.md).
 - **Padrão**: Desabilitado
 - **Impacto**: Aumenta a precisão da busca mas também a carga do servidor
-- **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_INDEX_PDF_CONTENT`
+- **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_INDEX_PDF_CONTENT`. A partir da versão 1.2, o texto extraído pode ser corrigido e extraído de novo no formulário do item; veja [Inserir e editar arquivos](pt-br/inserir-e-editar-arquivos.md).
 
 **Campos para busca textual**
 - **Descrição**: Habilita busca em todos os campos de metadados. Ao usar o campo de busca textual que existe nas listas de itens, procuramos em todos os metadados textuais que o item pode ter. Isso estende o comportamento padrão do WordPress e assim custa em termos de performance. Desabilitar fará com que a busca textual procure apenas nos campos principais de título e descrição.
 - **Padrão**: Habilitado
 - **Impacto**: Se desabilitado, apenas título e descrição serão considerados, o que pode melhorar a performance da busca
 - **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_DISABLE_DEFAULT_SEARCH_ENGINE`
+
+**Buscar cada palavra separadamente por padrão** (a partir da versão 1.3)
+- **Descrição**: Por padrão, a busca textual procura a frase inteira digitada. Com esta opção, ela considera cada palavra separadamente e mostra itens que tenham qualquer uma delas. Termos entre aspas continuam sendo buscados como frase exata. Veja [Busca e Busca Avançada](pt-br/search.md).
+- **Padrão**: Desabilitado
+- **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_SEARCH_EACH_WORD_BY_DEFAULT`
+
+**Ordenar resultados da busca textual por relevância** (a partir da versão 1.5)
+- **Descrição**: Enquanto houver um termo no campo de busca e nenhuma outra ordenação tiver sido escolhida, os resultados aparecem por relevância: primeiro os que têm a frase no título, depois todas as palavras no título, qualquer palavra no título, a frase na descrição e, por fim, os demais.
+- **Padrão**: Habilitado
+
+**Evitar o pré-carregamento de vídeos** (a partir da versão 1.4)
+- **Descrição**: Impede que os vídeos das páginas de itens comecem a ser baixados antes de o visitante clicar para assistir, economizando banda do servidor.
 
 **Valores dinâmicos dos filtros**
 - **Descrição**: Sempre que um filtro é aplicado na busca facetada, você notará que outros filtros são recarregados e suas facetas (opções) são reduzidas. Este comportamento ajuda a refinar a busca mas pode desacelerar os resultados. Desabilite para manter todas as opções de filtro disponíveis, mesmo que selecioná-las possa resultar em buscas vazias.
@@ -108,6 +121,15 @@ Esta seção contém opções que serão usadas como padrão para listas de iten
 - **Opções**:
   - Crescente
   - Decrescente
+
+## Outras seções adicionadas depois da versão 1.0
+
+A Página de Configurações ganhou novas opções a cada versão. A partir da versão 1.4.1, ela tem um **sumário** no topo, que leva direto a cada seção. Entre as opções acrescentadas estão:
+
+- **Listas de itens do repositório e de termos** (a partir da versão 1.4): definem se as páginas dessas listas exibem título, descrição e miniatura;
+- **Campos de entrada**: a opção “Permitir texto formatado nos campos de texto” (a partir da versão 1.5), que habilita negrito, itálico, listas e links na Descrição e nos metadados de Área de Texto (veja [Metadados](pt-br/metadata.md)); e a faixa de anos oferecida no seletor de datas (a partir da versão 1.4.1);
+- **Blocos do Tainacan** (a partir da versão 1.1): permite desativar blocos e variações de blocos que não são usados, o que deixa o editor mais leve e a lista de blocos mais simples (veja [Blocos Gutenberg](pt-br/gutenberg-blocks.md));
+- **Links de itens sem parâmetros de consulta** (a partir da versão 1.0.1): faz os links para os itens, nas listas, não levarem os parâmetros da busca atual no endereço.
 
 ## 4. Formulários de Submissão de Itens com reCAPTCHA
 
