@@ -71,6 +71,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    > Nota: Se a “coleção” estiver configurada para exigir documento (a partir da versão 1.5), o “item” pode ser salvo como “rascunho” sem documento, mas só pode ser publicado com um arquivo, texto ou URL de fato preenchido. Escolher apenas o tipo de documento não basta. Consulte Coleções para saber mais.
 
+   > Nota: A partir da versão 1.5.2, também é possível arrastar um arquivo do computador e soltá-lo sobre a área do documento, vazia ou já preenchida. Enquanto o arquivo está sobre a área, aparece o aviso “Solte o arquivo aqui para defini-lo como documento do item.”, e uma barra mostra o andamento do envio. Se o “item” já tiver documento, o Tainacan pergunta antes de substituí-lo, e o arquivo anterior continua nos anexos. Se você soltar vários arquivos, só o primeiro vira documento. Esse recurso só aparece quando o tipo de documento “Arquivo” está habilitado na “coleção”.
+
 6. Defina uma miniatura para o “item”
 
    > Nota: Documentos principais nos formatos “PDF”, “imagens”, “vídeos”, “URL”, geram sua própria miniatura automaticamente.
