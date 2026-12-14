@@ -21,7 +21,7 @@ Para cada *“coleção”* é possível escolher quais de seus *“metadados”
   - **“Possui miniatura”**: É possível filtrar pelos *“itens”* que possuem ou não miniatura. 
 
 * Os valores preenchidos no *“metadado”* de cada *“item”* aparecerão como opção para seleção em cada *“filtro”*, de acordo com suas configurações de “*tipo de metadado”* configurado; 
-* Atualmente o Tainacan tem **nove tipos de metadados** por padrão, mas novos conjuntos podem ser desenvolvidos de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais. 
+* Atualmente o Tainacan tem **dez tipos de metadados** por padrão, mas novos conjuntos podem ser desenvolvidos de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais. 
 
 ## Tipos de Filtros
 
@@ -96,6 +96,14 @@ Cada *“tipo de metadado”* oferece diferentes *“tipos de filtros”* para c
 > Nota: O *“metadado composto”* não possui um filtro próprio. Apenas os *“metadados filhos”* podem ter filtros configurados. Na *“seção de filtros”*, na lista de metadados disponíveis, eles podem ser identificados com a marcação *“filho de composto”*.
 
 
+
+### Filtro de Interseção
+
+A partir da versão 0.21.7, o filtro de **Interseção** usa dois metadados ao mesmo tempo, um de início e um de fim, para encontrar os itens em que um valor escolhido cai entre os dois. Por exemplo: com os metadados “Data de abertura” e “Data de encerramento” de exposições, o visitante escolhe uma data e vê as exposições que estavam abertas naquele dia.
+
+- Ao criar o filtro, escolha primeiro o metadado de início e, depois, nas opções do filtro, o metadado de fim;
+- Os dois metadados precisam ser do mesmo tipo (duas datas ou dois números, por exemplo);
+- Os operadores de comparação também são definidos nas opções do filtro.
 
 ## Configurar Filtros
 
