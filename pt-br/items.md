@@ -109,7 +109,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Permitir_Comentarios.png)
 
-   > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Data da publicação” (o rótulo pode ser alterado nas configurações da coleção), com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma dessas opções em “Opções do formulário de edição de item”, nas configurações da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
+   > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Data da publicação” (o rótulo pode ser alterado nas configurações da coleção), com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma das opções “Permitir mudar o slug do item”, “Permitir mudar o autor do item” ou “Permitir habilitar comentários nos itens”, em “Opções do formulário de edição de item”, nas configurações da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
 
 9. Preencha os campos disponíveis na seção de metadados:
 

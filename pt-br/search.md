@@ -29,7 +29,7 @@ Esse comportamento vem ativado e pode ser desligado em Configurações → Busca
 
 ### Busca no conteúdo dos documentos
 
-Quando a opção de indexar o conteúdo de PDFs está ativa nas Configurações, o texto extraído dos documentos PDF também entra na busca textual. Veja [Indexação de PDF](/pt-br/indexing-pdf.md).
+Quando a opção “Extração de conteúdo PDF” está ativa nas Configurações, o texto extraído dos documentos PDF também entra na busca textual. Veja [Indexação de PDF](/pt-br/indexing-pdf.md).
 
 ## Busca avançada
 

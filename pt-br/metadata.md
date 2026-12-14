@@ -135,11 +135,11 @@ Para _“metadados”_ de textos curtos e livres. Não permite a inserção de p
 
 ![Acesse o painel de controle](_assets\images\066.png)
 
-### Área de Texto
+### Texto longo
 
 Para _“metadados”_ de textos livres, mais longos. Permite a inserção de parágrafos;
 
-> Nota: A partir da versão 1.5, é possível usar texto formatado (negrito, itálico, listas e links). Para isso, ative “Permitir texto formatado em entradas de texto” nas Configurações do Tainacan (seção “Campos de entrada”) e marque “Usar editor de texto formatado” no próprio _“metadado”_. O mesmo vale para o _“metadado”_ Descrição. No formulário público do bloco de Submissão de Itens, o campo continua sem formatação.
+> Nota: A partir da versão 1.5, é possível usar texto formatado (negrito, itálico, listas e links). Para isso, ative “Permitir texto formatado em entradas de texto” nas Configurações do Tainacan (seção “Campos de entrada”) e marque “Usar editor de texto formatado” no próprio _“metadado”_. O mesmo vale para a descrição principal do _“item”_. No formulário público do bloco de Submissão de Itens, o campo continua sem formatação.
 
 ![Acesse o painel de controle](_assets\images\067.png)
 
@@ -159,9 +159,9 @@ Para _“metadados”_ que contenham apenas números. Este tipo de _“metadado�
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/_hRrB6wVY7k" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-### Lista de seleção
+### Seleção
 
-Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Diferentemente da _“taxonomia”_, os termos não viram link na página do _“item”_ e não possuem uma página própria. A partir da versão 1.3, este tipo passou a se chamar apenas “Seleção”;
+Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Diferentemente da _“taxonomia”_, os termos não viram link na página do _“item”_ e não possuem uma página própria. Até a versão 1.2, este tipo se chamava “Lista de seleção”;
 
 ​■**Configurações adicionais**:
 
@@ -301,7 +301,7 @@ No formulário do _“item”_, cada _“metadado”_ de _“GeoCoordenada”_ e
 
 Na página pública do _“item”_, os valores aparecem em um mapa com marcadores. Nas listas do painel administrativo, aparecem apenas as coordenadas. Para usar o modo de visualização _“Mapa”_, o _“metadado”_ precisa estar ativo e, de preferência, configurado como “Exibir por padrão” na listagem.
 
-Atualmente o Tainacan tem dez tipos de _“metadados por padrão”_, mas novos conjuntos[ ](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type)[podem ser desenvolvidos](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type) de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais.
+Na versão 1.5, o Tainacan oferece onze tipos de _“metadados”_: Texto simples, Texto longo, Data, Numérico, Seleção, Relacionamento, Taxonomia, Composto, Usuário, GeoCoordenada e URL. Novos tipos[ ](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type)[podem ser desenvolvidos](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type) de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais.
 
 ## Editar Metadados
 

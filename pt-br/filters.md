@@ -21,7 +21,7 @@ Para cada *“coleção”* é possível escolher quais de seus *“metadados”
   - **“Possui miniatura”**: É possível filtrar pelos *“itens”* que possuem ou não miniatura. 
 
 * Os valores preenchidos no *“metadado”* de cada *“item”* aparecerão como opção para seleção em cada *“filtro”*, de acordo com suas configurações de “*tipo de metadado”* configurado; 
-* Atualmente o Tainacan tem **dez tipos de metadados** por padrão, mas novos conjuntos podem ser desenvolvidos de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais. 
+* Na versão 1.5, o Tainacan tem **onze tipos de metadados** por padrão, mas novos conjuntos podem ser desenvolvidos de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais. 
 
 ## Tipos de Filtros
 

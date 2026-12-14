@@ -4,9 +4,9 @@ A versão 1.0 do Tainacan trouxe uma interface administrativa nova. Esta página
 
 Para abrir o painel, acesse o painel de controle do WordPress e clique em “Tainacan”, na barra lateral esquerda.
 
-## Página Inicial
+## Início
 
-A tela inicial do Tainacan (a “Página Inicial”, ou Dashboard) é formada por **cartões**:
+A tela inicial do Tainacan (o link “Início” do menu, também chamada de painel ou Dashboard) é formada por **cartões**:
 
 - Um cartão do **repositório**, com atalhos para as áreas gerais;
 - Um cartão para **cada coleção**, com atalhos para os itens, metadados, filtros e configurações dela;
@@ -19,9 +19,10 @@ Os cartões podem ser recolhidos e reordenados, e a arrumação fica salva para 
 
 Todo o Tainacan é acessado por um menu lateral único, organizado em seções:
 
-- **Coleções**: a “Lista de coleções”, “Todos os itens” e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, metadados, filtros, atividades, relatórios e configurações);
-- **Repositório**: os metadados, filtros e taxonomias do repositório, as atividades, os **[Processos](/pt-br/activities.md#processos-em-segundo-plano)** (importações, exportações e outras tarefas em segundo plano), os importadores, os exportadores e os [Relatórios](/pt-br/reports.md);
-- **Outros**: a [Página de Configurações](/pt-br/settings-page.md), a configuração de [Aparência do Admin](/pt-br/admin-appearance.md) por função de usuário, as “Ferramentas de manutenção” e o “Diagnóstico do Sistema”.
+- **Início**: a tela inicial, descrita acima;
+- **Coleções**: “Lista de coleções”, “Todos os itens” e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, metadados, filtros, atividades, relatórios e configurações);
+- **Repositório**: “Metadados”, “Filtros”, “Taxonomias”, “Atividades”, **“[Processos](/pt-br/activities.md#processos-em-segundo-plano)”** (importações, exportações e outras tarefas em segundo plano), “[Relatórios](/pt-br/reports.md)”, “Importadores” e “Exportadores”;
+- **Outros**: “[Configurações](/pt-br/settings-page.md)”, “Funções de usuário” (onde também fica a [Aparência do Admin](/pt-br/admin-appearance.md) de cada função), “Diagnóstico do Sistema” e “Ferramentas de manutenção”.
 
 O menu pode ser recolhido; nesse caso, os submenus abrem como painéis flutuantes ao clicar. No modo de tela cheia, o menu mostra também um link de volta para o painel do WordPress e um link para o site público.
 

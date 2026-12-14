@@ -24,11 +24,11 @@ Temas e plugins podem registrar outros modos. O plugin [Modos de Visualização 
 No painel administrativo, todos os modos estão disponíveis. Para as páginas públicas:
 
 1. Acesse as configurações da coleção;
-2. Em “Modos de visualização ativados”, marque os modos que o visitante poderá usar;
-3. Em “Modo de visualização padrão”, escolha o modo que abre primeiro;
+2. Em “Opções da lista de itens”, no campo “Modos de visualização dos itens na lista pública”, marque em “Modos de visualização ativados” os modos que o visitante poderá usar;
+3. Escolha o modo marcado como “Padrão”, que abre primeiro;
 4. Salve.
 
-Para as listas do repositório e de termos, os modos padrão são definidos na [Página de Configurações](/pt-br/settings-page.md), na seção “Opções Padrão de Lista de Itens do Tema”.
+Para as listas do repositório e de termos, os modos padrão são definidos na [Página de Configurações](/pt-br/settings-page.md), na seção “Opções padrão da lista de itens no tema”.
 
 ## Modo Mapa
 
