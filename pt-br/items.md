@@ -83,9 +83,9 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 7. Determine o status do item:
 
-   > Nota: A partir da versão 0.21.12, o seletor de status fica no canto superior direito do formulário, acima do documento, e explica brevemente o que significa cada status.
+   > Nota: A partir da versão 0.21.12, o seletor de status fica no canto superior direito do formulário, acima do documento, e explica brevemente o que significa cada status. Em um “item” novo, o seletor mostra “Rascunho automático” e fica bloqueado: o status é escolhido na janela “Tudo pronto para criar este item?”, que abre ao clicar em “Criar item” (veja o passo 10). Depois de criado, o status pode ser trocado nesse seletor.
 
-   ● **“Público”**: O “item” poderá ser visualizado por todos;
+   ● **“Publicado”**: O “item” poderá ser visualizado por todos;
 
    > ○ Nota: O controle de visibilidade do “item” para o público externo é definido pelo “status da coleção”. 
 
@@ -128,13 +128,11 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 10. Para concluir a “criação do item”, escolha entre as opções abaixo:
 
-    > Nota: A partir da versão 0.21.12, o status é escolhido no seletor do topo do formulário (veja o passo 7), e o menu de opções do rodapé deu lugar ao botão “Concluir”, que fecha o formulário. As opções abaixo descrevem a interface anterior.
-
-    ● **“Publicar”**: O “item” será publicado na “coleção”;
-
-    ● **“Salvar como rascunho”**: O “item” adicionado ficará disponível apenas na seção “Rascunho” da “coleção”;
+    ● **“Criar item”**: Abre a janela “Tudo pronto para criar este item?”, onde você escolhe o status (“Publicado”, “Privado”, “Pendente” ou “Rascunho”) e confirma em “Criar item”. Lembre-se de que a visibilidade do “item” também é restringida pelo status da “coleção”;
 
     ● **“Descartar”**: A criação do “item” é interrompida, e os campos preenchidos não serão salvos.
+
+    > Nota: Até a versão 0.21.11, o rodapé tinha as opções “Publicar” e “Salvar como rascunho”, que aparecem na imagem abaixo. A partir da versão 0.21.12, o status é escolhido na janela de confirmação e, depois, no seletor do topo do formulário (veja o passo 7).
 
     ![Acesse o painel de controle](\_assets\images\Criar_Itens_Descastar_Rascunho_Salvar.png)
 
@@ -164,13 +162,13 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle](\_assets\images\Editar_Itens_Selecionar_Lapis.png)
 
-5. Para concluir a edição do "item", escolha entre as opções abaixo:
+5. Para concluir a edição do "item", escolha entre as opções do rodapé:
 
-   ● **“Atualizar”**: As alterações no “item” serão salvas;
+   ● **“Concluir”**: As alterações no “item” são salvas e o formulário é fechado;
 
-   ● **“Enviar para a lixeira”**: O “item” será enviado para a lixeira;
+   ● **“Enviar para lixeira”**: O “item” será enviado para a lixeira.
 
-   ● **“Voltar para rascunho”**: O “item” será transformado em “Rascunho”.
+   > Nota: Para mudar o status do “item” (por exemplo, voltar para “Rascunho”), use o seletor de status no canto superior direito do formulário. Até a versão 0.21.11, o rodapé tinha as opções “Atualizar”, “Enviar para a lixeira” e “Voltar para rascunho”, que aparecem na imagem abaixo.
 
    ![Acesse o painel de controle](\_assets\images\Editar_itens_lixeira_rascunho_atualizar.png)
 

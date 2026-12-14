@@ -29,71 +29,67 @@ Cada *“tipo de metadado”* oferece diferentes *“tipos de filtros”* para c
 
 ### Filtros disponíveis para cada Tipo de Metadado
 
-#### "Texto":
+Os nomes abaixo são os que aparecem na janela “Tipos de Filtro disponíveis” (versão 1.5).
 
-● Lista de Seleção (selectbox);
+#### "Texto simples", "Texto longo", "Seleção" e "URL":
 
-● AutoCompletar (autocomplete);
+● Lista de seleção;
 
-● Inserção de Termo (taginput);
+● Autocompletar;
 
-● Caixas de Seleção Múltipla (checkbox).
+● Entrada de Etiquetas;
 
-#### "Texto Longo":
-
-● Lista de Seleção (selectbox);
-
-● AutoCompletar (autocomplete);
-
-● Inserção de Termo (taginput);
-
-● Caixas de Seleção Múltipla (checkbox).
+● Lista de marcações.
 
 #### "Numérico":
 
-● Intervalo Numérico (Custom_Interval);
-
 ● Numérico;
 
-● Lista de Intervalos Numéricos.
+● Intervalo Numérico;
+
+● Lista de Intervalos Numéricos;
+
+● Intersecção numérica.
 
 #### "Data":
 
-● Intervalo de Datas (Custom_Interval);
+● Data;
 
-● Data
+● Intervalo de Data;
 
-#### "Lista de Seleção":
+● Intersecção de datas.
 
-● Lista de Seleção (selectbox);
+#### "Taxonomia":
 
-● AutoCompletar (autocomplete);
+● Lista de seleção;
 
-● Inserção de Termo (taginput);
+● Entrada de etiquetas de taxonomia;
 
-● Caixas de Seleção Múltipla (checkbox).
-
-#### "Taxonomias":
-
-● Inserção de Termo (taginput);
-
-● Caixas de Seleção Múltipla (checkbox).. 
+● Lista de Caixas de Seleção da Taxonomia.
 
 #### "Relacionamento":
 
-● AutoCompletar (autocomplete);
+● Autocompletar;
 
-● Inserção de Termo (taginput);
+● Entrada de Etiquetas;
 
-● Seleção Múltipla (checkbox).
+● Lista de marcações.
 
 #### "Usuário":
 
-● Inserção de Termo (taginput). 
+● Entrada de Etiquetas.
+
+#### Metadados de controle ("Tipo de documento", "Possui miniatura" e outros):
+
+● Autocompletar;
+
+● Entrada de Etiquetas;
+
+● Lista de marcações.
 
 > Nota: Ao selecionar um *“tipo de filtro”* para a criação, será exibida uma tela de exemplo para ilustração das características de cada tipo de entrada de valores do *“filtro”*. 
 >
-> Nota: O *“metadado composto”* não possui um filtro próprio. Apenas os *“metadados filhos”* podem ter filtros configurados. Na *“seção de filtros”*, na lista de metadados disponíveis, eles podem ser identificados com a marcação *“filho de composto”*.
+> Nota: Os *“metadados”* dos tipos *“GeoCoordenada”* e *“Composto”* não possuem filtro próprio. No *“metadado composto”*, apenas os *“metadados filhos”* podem ter filtros configurados. Na *“seção de filtros”*, na lista de metadados disponíveis, eles podem ser identificados com a marcação *“filho de composto”*.
 
 
 
@@ -180,10 +176,12 @@ Não existe diferença no processo de criação de *“filtros no nível reposit
 
 Além do nome, da descrição e do status, cada *“filtro”* tem opções que mudam como ele aparece para o visitante:
 
-- **Descrição** (a partir da versão 0.21.7): o texto da descrição é exibido ao passar o mouse sobre um botão de ajuda ou logo abaixo do nome do *“filtro”*;
+- **Descrição** (a partir da versão 0.21.7): o texto da descrição é exibido ao passar o mouse sobre um botão de ajuda ou, com a opção “Descrição abaixo do nome” marcada, logo abaixo do nome do *“filtro”*;
 - **Placeholder** (a partir da versão 0.21.7): texto de exemplo para *“filtros”* que têm campo de digitação;
+- **Exibir em listas de itens nível repositório**: com esta opção marcada, o *“filtro”* aparece também nas listas de itens nível repositório, como a lista de todos os itens e a lista de itens de um termo;
 - **Exibição inicial** (a partir da versão 1.3): “Padrão” mostra o *“filtro”* aberto; “Recolhido” mostra o *“filtro”* fechado até o visitante abrir (substitui a antiga opção de começar recolhido); “Escondido” tira o *“filtro”* da barra lateral até o visitante adicioná-lo. Quando há algum *“filtro”* oculto, aparece o botão **“Adicionar filtros”** no fim da lista de filtros;
-- **Máximo de tentativas “Exibir mais”** (a partir da versão 1.3), nos *“filtros”* de caixas de seleção: com `0`, aparece apenas o botão “Ver todos”, que abre uma janela com todas as opções; com um número maior que zero, o botão “Exibir mais” carrega mais opções na própria lista até esse limite, e depois aparece “Ver todos”.
+- **Máximo de opções exibidas** (4, 8 ou 12), nos *“filtros”* que listam opções, como a “Lista de marcações”: quantas opções são carregadas de início (o padrão é 4);
+- **Máximo de tentativas “Ver mais”** (a partir da versão 1.3), nos mesmos *“filtros”*: com `0`, aparece apenas o botão “Ver todos”, que abre uma janela com todas as opções; com um número maior que zero, o botão “Exibir mais” carrega mais opções na própria lista até esse limite, e depois aparece “Ver todos”.
 
 > Nota: Nos *“filtros”* de metadados de controle (Coleção, Tipo de documento, Possui miniatura etc.), a busca dentro do *“filtro”* procura pelos rótulos exibidos, e não pelos valores internos (a partir da versão 1.3).
 
