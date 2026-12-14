@@ -39,8 +39,8 @@ Como mencionado anteriormente, diferentemente dos metadados, a seção só exist
 A partir da versão 0.20, uma seção pode ser exibida apenas quando um metadado de outra seção recebe determinado valor. Por exemplo: uma seção "Dados da restauração" que só aparece quando o metadado "Passou por restauração?" estiver preenchido com "Sim".
 
 1. Em uma seção, crie o metadado que servirá de condição, por exemplo do tipo Seleção, com as opções "Sim" e "Não";
-2. Edite a outra seção, a que deve aparecer sob condição, e habilite a opção de seção condicional;
-3. Escolha o metadado que servirá de condição e o valor (ou valores) que fazem a seção aparecer;
+2. Edite a outra seção, a que deve aparecer sob condição, e configure as “Regras da seção condicional”: escolha o metadado que servirá de condição e o valor (ou valores) que fazem a seção aparecer;
+3. Lembre que metadados dentro de uma seção condicional não podem ser obrigatórios;
 4. Salve a seção.
 
 No formulário de edição do item, a seção condicional fica desabilitada até que a condição seja atendida. Na página pública do item, ela não é exibida enquanto a condição não for atendida.

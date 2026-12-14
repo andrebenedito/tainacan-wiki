@@ -95,7 +95,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    > Nota: Ao contrário do “rascunho”, um “item” pendente só pode ser salvo com todos os metadados obrigatórios preenchidos.
 
-   > Nota: Usuários que podem editar itens, mas não podem publicá-los, conseguem salvar seus próprios “itens” como “rascunho” ou “pendente”. Para publicar, é preciso a permissão de publicar itens. Para editar ou remover “itens” privados, há permissões próprias, separadas da permissão de editar itens de outras pessoas. Consulte Permissões de Usuários para saber mais.
+   > Nota: Usuários que podem editar itens, mas não podem publicá-los, conseguem salvar seus próprios “itens” como “rascunho” ou “pendente”. Para publicar, é preciso a permissão “Publicar itens”. Para editar ou excluir “itens” privados, há as permissões próprias “Editar itens privados” e “Excluir itens privados”, separadas da permissão de editar itens de outras pessoas. Consulte Permissões de Usuários para saber mais.
 
    > Nota: Na lista de “itens” da “coleção”, os “itens” pendentes aparecem na aba “Pendente”.
 
@@ -109,7 +109,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Permitir_Comentarios.png)
 
-   > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Dados de publicação”, com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma dessas opções nas configurações do formulário de edição de itens da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
+   > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Data da publicação” (o rótulo pode ser alterado nas configurações da coleção), com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma dessas opções em “Opções do formulário de edição de item”, nas configurações da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
 
 9. Preencha os campos disponíveis na seção de metadados:
 
@@ -127,6 +127,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
    </iframe>
 
 10. Para concluir a “criação do item”, escolha entre as opções abaixo:
+
+    > Nota: A partir da versão 0.21.12, o status é escolhido no seletor do topo do formulário (veja o passo 7), e o menu de opções do rodapé deu lugar ao botão “Concluir”, que fecha o formulário. As opções abaixo descrevem a interface anterior.
 
     ● **“Publicar”**: O “item” será publicado na “coleção”;
 

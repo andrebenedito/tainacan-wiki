@@ -139,7 +139,7 @@ Para _“metadados”_ de textos curtos e livres. Não permite a inserção de p
 
 Para _“metadados”_ de textos livres, mais longos. Permite a inserção de parágrafos;
 
-> Nota: A partir da versão 1.5, é possível usar texto formatado (negrito, itálico, listas e links). Para isso, ative “Permitir texto formatado nos campos de texto” nas Configurações do Tainacan (seção de campos de entrada) e marque “Usar editor de texto formatado” no próprio _“metadado”_. O mesmo vale para o _“metadado”_ Descrição. No formulário público do bloco de Submissão de Itens, o campo continua sem formatação.
+> Nota: A partir da versão 1.5, é possível usar texto formatado (negrito, itálico, listas e links). Para isso, ative “Permitir texto formatado em entradas de texto” nas Configurações do Tainacan (seção “Campos de entrada”) e marque “Usar editor de texto formatado” no próprio _“metadado”_. O mesmo vale para o _“metadado”_ Descrição. No formulário público do bloco de Submissão de Itens, o campo continua sem formatação.
 
 ![Acesse o painel de controle](_assets\images\067.png)
 
@@ -167,7 +167,7 @@ Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Di
 
 ​Os termos são adicionados no campo _“Opções”_. Para adicionar mais valores, basta escrever o termo e clicar no \*“Enter”**\*;**
 
-​“Tipo de entrada” (a partir da versão 1.3): define como as opções aparecem no preenchimento. “Caixa de seleção” (lista suspensa, o padrão); “Rádio / Checkbox”, com botões de rádio quando o _“metadado”_ aceita um valor e caixas de marcação quando aceita vários; ou “Botões de seleção”, com as opções exibidas como botões;
+​“Tipo de entrada” (a partir da versão 1.3): define como as opções aparecem no preenchimento. “Lista de seleção” (lista suspensa, o padrão); botões de rádio quando o _“metadado”_ aceita um valor, ou caixas de seleção quando aceita vários; ou “Botões de seleção”, com as opções exibidas como botões;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/-UoNKi7KfBw" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
@@ -231,7 +231,7 @@ _“Metadados de Relacionamento”_ permitem fazer a conexão entre itens de uma
 
 3.Habilite _“permitir itens repetidos”_ para que um mesmo _“item”_ da _“coleção relacionada”_ seja atribuído como valor do _“metadado”_ em diferentes _“itens”_.
 
-4.Habilite _“Exibir metadados do item relacionado”_ para que, na página do _“item”_, o valor apareça como uma mini ficha do _“item relacionado”_, com os metadados escolhidos, em vez de apenas o título. Disponível a partir da versão 1.1.
+4.Em _“Metadados do item relacionado exibidos”_, escolha os metadados do _“item relacionado”_ que devem aparecer. Assim, na página do _“item”_, o valor aparece como uma mini ficha do _“item relacionado”_, em vez de apenas o título. Disponível a partir da versão 1.1.
 
 <iframe
       width="560"
@@ -281,13 +281,13 @@ Note que, ao usá-los:
 
 > **Nota:** Marcar a opção acima não faz com que itens _“já existentes”_ tenham seus valores deste _“metadado”_ automaticamente preenchidos. Para isso, é possível usar o método _“Copiar”_ da edição em massa, passando dados para o _“metadado tipo usuário”_, vindos do atributo _“Criado por”_, que equivale ao _“autor do item”_.
 
-### Geolocalização
+### GeoCoordenada (Geolocalização)
 
-Disponível a partir da versão 0.20, o _“metadado”_ de _“Geolocalização”_ guarda coordenadas geográficas (latitude e longitude) e as exibe em um mapa. É ele que permite usar o modo de visualização _“Mapa”_ na _“coleção”_.
+Disponível a partir da versão 0.20, o _“metadado”_ do tipo _“GeoCoordenada”_ guarda coordenadas geográficas (latitude e longitude) e as exibe em um mapa. É ele que permite usar o modo de visualização _“Mapa”_ na _“coleção”_.
 
 ​■**Configurações adicionais:**
 
-● **Provedor das imagens do mapa**: endereço do serviço que fornece o mapa. Vem preenchido com o OpenStreetMap, que é o recomendado;
+● **Provedor de camadas do mapa**: endereço do serviço que fornece o mapa. Vem preenchido com o OpenStreetMap, que é o recomendado;
 
 ● **Atribuição**: crédito exibido sobre o mapa. Vem preenchido com o crédito do OpenStreetMap;
 
@@ -295,7 +295,7 @@ Disponível a partir da versão 0.20, o _“metadado”_ de _“Geolocalização
 
 ​■**Preenchimento:**
 
-No formulário do _“item”_, cada _“metadado”_ de _“Geolocalização”_ exibe um mapa. Para marcar um ponto, clique no mapa ou posicione o cursor azul e clique no botão de adicionar, no canto superior direito. Um marcador pode ser arrastado para mudar de lugar ou removido pelo botão no seu canto. O _“metadado”_ pode aceitar múltiplos valores (vários pontos), exceto quando é filho de um _“metadado composto”_, caso em que o pai é que pode ser multivalorado.
+No formulário do _“item”_, cada _“metadado”_ de _“GeoCoordenada”_ exibe um mapa. Para marcar um ponto, clique no mapa ou posicione o cursor azul e clique no botão de adicionar, no canto superior direito. Um marcador pode ser arrastado para mudar de lugar ou removido pelo botão no seu canto. O _“metadado”_ pode aceitar múltiplos valores (vários pontos), exceto quando é filho de um _“metadado composto”_, caso em que o pai é que pode ser multivalorado.
 
 ​■**Exibição:**
 

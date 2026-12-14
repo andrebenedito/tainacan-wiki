@@ -4,24 +4,24 @@ A versão 1.0 do Tainacan trouxe uma interface administrativa nova. Esta página
 
 Para abrir o painel, acesse o painel de controle do WordPress e clique em “Tainacan”, na barra lateral esquerda.
 
-## Painel inicial (Dashboard)
+## Página Inicial
 
-A tela inicial do Tainacan é formada por **cartões**:
+A tela inicial do Tainacan (a “Página Inicial”, ou Dashboard) é formada por **cartões**:
 
 - Um cartão do **repositório**, com atalhos para as áreas gerais;
 - Um cartão para **cada coleção**, com atalhos para os itens, metadados, filtros e configurações dela;
 - Um cartão com **conteúdos de apoio**, com links para esta Wiki e para o fórum da comunidade;
 - Um cartão com as **notícias de lançamento** do Tainacan.
 
-Os cartões podem ser recolhidos e reordenados, e a arrumação fica salva para cada usuário. Para esconder um cartão, use “Opções de tela”, no canto superior direito, e desmarque o cartão. Desenvolvedores podem acrescentar cartões próprios.
+Os cartões podem ser recolhidos e reordenados, e a arrumação fica salva para cada usuário. Para esconder um cartão, use as “Opções de tela”, no canto superior direito, e desmarque o cartão. Desenvolvedores podem acrescentar cartões próprios.
 
 ## Menu lateral
 
 Todo o Tainacan é acessado por um menu lateral único, organizado em seções:
 
-- **Coleções**: a lista de coleções, a lista de todos os itens e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, metadados, filtros, atividades, relatórios e configurações);
+- **Coleções**: a “Lista de coleções”, “Todos os itens” e **“Meus itens”**. Quando uma coleção é aberta, o menu passa a mostrar os links dessa coleção (itens, metadados, filtros, atividades, relatórios e configurações);
 - **Repositório**: os metadados, filtros e taxonomias do repositório, as atividades, os **[Processos](/pt-br/activities.md#processos-em-segundo-plano)** (importações, exportações e outras tarefas em segundo plano), os importadores, os exportadores e os [Relatórios](/pt-br/reports.md);
-- **Outros**: a [Página de Configurações](/pt-br/settings-page.md), a configuração de [Aparência do Admin](/pt-br/admin-appearance.md) por função de usuário, as Ferramentas de gerenciamento e o Diagnóstico do sistema.
+- **Outros**: a [Página de Configurações](/pt-br/settings-page.md), a configuração de [Aparência do Admin](/pt-br/admin-appearance.md) por função de usuário, as “Ferramentas de manutenção” e o “Diagnóstico do Sistema”.
 
 O menu pode ser recolhido; nesse caso, os submenus abrem como painéis flutuantes ao clicar. No modo de tela cheia, o menu mostra também um link de volta para o painel do WordPress e um link para o site público.
 
@@ -37,7 +37,7 @@ Em várias telas, no canto superior direito da área branca, há **links de aces
 
 ## Listas, ordenação e status
 
-- As listas têm um único botão de **ordenação**, que abre uma janela para escolher o metadado e a direção da ordem;
+- As listas têm um único botão de **“Ordenação”**, que abre uma janela para escolher o metadado e a direção da ordem;
 - Os formulários de itens, coleções e taxonomias têm um seletor de **status** que explica brevemente o que significa cada um (veja [Itens](/pt-br/items.md));
 - As janelas de confirmação de exclusão dizem o nome do que será removido.
 

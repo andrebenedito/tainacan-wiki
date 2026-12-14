@@ -8,12 +8,12 @@ As listas de itens do Tainacan, tanto no painel administrativo quanto nas págin
 
 ## Busca textual
 
-Digite um termo no campo de busca e pressione Enter. Por padrão, o Tainacan procura o termo no título, na descrição e em todos os metadados textuais dos itens. Esse comportamento pode ser ajustado na [Página de Configurações](/pt-br/settings-page.md), na seção “Busca e Performance”, e é explicado em detalhes em [Mecanismo de Busca](/pt-br/search-engine.md).
+Digite um termo no campo de busca e pressione Enter. Por padrão, o Tainacan procura o termo no título, na descrição e em todos os metadados textuais dos itens. Esse comportamento pode ser ajustado na [Página de Configurações](/pt-br/settings-page.md), na seção “Busca e desempenho”, e é explicado em detalhes em [Mecanismo de Busca](/pt-br/search-engine.md).
 
 ### Frase inteira ou cada palavra
 
 - A partir da versão 0.19.2, a busca textual procura a **frase inteira** digitada. Ao buscar `casa de farinha`, por exemplo, só aparecem itens com essa sequência exata de palavras.
-- A partir da versão 1.3, a opção **“Buscar cada palavra separadamente por padrão”**, em Configurações → Busca e Performance, faz a busca considerar cada palavra separadamente: aparecem os itens que tenham qualquer uma delas. Mesmo com essa opção ativa, colocar o termo entre aspas (`"casa de farinha"`) busca a frase exata.
+- A partir da versão 1.3, a opção **“Pesquisar cada palavra separadamente por padrão”**, em Configurações → Busca e desempenho, faz a busca considerar cada palavra separadamente: aparecem os itens que tenham qualquer uma delas. Mesmo com essa opção ativa, colocar o termo entre aspas (`"casa de farinha"`) busca a frase exata.
 
 ### Ordenação por relevância
 
@@ -25,7 +25,7 @@ A partir da versão 1.5, enquanto houver um termo no campo de busca e nenhuma ou
 4. Frase na descrição;
 5. Os demais resultados, por data de criação.
 
-Esse comportamento vem ativado e pode ser desligado em Configurações → Busca e Performance, na opção “Ordenar resultados da busca textual por relevância”. A escolha automática da relevância não é salva como preferência de ordenação do usuário.
+Esse comportamento vem ativado e pode ser desligado em Configurações → Busca e desempenho, na opção “Ordenar resultados de busca textual por relevância”. A escolha automática da relevância não é salva como preferência de ordenação do usuário.
 
 ### Busca no conteúdo dos documentos
 
@@ -40,9 +40,9 @@ A busca avançada permite combinar critérios sobre metadados específicos, como
 3. Para incluir mais critérios, adicione novas linhas;
 4. Clique em “Buscar” (ou “Aplicar”) para ver os resultados. Os critérios aplicados aparecem como etiquetas acima da lista e podem ser removidos um a um.
 
-### Operadores “Existe” e “Não existe”
+### Operadores “Possui valor” e “Não possui valor”
 
-A partir da versão 1.0.1, além de comparar valores (igual, contém, maior que etc.), é possível usar os operadores **“Existe”** e **“Não existe”**. Eles encontram os itens que têm, ou que não têm, algum valor preenchido em um metadado. São úteis para revisar a catalogação, por exemplo, para listar os itens que ainda estão sem data.
+A partir da versão 1.0.1, além de comparar valores (igual, contém, maior que etc.), é possível usar os operadores **“Possui valor”** e **“Não possui valor”**. Eles encontram os itens que têm, ou que não têm, algum valor preenchido em um metadado. São úteis para revisar a catalogação, por exemplo, para listar os itens que ainda estão sem data.
 
 ### Quais metadados aparecem na busca avançada
 

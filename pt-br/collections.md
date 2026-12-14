@@ -72,7 +72,7 @@ Para cada “coleção” você pode configurar um conjunto diferente de metadad
 
     ![O campo Slug permite alterar a URL da coleção](\_assets\images\slug-da-colecao.png)
 
-    > Nota: O formulário da “coleção” também tem opções para o formulário de edição dos seus “itens”. A partir da versão 0.21.12, é possível exibir nos “itens” a seção “Dados de publicação”, que permite alterar o autor e o slug do “item”. A partir da versão 1.5, a opção “Exigir documento”, junto aos tipos de documento permitidos, impede que um “item” seja publicado sem documento (ele ainda pode ser salvo como “rascunho”). Essa regra vale também para o bloco de Submissão de Itens. Consulte Itens para saber mais.
+    > Nota: O formulário da “coleção” também tem a seção “Opções do formulário de edição de item”. A partir da versão 0.21.12, é possível exibir nos “itens” a seção “Data da publicação”, que permite alterar o autor e o slug do “item”. A partir da versão 1.5, a opção “Exigir documento”, junto aos tipos de documento permitidos, impede que um “item” seja publicado sem documento (ele ainda pode ser salvo como “rascunho”). Essa regra vale também para o bloco de Submissão de Itens. Consulte Itens para saber mais.
 
 13. Clique em “Salvar e ir para Metadados” para acessar a configuração de metadados desta “coleção”. Consulte Metadados para saber mais;
 

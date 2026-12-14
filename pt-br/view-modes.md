@@ -8,12 +8,12 @@ Os **modos de visualização** definem como uma lista de itens é exibida: em ta
 |------|---------------------|
 | **Tabela** | Uma linha por item, com os metadados em colunas |
 | **Cartões** | Cartões com miniatura, título, descrição e alguns metadados |
-| **Registros** | Fichas com a miniatura e a lista de metadados exibidos |
+| **Fichas** | Fichas com a miniatura e a lista de metadados exibidos |
 | **Lista** | Uma lista com miniatura e metadados |
 | **Masonry** | Miniaturas em colunas, mantendo a proporção de cada imagem, como um mural |
 | **Mosaico** | Miniaturas em faixas justificadas, com alturas que se ajustam para preencher cada linha. Funciona melhor com imagens na horizontal (a partir da versão 0.21.7) |
-| **Mapa** | Os itens marcados em um mapa, a partir de um metadado de [Geolocalização](/pt-br/metadata.md#geolocalização) (a partir da versão 0.20) |
-| **Apresentação** | Itens em tela cheia, um de cada vez, como uma apresentação de slides |
+| **Mapa** | Os itens marcados em um mapa, a partir de um metadado de [GeoCoordenada](/pt-br/metadata.md#geocoordenada-geolocalização) (a partir da versão 0.20) |
+| **Slides** | Itens em tela cheia, um de cada vez, mostrando o documento do item, como uma apresentação de slides |
 
 Temas e plugins podem registrar outros modos. O plugin [Modos de Visualização Extras](/pt-br/plugin-extra-view-modes.md), por exemplo, oferece modos adicionais.
 
@@ -24,7 +24,7 @@ Temas e plugins podem registrar outros modos. O plugin [Modos de Visualização 
 No painel administrativo, todos os modos estão disponíveis. Para as páginas públicas:
 
 1. Acesse as configurações da coleção;
-2. Em “Modos de visualização”, marque os modos que o visitante poderá usar;
+2. Em “Modos de visualização ativados”, marque os modos que o visitante poderá usar;
 3. Em “Modo de visualização padrão”, escolha o modo que abre primeiro;
 4. Salve.
 
@@ -34,7 +34,7 @@ Para as listas do repositório e de termos, os modos padrão são definidos na [
 
 Para que o modo Mapa mostre os itens:
 
-- A coleção precisa ter pelo menos um metadado de Geolocalização ativo;
+- A coleção precisa ter pelo menos um metadado do tipo GeoCoordenada ativo;
 - Esse metadado deve estar configurado como “Exibir por padrão” na listagem, ou ser escolhido em “Metadados exibidos”, na barra de busca;
 - No site público, o modo Mapa precisa estar habilitado nas configurações da coleção.
 
@@ -42,7 +42,7 @@ Itens sem localização aparecem esmaecidos na lista lateral. Os resultados são
 
 ## Metadados exibidos
 
-Os modos que mostram metadados (Tabela, Registros, Cartões etc.) usam a configuração “Exibir na listagem” de cada [metadado](/pt-br/metadata.md). O visitante pode escolher outros metadados no botão “Metadados exibidos”, acima da lista.
+Os modos que mostram metadados (Tabela, Fichas, Cartões etc.) usam a configuração “Exibir na listagem” de cada [metadado](/pt-br/metadata.md). O visitante pode escolher outros metadados no botão “Metadados exibidos”, acima da lista.
 
 ## Carregamento das imagens (BlurHash)
 

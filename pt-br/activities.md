@@ -118,10 +118,10 @@ Até a versão 1.0, as “atividades” eram guardadas na mesma tabela do banco 
 
 Para migrar pelo painel (a partir da versão 1.5):
 
-1. No menu do Tainacan, acesse “Outros” → “Ferramentas de gerenciamento”;
-2. No cartão de migração dos registros (logs) antigos, defina o tamanho do lote, ou seja, quantos registros são tratados por vez (padrão 500, máximo 1000);
+1. No menu do Tainacan, acesse “Outros” → “Ferramentas de manutenção”;
+2. No cartão “Migração de registros legados”, defina o “Tamanho do lote”, ou seja, quantos registros são tratados por vez (padrão 500, máximo 1000);
 3. Clique em “Executar”. A migração roda como um processo em segundo plano, que pode ser acompanhado em “Processos”. Executar de novo é seguro, porque os registros já migrados são pulados;
-4. Confira o histórico. Só então, se quiser, rode de novo marcando a opção de apagar os registros antigos já migrados.
+4. Confira o histórico. Só então, se quiser, rode de novo marcando a opção “Remover registros legados migrados da wp_posts”.
 
 !>**Atenção**: Apagar os registros antigos é definitivo. Faça uma cópia de segurança do banco de dados antes.
 

@@ -31,16 +31,16 @@ Esta seção contém opções que podem impactar o tempo de resposta e performan
 - **Impacto**: Se desabilitado, apenas título e descrição serão considerados, o que pode melhorar a performance da busca
 - **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_DISABLE_DEFAULT_SEARCH_ENGINE`
 
-**Buscar cada palavra separadamente por padrão** (a partir da versão 1.3)
+**Pesquisar cada palavra separadamente por padrão** (a partir da versão 1.3)
 - **Descrição**: Por padrão, a busca textual procura a frase inteira digitada. Com esta opção, ela considera cada palavra separadamente e mostra itens que tenham qualquer uma delas. Termos entre aspas continuam sendo buscados como frase exata. Veja [Busca e Busca Avançada](pt-br/search.md).
 - **Padrão**: Desabilitado
 - **Nota**: Esta configuração pode ser sobrescrita pela constante `TAINACAN_SEARCH_EACH_WORD_BY_DEFAULT`
 
-**Ordenar resultados da busca textual por relevância** (a partir da versão 1.5)
+**Ordenar resultados de busca textual por relevância** (a partir da versão 1.5)
 - **Descrição**: Enquanto houver um termo no campo de busca e nenhuma outra ordenação tiver sido escolhida, os resultados aparecem por relevância: primeiro os que têm a frase no título, depois todas as palavras no título, qualquer palavra no título, a frase na descrição e, por fim, os demais.
 - **Padrão**: Habilitado
 
-**Evitar o pré-carregamento de vídeos** (a partir da versão 1.4)
+**Impedir pré-carregamento de vídeos** (a partir da versão 1.4)
 - **Descrição**: Impede que os vídeos das páginas de itens comecem a ser baixados antes de o visitante clicar para assistir, economizando banda do servidor.
 
 **Valores dinâmicos dos filtros**
@@ -126,10 +126,10 @@ Esta seção contém opções que serão usadas como padrão para listas de iten
 
 A Página de Configurações ganhou novas opções a cada versão. A partir da versão 1.4.1, ela tem um **sumário** no topo, que leva direto a cada seção. Entre as opções acrescentadas estão:
 
-- **Listas de itens do repositório e de termos** (a partir da versão 1.4): definem se as páginas dessas listas exibem título, descrição e miniatura;
-- **Campos de entrada**: a opção “Permitir texto formatado nos campos de texto” (a partir da versão 1.5), que habilita negrito, itálico, listas e links na Descrição e nos metadados de Área de Texto (veja [Metadados](pt-br/metadata.md)); e a faixa de anos oferecida no seletor de datas (a partir da versão 1.4.1);
-- **Blocos do Tainacan** (a partir da versão 1.1): permite desativar blocos e variações de blocos que não são usados, o que deixa o editor mais leve e a lista de blocos mais simples (veja [Blocos Gutenberg](pt-br/gutenberg-blocks.md));
-- **Links de itens sem parâmetros de consulta** (a partir da versão 1.0.1): faz os links para os itens, nas listas, não levarem os parâmetros da busca atual no endereço.
+- **Listas de itens do repositório e do termo** (a partir da versão 1.4): definem se as páginas dessas listas exibem título, descrição e miniatura;
+- **Campos de entrada**: a opção “Permitir texto formatado em entradas de texto” (a partir da versão 1.5), que habilita negrito, itálico, listas e links na Descrição e nos metadados de Área de Texto (veja [Metadados](pt-br/metadata.md)); e as opções “Anos anteriores no seletor de datas” e “Anos após no seletor de datas” (a partir da versão 1.4.1);
+- **Blocos Tainacan ativados** (a partir da versão 1.1): permite desativar blocos e variações de blocos que não são usados, o que deixa o editor mais leve e a lista de blocos mais simples (veja [Blocos Gutenberg](pt-br/gutenberg-blocks.md));
+- **Parâmetros de consulta nos links de item** (a partir da versão 1.0.1): a opção “Incluir parâmetros da consulta em links de item da busca facetada” define se os links para os itens levam no endereço os filtros, a ordenação e a paginação da busca atual.
 
 ## 4. Formulários de Submissão de Itens com reCAPTCHA
 

@@ -114,7 +114,7 @@ Como é possível notar na prévia do bloco, o _“formulário de submissão de 
 3. A “lista de Anexos”, que pode ser de um ou mais arquivos relacionados de alguma maneira ao “item”;
 4. A “lista de Metadados”, que constitui as informações gerais do “item” e dá cara aos dados exigidos pelo formulário.
 
-> Nota: A partir da versão 0.20, se a “coleção” tiver [seções de metadados](/pt-br/metadata-sections.md), o bloco pode exibir cada seção como uma etapa do formulário, como nos formulários de várias páginas. Cada etapa termina com um botão de avançar, e o botão de enviar aparece só na última.
+> Nota: A partir da versão 0.20, se a “coleção” tiver [seções de metadados](/pt-br/metadata-sections.md), o bloco tem a opção “Mostrar as seções de metadados como passos no formulário”, que exibe cada seção como uma etapa, como nos formulários de várias páginas. Cada etapa termina com um botão de avançar, e o botão de enviar aparece só na última.
 
 Estes rótulos podem fazer sentido na interface administrativa do Tainacan mas, talvez você prefira usar termos que comuniquem melhor com o seu público. Por exemplo, talvez “Informações” seja mais claro que “Metadados” e “Arquivos extras” seja melhor que “Anexos”. Por isto, nesta sessão você pode alterar estes rótulos. Você também pode optar por deixá-los em branco, o que ocultará estas separações entres as sessões, dando uma noção de unidade aos campos do formulário.
 
