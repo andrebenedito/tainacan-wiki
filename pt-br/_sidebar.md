@@ -28,6 +28,7 @@
   - [Configurações](pt-br/settings-page.md 'Uma visão detalhada da Página de Configurações do Plugin. - Tainacan Wiki')
   - [Permissões e Usuários](pt-br/users-roles.md 'Gerenciando Permissões e Funções de Usuários no Tainacan - Tainacan Wiki')
   - [Inserir e editar arquivos](pt-br/inserir-e-editar-arquivos.md 'Inserção e edição de arquivos - Tainacan Wiki')
+  - [Interoperabilidade (OAI-PMH)](pt-br/oai-pmh.md 'Coleta de metadados pelo protocolo OAI-PMH - Tainacan Wiki')
 - Páginas, Temas e Blocos
   - [Páginas do Tainacan](pt-br/tainacan-pages.md 'As Páginas geradas pelo plugin Tainacan - Tainacan Wiki')
   - [Temas Compatíveis](pt-br/theme.md 'Os temas que oferecem suporte ao Tainacan')
