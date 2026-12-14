@@ -106,7 +106,7 @@ Um vídeo do youtube, Um objeto externo, url:http://youtube.com/?w=123456
 Um texto,text:This is a sample text
 ```
 
-> **Nota**: A partir da versão 0.21.12, links diretos de arquivos do Google Drive também são aceitos como URL. O arquivo precisa estar compartilhado para qualquer pessoa com o link.
+> **Nota**: A partir da versão 0.21.12, links diretos de arquivos do Google Drive também são aceitos como URL. O arquivo precisa estar acessível para quem tem o link.
 
 Os valores para “special_attachments” são apenas uma lista de arquivos. Se você deseja adicionar muitos anexos, use o caractere separador que você definiu na opção de “separador de células multivaloradas” do seu arquivo “.csv”. Nos dois casos, você pode apontar um arquivo usando uma “URL”, ou apenas o nome do arquivo. Para apontar o nome do arquivo, você deve configurar essa opção para o Tainacan localizar os arquivos no seu servidor. Você pode enviar eles diretamente (via FTP, por exemplo) e o Tainacan irá adicioná-los aos seus “itens”.
 

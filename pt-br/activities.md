@@ -133,4 +133,4 @@ Importações, exportações, edições em massa, indexação de documentos e mi
 
 A partir da versão 1.4, a tabela de processos mostra melhor o estado de cada um, e os processos que travam (como uma edição em massa interrompida) passam a ter mais tempo de espera, novas tentativas automáticas e uma vigilância que os retoma ou encerra com mais segurança.
 
-> Nota: Se um processo parecer parado por muito tempo, confira primeiro a página “Processos” e o arquivo de registro. Problemas com o agendador de tarefas do servidor (WP-Cron) costumam ser a causa. Consulte também as [Perguntas Frequentes](/pt-br/faq.md) e o [fórum da comunidade](https://tainacan.discourse.group ':ignore').
+> Nota: Se um processo parecer parado por muito tempo, confira primeiro a página “Processos” e o arquivo de registro. Problemas com o agendador de tarefas do servidor (WP-Cron) podem ser a causa. Consulte também as [Perguntas Frequentes](/pt-br/faq.md) e o [fórum da comunidade](https://tainacan.discourse.group ':ignore').

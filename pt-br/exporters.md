@@ -4,7 +4,7 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
 ## Exportar sua coleção para um arquivo CSV
 
-> Nota: A partir da versão 1.0, o exportador também gera planilhas no formato XLSX (Excel). A partir da versão 1.0.3, a exportação inclui também os itens com status “Pendente”. Os processos de exportação são acompanhados na página “Processos” (veja [Atividades](/pt-br/activities.md#processos-em-segundo-plano)).
+> Nota: O exportador também gera planilhas no formato XLSX (Excel). A partir da versão 1.0.3, a exportação inclui também os itens com status “Pendente”. Os processos de exportação são acompanhados na página “Processos” (veja [Atividades](/pt-br/activities.md#processos-em-segundo-plano)).
 
 1. Acesse o painel de *Controle do WordPress*:
 
