@@ -69,6 +69,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
        allowfullscreen>
    </iframe>
 
+   > Nota: Se a “coleção” estiver configurada para exigir documento (a partir da versão 1.5), o “item” pode ser salvo como “rascunho” sem documento, mas só pode ser publicado com um arquivo, texto ou URL de fato preenchido. Escolher apenas o tipo de documento não basta. Consulte Coleções para saber mais.
+
 6. Defina uma miniatura para o “item”
 
    > Nota: Documentos principais nos formatos “PDF”, “imagens”, “vídeos”, “URL”, geram sua própria miniatura automaticamente.
@@ -80,6 +82,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
    > ii. Selecione o arquivo da “biblioteca de mídia” ou faça o upload a partir do seu computador.
 
 7. Determine o status do item:
+
+   > Nota: A partir da versão 0.21.12, o seletor de status fica no canto superior direito do formulário, acima do documento, e explica brevemente o que significa cada status.
 
    ● **“Público”**: O “item” poderá ser visualizado por todos;
 
@@ -104,6 +108,8 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
    b. Os comentários podem ser gerenciados na seção de comentários do “painel do WordPress”. Saiba mais na documentação do WordPress;
 
    ![Acesse o painel de controle](\_assets\images\Criar_Itens_Permitir_Comentarios.png)
+
+   > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Dados de publicação”, com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma dessas opções nas configurações do formulário de edição de itens da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
 
 9. Preencha os campos disponíveis na seção de metadados:
 
