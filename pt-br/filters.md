@@ -176,6 +176,26 @@ Não existe diferença no processo de criação de *“filtros no nível reposit
 
 5. Uma vez salvo, o *“filtro”* criado aparecerá na barra lateral esquerda na visualização da *“coleção”*. 
 
+## Opções de exibição dos filtros
+
+Além do nome, da descrição e do status, cada *“filtro”* tem opções que mudam como ele aparece para o visitante:
+
+- **Descrição** (a partir da versão 0.21.7): o texto da descrição é exibido ao passar o mouse sobre um botão de ajuda ou logo abaixo do nome do *“filtro”*;
+- **Placeholder** (a partir da versão 0.21.7): texto de exemplo para *“filtros”* que têm campo de digitação;
+- **Exibição inicial** (a partir da versão 1.3): “Padrão” mostra o *“filtro”* aberto; “Recolhido” mostra o *“filtro”* fechado até o visitante abrir (substitui a antiga opção de começar recolhido); “Oculto” tira o *“filtro”* da barra lateral até o visitante adicioná-lo. Quando há algum *“filtro”* oculto, aparece o botão **“Adicionar filtros”** no fim da lista de filtros;
+- **Máximo de tentativas de “Ver mais”** (a partir da versão 1.3), nos *“filtros”* de caixas de seleção: com `0`, aparece apenas o botão “Ver todos”, que abre uma janela com todas as opções; com um número maior que zero, o botão “Ver mais” carrega mais opções na própria lista até esse limite, e depois aparece “Ver todos”.
+
+> Nota: Nos *“filtros”* de metadados de controle (Coleção, Tipo de documento, Possui miniatura etc.), a busca dentro do *“filtro”* procura pelos rótulos exibidos, e não pelos valores internos (a partir da versão 1.3).
+
+### Filtros horizontais e em telas pequenas
+
+A partir da versão 0.21.7, os *“filtros”* também podem ser exibidos **acima da lista de itens**, na horizontal, em vez de na barra lateral. A opção fica nas configurações do bloco de [Busca Facetada](/pt-br/blocks-items.md) e, para as listas do tema, no Personalizador do tema Tainacan Interface ou do plugin de integração com o Blocksy. Esse formato funciona melhor com poucos *“filtros”*, de preferência dos tipos autocompletar ou seleção.
+
+Na mesma versão vieram duas opções que combinam bem com os *“filtros”* horizontais:
+
+- **Desativar o recolhimento dos filtros**: mostra os *“filtros”* sem os botões de recolher;
+- **Manter os filtros visíveis no celular**: por padrão, em telas pequenas, os *“filtros”* ficam escondidos em uma janela. Com esta opção, eles aparecem direto na página.
+
    
 
 ## Editar Filtros
