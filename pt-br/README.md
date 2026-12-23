@@ -4,6 +4,10 @@
 
 > *O Tainacan é uma plataforma código aberto, poderosa e flexível de repositórios para _WordPress_. Gerencie e publique suas coleções digitais tão facilmente quanto se publica um post no seu blog, dispondo de todas as ferramentas de uma plataforma de repositórios profissional.*
 
+> [!IMPORTANT] **Versão atual do Tainacan: 1.5.3** (dezembro de 2026). Ela corrige uma falha de segurança, por isso recomendamos atualizar.
+>
+> **Novidades recentes:** importador OAI-PMH, busca enquanto você digita e arrastar e soltar o documento do item ([1.5.2](https://tainacan.org/tainacan-1-5-2-importador-oai-pmh-busca-ao-digitar-e-arrastar-e-soltar-documento/ ":ignore")); texto formatado, documento obrigatório e ordenação por relevância ([1.5](https://tainacan.org/tainacan-1-5-0-texto-formatado-documento-obrigatorio-e-ordenacao-por-relevancia/ ":ignore")). Veja [todas as versões](/pt-br/releases).
+
 Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, alguns links relevantes:
 
 ## Começar
@@ -188,6 +192,12 @@ Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, al
         </div>
     </div>
 </div>
+
+## Precisa de ajuda?
+
+- **Tem uma dúvida?** Veja as [Perguntas Frequentes](/pt-br/faq) ou pergunte no [fórum da comunidade](https://tainacan.discourse.group/c/suporte/5 ":ignore").
+- **O Tainacan apresentou um erro?** Conte o que aconteceu no [fórum](https://tainacan.discourse.group/c/suporte/5 ":ignore") ou abra uma [issue no GitHub do plugin](https://github.com/tainacan/tainacan/issues ":ignore").
+- **Encontrou um erro nesta wiki?** Avise no [GitHub da wiki](https://github.com/tainacan/tainacan-wiki/issues ":ignore") ou veja [como colaborar](/pt-br/CONTRIBUTING).
 
 ## Canais oficiais
 
