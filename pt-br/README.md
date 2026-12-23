@@ -20,7 +20,7 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
 
 ## Começar
 
-<div class="home-row clearfix" style="text-align:center">
+<div class="home-row home-row-even clearfix" style="text-align:center">
     <div class="home-col">
         <div class="panel home-panel">
 <div class="panel-body">
@@ -81,7 +81,7 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
 
 ## Montar o acervo
 
-<div class="home-row clearfix" style="text-align:center">
+<div class="home-row home-row-even clearfix" style="text-align:center">
     <div class="home-col">
         <div class="panel home-panel">
 <div class="panel-body">
@@ -142,7 +142,7 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
 
 ## Publicar e administrar
 
-<div class="home-row clearfix" style="text-align:center">
+<div class="home-row home-row-even clearfix" style="text-align:center">
     <div class="home-col">
         <div class="panel home-panel">
 <div class="panel-body">
