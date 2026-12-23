@@ -25,6 +25,7 @@ Os campos seguem duas publicações do Ibram: a [Resolução Normativa nº 6/202
 | Autoria | Relacionamento com a coleção de artistas, ou Taxonomia |
 | Data de produção | Texto simples, porque muitas datas são aproximadas |
 | Local de produção | Taxonomia com hierarquia, do país para a cidade |
+| Tipo de obra | Taxonomia com hierarquia, com o vocabulário abaixo |
 | Técnica | Taxonomia, com “Permitir valores múltiplos” |
 | Material | Taxonomia, com “Permitir valores múltiplos” |
 | Dimensões | Composto, com altura, largura e profundidade |
@@ -54,14 +55,17 @@ Se o acervo faz parte de um museu que envia dados ao INBCM, crie a coleção pel
 
 | Vocabulário | O que traz | Fonte |
 | --- | --- | --- |
+| <a href="pt-br/_assets/vocabularios/tipos-de-obra.csv" download>Tipos de obra</a> | 116 termos em até 5 níveis, partindo de desenho, escultura, pintura, estampa e fotografia | [Ferrez, 2016](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf), partes 6.2.4, 6.3.2 e 6.6.2 |
 | <a href="pt-br/_assets/vocabularios/forma-de-aquisicao.csv" download>Forma de aquisição</a> | 11 termos em 2 níveis, com definições | [Ibram, 2025](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf), p. 36 e 37 |
 | <a href="pt-br/_assets/vocabularios/estado-de-conservacao.csv" download>Estado de conservação</a> | Bom, Regular e Ruim | [Ibram, 2025](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf), p. 56 |
 | <a href="pt-br/_assets/vocabularios/danos.csv" download>Danos</a> | 24 termos para laudos de conservação | [Ibram, 2025](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf), p. 85 |
 | <a href="pt-br/_assets/vocabularios/situacao-inbcm.csv" download>Situação</a> | Localizado, Não localizado e Excluído | [Resolução Normativa Ibram nº 6/2021](https://www.gov.br/museus/pt-br/assuntos/legislacao-e-normas/outros-instrumentos-normativos/resolucao-normativa-ibram-no-6-de-31-de-agosto-de-2021), art. 7º |
 
-São os mesmos arquivos do guia de coleções museológicas. Se já importou algum, use a mesma _“taxonomia”_.
+Os quatro últimos são os mesmos arquivos do guia de coleções museológicas. Se já importou algum, use a mesma _“taxonomia”_.
 
 **Licença:** o livro do Ibram permite reproduzir qualquer parte, desde que citada a fonte. A resolução é um ato oficial, que não tem proteção de direito autoral ([Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), art. 8º). Ao publicar, cite a fonte.
+
+**Licença do tesauro:** a reprodução parcial é permitida, desde que citada a fonte. Por isso o arquivo traz só uma parte da obra. Os demais termos estão no [tesauro completo](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf).
 
 ### Como subir um vocabulário no Tainacan
 
@@ -77,7 +81,7 @@ O passo a passo com imagens está em [Importar CSV de vocabulários](/pt-br/impo
 
 Não encontramos uma lista de técnicas e materiais em português do Brasil com licença que permita redistribuir. Monte a sua a partir das obras que você tem e confira os termos nestas fontes:
 
-- [Tesauro de Objetos do Patrimônio Cultural nos Museus Brasileiros](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf), de Helena Dodd Ferrez (2016), que tem uma classe para objetos de atividades artísticas;
+- [Tesauro de Objetos do Patrimônio Cultural nos Museus Brasileiros](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf), de Helena Dodd Ferrez (2016), na classe de objetos de atividades artísticas;
 - [Art & Architecture Thesaurus (AAT)](https://www.getty.edu/research/tools/vocabularies/aat/), do Getty, com licença [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/). O idioma principal é o inglês.
 
 Para cadastrar vários termos de uma vez, abra a _“taxonomia”_ e use **“Múltiplos termos”**.
@@ -86,6 +90,7 @@ Para cadastrar vários termos de uma vez, abra a _“taxonomia”_ e use **“M�
 
 - Instituto Brasileiro de Museus. [Resolução Normativa Ibram nº 6, de 31 de agosto de 2021](https://www.gov.br/museus/pt-br/assuntos/legislacao-e-normas/outros-instrumentos-normativos/resolucao-normativa-ibram-no-6-de-31-de-agosto-de-2021).
 - Instituto Brasileiro de Museus. [Subsídios para elaboração e gestão de documentação museológica](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf). Brasília: Ibram, 2025.
+- Ferrez, Helena Dodd. [Tesauro de Objetos do Patrimônio Cultural nos Museus Brasileiros](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf). 2016.
 - Brasil. [Lei nº 9.610, de 19 de fevereiro de 1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm).
 - Getty Research Institute. [Getty Vocabularies as Linked Open Data](https://getty.edu/research/tools/vocabularies/lod).
 

@@ -28,7 +28,7 @@ Ao criar uma _“coleção”_, escolha **“De um mapeador de metadados”** e 
 | Denominação | Obrigatório | Taxonomia, para manter a mesma grafia |
 | Título | Facultativo | É o Título do item |
 | Autor | Obrigatório | Taxonomia, ou Relacionamento com uma coleção de autores |
-| Classificação | Facultativo | Taxonomia com hierarquia |
+| Classificação | Facultativo | Taxonomia com hierarquia, com o vocabulário abaixo |
 | Resumo Descritivo | Obrigatório | Texto longo |
 | Dimensões | Obrigatório | Texto simples, ou Composto com altura, largura, profundidade e peso |
 | Material/Técnica | Obrigatório | Taxonomia, com “Permitir valores múltiplos” |
@@ -55,6 +55,7 @@ A ficha do museu costuma ter mais campos. O livro do Ibram [Subsídios para elab
 
 | Vocabulário | O que traz | Fonte |
 | --- | --- | --- |
+| <a href="pt-br/_assets/vocabularios/classes-de-objetos.csv" download>Classes de objetos</a> | 16 classes, com definição resumida, e 76 subclasses | [Ferrez, 2016](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf), p. 10 a 13 e Plano Geral |
 | <a href="pt-br/_assets/vocabularios/forma-de-aquisicao.csv" download>Forma de aquisição</a> | 11 termos em 2 níveis, com definições | [Ibram, 2025](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf), p. 36 e 37 |
 | <a href="pt-br/_assets/vocabularios/estado-de-conservacao.csv" download>Estado de conservação</a> | Bom, Regular e Ruim | [Ibram, 2025](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf), p. 56 |
 | <a href="pt-br/_assets/vocabularios/danos.csv" download>Danos</a> | 24 termos para laudos de conservação | [Ibram, 2025](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf), p. 85 |
@@ -63,6 +64,8 @@ A ficha do museu costuma ter mais campos. O livro do Ibram [Subsídios para elab
 O livro do Ibram deixa para cada museu definir o que é bom, regular e ruim. Escreva essa definição na descrição de cada termo. A lista de danos também não é exaustiva e pode ser alterada.
 
 **Licença:** o livro do Ibram permite reproduzir qualquer parte, desde que citada a fonte. A resolução é um ato oficial, que não tem proteção de direito autoral ([Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), art. 8º). Ao publicar, cite a fonte.
+
+**Licença do tesauro:** a reprodução parcial é permitida, desde que citada a fonte. Por isso o arquivo traz só uma parte da obra. Os demais termos estão no [tesauro completo](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf).
 
 ### Como subir um vocabulário no Tainacan
 
@@ -76,7 +79,7 @@ O passo a passo com imagens está em [Importar CSV de vocabulários](/pt-br/impo
 
 ### Outros vocabulários, para consultar na fonte
 
-- [Tesauro de Objetos do Patrimônio Cultural nos Museus Brasileiros](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf), de Helena Dodd Ferrez (2016), para Denominação e Classificação;
+- [Tesauro de Objetos do Patrimônio Cultural nos Museus Brasileiros](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf), de Helena Dodd Ferrez (2016), para os termos de Denominação;
 - [Tesauro de Folclore e Cultura Popular Brasileira](http://www.cnfcp.gov.br/tesauro);
 - [Nomenclature for Museum Cataloging](https://page.nomenclature.info/index.app), em inglês e francês.
 
@@ -86,5 +89,6 @@ O livro do Ibram observa que o tesauro de Ferrez não atende bem a todos os acer
 
 - Instituto Brasileiro de Museus. [Resolução Normativa Ibram nº 6, de 31 de agosto de 2021](https://www.gov.br/museus/pt-br/assuntos/legislacao-e-normas/outros-instrumentos-normativos/resolucao-normativa-ibram-no-6-de-31-de-agosto-de-2021).
 - Instituto Brasileiro de Museus. [Subsídios para elaboração e gestão de documentação museológica](https://www.gov.br/museus/pt-br/centrais-de-conteudo/publicacoes-acessiveis/livro-digital-acessibilidade-subsidios-documentacao-museologica.pdf). Brasília: Ibram, 2025.
+- Ferrez, Helena Dodd. [Tesauro de Objetos do Patrimônio Cultural nos Museus Brasileiros](https://cultura.rs.gov.br/upload/arquivos/carga20190600/17110012-tesauro-de-objetos-do-patrimonio-cultural-dos-museus-brasileiros.pdf). 2016.
 
 Outros guias por tipo de acervo: [Coleções biológicas](/pt-br/colecoes-biologicas.md), [Coleções artísticas](/pt-br/colecoes-artisticas.md), [Coleções arquivísticas](/pt-br/colecoes-arquivisticas.md).
