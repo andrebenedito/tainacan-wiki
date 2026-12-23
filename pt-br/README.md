@@ -5,8 +5,8 @@
 > *O Tainacan é uma plataforma código aberto, poderosa e flexível de repositórios para _WordPress_. Gerencie e publique suas coleções digitais tão facilmente quanto se publica um post no seu blog, dispondo de todas as ferramentas de uma plataforma de repositórios profissional.*
 
 Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, alguns links relevantes:
-<br>
-<br>
+
+## Começar
 
 <div class="home-row clearfix" style="text-align:center">
     <div class="home-col">
@@ -47,6 +47,128 @@ Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, al
 <div class="panel-heading">
 
 [Conceitos Gerais](/pt-br/general-concepts)
+
+</div>
+        </div>
+    </div>
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Perguntas Frequentes](../_assets/images/Perguntas_frequentes.png ":no-zoom")](/pt-br/faq)
+
+</div>
+<div class="panel-heading">
+
+[Perguntas Frequentes](/pt-br/faq)
+
+</div>
+        </div>
+    </div>
+</div>
+
+## Montar o acervo
+
+<div class="home-row clearfix" style="text-align:center">
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Coleções](../_assets/images/Colecoes.png ":no-zoom")](/pt-br/collections)
+
+</div>
+<div class="panel-heading">
+
+[Coleções](/pt-br/collections)
+
+</div>
+        </div>
+    </div>
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Itens](../_assets/images/Itens.png ":no-zoom")](/pt-br/items)
+
+</div>
+<div class="panel-heading">
+
+[Itens](/pt-br/items)
+
+</div>
+        </div>
+    </div>
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Metadados](../_assets/images/Metadados.png ":no-zoom")](/pt-br/metadata)
+
+</div>
+<div class="panel-heading">
+
+[Metadados](/pt-br/metadata)
+
+</div>
+        </div>
+    </div>
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Importadores](../_assets/images/Importadores.png ":no-zoom")](/pt-br/importers)
+
+</div>
+<div class="panel-heading">
+
+[Importadores](/pt-br/importers)
+
+</div>
+        </div>
+    </div>
+</div>
+
+## Publicar e administrar
+
+<div class="home-row clearfix" style="text-align:center">
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Blocos Gutenberg](../_assets/images/Blocos_gutenberg.png ":no-zoom")](/pt-br/gutenberg-blocks)
+
+</div>
+<div class="panel-heading">
+
+[Blocos Gutenberg](/pt-br/gutenberg-blocks)
+
+</div>
+        </div>
+    </div>
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Permissões e Usuários](../_assets/images/Permissoes_e_usuarios.png ":no-zoom")](/pt-br/users-roles)
+
+</div>
+<div class="panel-heading">
+
+[Permissões e Usuários](/pt-br/users-roles)
+
+</div>
+        </div>
+    </div>
+    <div class="home-col">
+        <div class="panel home-panel">
+<div class="panel-body">
+
+[![Plugins](../_assets/images/Plugins.png ":no-zoom")](/pt-br/plugins)
+
+</div>
+<div class="panel-heading">
+
+[Plugins](/pt-br/plugins)
 
 </div>
         </div>
