@@ -367,6 +367,63 @@
               );
             });
           },
+          function(hook, vm) {
+            // "Found an error on this page?" links, pre-filled with the page name and address.
+            var texts = {
+              'pt-br': {
+                question: 'Encontrou um erro nesta página?',
+                forum: 'Avise no fórum',
+                or: 'ou',
+                issue: 'abra uma issue no GitHub',
+                title: 'Erro na wiki: ',
+                body: 'Página: ',
+                prompt: 'O que está errado ou desatualizado?'
+              },
+              'es-mx': {
+                question: '¿Encontró un error en esta página?',
+                forum: 'Avise en el foro',
+                or: 'o',
+                issue: 'abra un issue en GitHub',
+                title: 'Error en la wiki: ',
+                body: 'Página: ',
+                prompt: '¿Qué está mal o desactualizado?'
+              },
+              'en': {
+                question: 'Found an error on this page?',
+                forum: 'Tell us on the forum',
+                or: 'or',
+                issue: 'open an issue on GitHub',
+                title: 'Wiki error: ',
+                body: 'Page: ',
+                prompt: 'What is wrong or outdated?'
+              }
+            };
+
+            hook.afterEach(function(html) {
+              var path = (vm.route && vm.route.path) || '/';
+              var language = path.match(/^\/(pt-br|es-mx)(\/|$)/);
+              var text = texts[language ? language[1] : 'en'];
+
+              var content = new DOMParser().parseFromString(html, 'text/html');
+              var heading = content.querySelector('h1');
+              var pageName = (heading && heading.textContent.trim()) || path;
+              var pageUrl = window.location.href.split('?')[0];
+
+              var title = encodeURIComponent(text.title + pageName);
+              var body = encodeURIComponent(text.body + pageUrl + '\n\n' + text.prompt + '\n\n');
+
+              // The pages under /dev/ live in the plugin repository.
+              var repository = getTainacanExternalDocPath(vm.route) ? 'tainacan/tainacan' : 'tainacan/tainacan-wiki';
+              var forumUrl = 'https://tainacan.discourse.group/new-topic?category=suporte&title=' + title + '&body=' + body;
+              var issueUrl = 'https://github.com/' + repository + '/issues/new?title=' + title + '&body=' + body;
+
+              return html
+                + '<p class="report-error"><strong>' + text.question + '</strong> '
+                + '<a href="' + forumUrl + '" target="_blank" rel="noopener">' + text.forum + '</a> '
+                + text.or + ' '
+                + '<a href="' + issueUrl + '" target="_blank" rel="noopener">' + text.issue + '</a>.</p>';
+            });
+          },
       ]
     }
   </script>
