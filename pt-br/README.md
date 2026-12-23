@@ -189,4 +189,21 @@ Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, al
     </div>
 </div>
 
+## Canais oficiais
+
+Esta wiki reúne a documentação. Para acompanhar o projeto e falar com a comunidade, visite também:
+
+<div class="two-columns-list">
+
+- [**Site oficial**](https://tainacan.org/ ":ignore"): apresentação do projeto e download
+- [**Blog**](https://tainacan.org/blog/ ":ignore"): notícias e lançamentos
+- [**Fórum da comunidade**](https://tainacan.discourse.group/ ":ignore"): dúvidas e troca entre usuários
+- [**GitHub**](https://github.com/tainacan/tainacan ":ignore"): código-fonte e relato de problemas
+- [**YouTube**](https://www.youtube.com/channel/UC_G6mfKrktesaBufjA9GU8w ":ignore"): vídeos
+- [**Instagram**](https://www.instagram.com/tainacan_/ ":ignore"): @tainacan_
+- [**Facebook**](https://www.facebook.com/tainacan.l3p/ ":ignore"): página do Tainacan
+- [**X (antigo Twitter)**](https://twitter.com/tainacan_L3P ":ignore"): @tainacan_L3P
+
+</div>
+
 A documentação pode ser navegada pelo GitHub Pages + Docsify [aqui](https://wiki.tainacan.org ":ignore").
