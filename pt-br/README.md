@@ -205,7 +205,13 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
 
 - **Tem uma dúvida?** Veja as [Perguntas Frequentes](/pt-br/faq) ou pergunte no [fórum da comunidade](https://tainacan.discourse.group/c/suporte/5 ":ignore").
 - **O Tainacan apresentou um erro?** Conte o que aconteceu no [fórum](https://tainacan.discourse.group/c/suporte/5 ":ignore") ou abra uma [issue no GitHub do plugin](https://github.com/tainacan/tainacan/issues ":ignore").
-- **Encontrou um erro nesta wiki?** Avise no [GitHub da wiki](https://github.com/tainacan/tainacan-wiki/issues ":ignore") ou veja [como colaborar](/pt-br/CONTRIBUTING).
+- **Encontrou um erro nesta wiki?** Avise no [GitHub da wiki](https://github.com/tainacan/tainacan-wiki/issues ":ignore").
+
+## Contribua com a wiki
+
+Esta documentação é feita de forma colaborativa, e você pode ajudar: corrigir um erro, atualizar uma imagem ou sugerir um assunto que falta. Não é preciso programar, e dá para editar pelo navegador com uma conta no GitHub.
+
+Veja em [Colabore com esta Wiki](/pt-br/CONTRIBUTING) como fazer.
 
 ## Canais oficiais
 
