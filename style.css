@@ -645,6 +645,27 @@ img.medium-zoom-image {
     text-decoration: none;
 }
 
+/* Footer logos */
+.footer-logos p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem 2.5rem;
+}
+.footer-logos img {
+    width: auto;
+    margin: 0;
+}
+.footer-logos .logo-funarte {
+    height: 46px;
+}
+/* The IBRAM file has blank side margins: crop them so the logos line up */
+.footer-logos .logo-ibram {
+    width: 158px;
+    height: 60px;
+    object-fit: cover;
+}
+
 /* Share Links */
 a.fab,
 a.fab:hover {
