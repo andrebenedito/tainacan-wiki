@@ -8,7 +8,15 @@
 >
 > **Novidades recentes:** importador OAI-PMH, busca enquanto você digita e arrastar e soltar o documento do item ([1.5.2](https://tainacan.org/tainacan-1-5-2-importador-oai-pmh-busca-ao-digitar-e-arrastar-e-soltar-documento/ ":ignore")); texto formatado, documento obrigatório e ordenação por relevância ([1.5](https://tainacan.org/tainacan-1-5-0-texto-formatado-documento-obrigatorio-e-ordenacao-por-relevancia/ ":ignore")). Veja [todas as versões](/pt-br/releases).
 
-Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, alguns links relevantes:
+Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um dos caminhos abaixo ou ir direto aos atalhos.
+
+## Escolha seu caminho
+
+- **Vou montar um acervo:** entenda os [Conceitos Gerais](/pt-br/general-concepts), crie as [Coleções](/pt-br/collections), defina os [Metadados](/pt-br/metadata) e as [Taxonomias](/pt-br/taxonomies) e cadastre os [Itens](/pt-br/items). Se já tem uma planilha, use os [Importadores](/pt-br/importers).
+- **Vou instalar e administrar:** veja a [Hospedagem](/pt-br/hosting), faça a [Instalação](/pt-br/instalacao), ajuste as [Configurações](/pt-br/settings-page) e defina as [Permissões e Usuários](/pt-br/users-roles).
+- **Sou desenvolvedor:** comece pela [Wiki de Desenvolvedores](/dev/) e conheça os [Plugins](/pt-br/plugins) e o [Tainacan CLI](/pt-br/tainacan-cli).
+
+**Guias por tipo de acervo (em preparação):** coleções biológicas, museológicas, artísticas e arquivísticas, cada uma com o vocabulário da sua área.
 
 ## Começar
 
