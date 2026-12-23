@@ -593,6 +593,26 @@ img.medium-zoom-image {
     font-size: 1.125rem;
     padding: 10px 13px;
 }
+/* Same height for every card: room for two lines of title */
+.home-row-even .panel-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: calc(2 * 1.4em + 20px);
+    padding: 10px 4px;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+.home-row-even .panel-heading p {
+    line-height: inherit;
+}
+@media screen and (min-width: 1161px) and (max-width: 1400px) {
+    .home-row-even .home-col {
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+}
 .home-panel .panel-heading a,
 .home-panel .panel-heading a:hover {
     color: white;
