@@ -1,0 +1,7 @@
+PreservedSpecimen,Espécime que foi preservado. [Original: A specimen that has been preserved.]
+FossilSpecimen,Espécime preservado que é um fóssil. [Original: A preserved specimen that is a fossil.]
+LivingSpecimen,Espécime que está vivo. [Original: A specimen that is alive.]
+MaterialSample,"Entidade material que representa, no todo ou em parte, uma entidade de interesse. [Original: A material entity that represents an entity of interest in whole or in part.]"
+MaterialCitation,"Referência ou citação, em publicações científicas, de um espécime, de parte dele ou de vários espécimes. [Original: A reference to or citation of one, a part of, or multiple specimens in scholarly publications.]"
+HumanObservation,Resultado de um processo de observação humana. [Original: An output of a human observation process.]
+MachineObservation,Resultado de um processo de observação por máquina. [Original: An output of a machine observation process.]

@@ -30,6 +30,11 @@
   - [Permissões e Usuários](pt-br/users-roles.md 'Gerenciando Permissões e Funções de Usuários no Tainacan - Tainacan Wiki')
   - [Inserir e editar arquivos](pt-br/inserir-e-editar-arquivos.md 'Inserção e edição de arquivos - Tainacan Wiki')
   - [Interoperabilidade (OAI-PMH)](pt-br/oai-pmh.md 'Coleta de metadados pelo protocolo OAI-PMH - Tainacan Wiki')
+- Guias por tipo de acervo
+  - [Coleções biológicas](pt-br/colecoes-biologicas.md 'Como usar o Tainacan em herbários e coleções biológicas - Tainacan Wiki')
+  - [Coleções museológicas](pt-br/colecoes-museologicas.md 'Como usar o Tainacan na documentação de museus - Tainacan Wiki')
+  - [Coleções artísticas](pt-br/colecoes-artisticas.md 'Como usar o Tainacan em acervos de arte - Tainacan Wiki')
+  - [Coleções arquivísticas](pt-br/colecoes-arquivisticas.md 'Como usar o Tainacan na descrição arquivística - Tainacan Wiki')
 - Páginas, Temas e Blocos
   - [Páginas do Tainacan](pt-br/tainacan-pages.md 'As Páginas geradas pelo plugin Tainacan - Tainacan Wiki')
   - [Temas Compatíveis](pt-br/theme.md 'Os temas que oferecem suporte ao Tainacan')

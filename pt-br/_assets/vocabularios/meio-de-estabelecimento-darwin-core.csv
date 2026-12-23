@@ -1,0 +1,7 @@
+native,Táxon que ocorre dentro da sua área de distribuição natural. [Original: A taxon occurring within its natural range.]
+nativeEndemic,Táxon com distribuição natural restrita a uma única área geográfica. [Original: A taxon with a natural distribution restricted to a single geographical area.]
+nativeReintroduced,"Táxon restabelecido por introdução direta, feita por humanos, numa área que já fez parte da sua distribuição natural, mas onde havia sido extinto. [Original: A taxon re-established by direct introduction by humans into an area that was once part of its natural range, but from where it had become extinct.]"
+introduced,"Estabelecimento de um táxon, por ação humana, numa área que não faz parte da sua distribuição natural. [Original: Establishment of a taxon by human agency into an area that is not part of its natural range.]"
+introducedAssistedColonisation,Estabelecimento de um táxon com a intenção específica de criar uma população silvestre autossustentável numa área que não faz parte da sua distribuição natural. [Original: Establishment of a taxon specifically with the intention of creating a self-sustaining wild population in an area that is not part of the taxon's natural range]
+vagrant,Ocorrência temporária de um táxon muito fora da sua área de distribuição natural ou migratória. [Original: The temporary occurrence of a taxon far outside its natural or migratory range.]
+uncertain,A origem da ocorrência do táxon na área é obscura. [Original: The origin of the occurrence of the taxon in an area is obscure.]
