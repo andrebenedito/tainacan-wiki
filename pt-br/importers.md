@@ -384,6 +384,22 @@ Uma vez terminada a criação do seu arquivo “.csv” com os termos desejados,
 
 10. Uma vez terminado com sucesso o “processo de importação do vocabulário”, vá para a seção de “Taxonomias” e revise se a “Taxonomia” e os “Termos” foram importados como o esperado.
 
+## Importador OAI-PMH
+
+A partir da versão 1.5.2, o importador **OAI-PMH** deixou de ser experimental. Ele traz para uma _“coleção”_ do Tainacan os registros de outro repositório que ofereça o protocolo [OAI-PMH](/pt-br/oai-pmh.md), como DSpace, Omeka ou outra instalação do Tainacan. Cada registro vira um _“item”_ da _“coleção”_ escolhida.
+
+1. Em Repositório → Importadores, escolha **OAI-PMH** (“Importar itens de uma fonte de dados OAI-PMH”);
+2. Escolha a _“coleção”_ de destino, como no importador CSV, e informe o URL base do provedor de dados OAI-PMH, começando com `http://` ou `https://`;
+3. Em **“Registros a serem importados”**, escolha:
+   - **“Um conjunto”**: importa só um conjunto (set). Preencha **“Definição do conjunto”** com o valor do argumento `set` de um endereço `ListRecords`, ou cole um endereço que contenha `set=`;
+   - **“O repositório completo”**: importa todos os registros. Cada conjunto vira um termo de uma _“taxonomia”_ “Conjuntos OAI-PMH”, guardado num _“metadado”_ de valores múltiplos da _“coleção”_;
+4. Na tela de mapeamento, relacione os 15 elementos do Dublin Core e o “Identificador OAI-PMH” aos _“metadados”_ da _“coleção”_. O botão “Criar metadado” cria um _“metadado”_ de texto com valores múltiplos, com o nome do elemento Dublin Core;
+5. Inicie a importação. O andamento aparece em Processos.
+
+> Nota: Valores repetidos de um elemento Dublin Core são mantidos quando o _“metadado”_ de destino aceita valores múltiplos. Num _“metadado”_ de valor único, fica o primeiro valor e os demais são registrados no relatório da importação. Registros apagados e registros sem Dublin Core são ignorados.
+
+> Nota: Cada _“item”_ guarda o seu identificador OAI e a execução que o criou, para que páginas lidas de novo não gerem duplicados. O importador só aceita o formato `oai_dc`, não cria uma _“coleção”_ por conjunto, não atualiza _“itens”_ numa segunda execução e não filtra por período.
+
 ## Importador teste
 
 O “Importador teste” é uma ferramenta útil para usuários que desejam testar funcionalidades do Tainacan, seja para conhecer melhor do que ela é capaz, seja para seguir um roteiro de testes pré-lançamento. Com ele, podemos “criar coleções” com “itens”, “metadados” e “filtros” genéricos de maneira rápida.
