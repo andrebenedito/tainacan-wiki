@@ -8,7 +8,15 @@
 >
 > **Novidades recentes:** importador OAI-PMH, busca enquanto você digita e arrastar e soltar o documento do item ([1.5.2](https://tainacan.org/tainacan-1-5-2-importador-oai-pmh-busca-ao-digitar-e-arrastar-e-soltar-documento/ ":ignore")); texto formatado, documento obrigatório e ordenação por relevância ([1.5](https://tainacan.org/tainacan-1-5-0-texto-formatado-documento-obrigatorio-e-ordenacao-por-relevancia/ ":ignore")). Veja [todas as versões](/pt-br/releases).
 
-Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, alguns links relevantes:
+Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um dos caminhos abaixo ou ir direto aos atalhos.
+
+## Escolha seu caminho
+
+- **Vou montar um acervo:** entenda os [Conceitos Gerais](/pt-br/general-concepts), crie as [Coleções](/pt-br/collections), defina os [Metadados](/pt-br/metadata) e as [Taxonomias](/pt-br/taxonomies) e cadastre os [Itens](/pt-br/items). Se já tem uma planilha, use os [Importadores](/pt-br/importers).
+- **Vou instalar e administrar:** veja a [Hospedagem](/pt-br/hosting), faça a [Instalação](/pt-br/instalacao), ajuste as [Configurações](/pt-br/settings-page) e defina as [Permissões e Usuários](/pt-br/users-roles).
+- **Sou desenvolvedor:** comece pela [Wiki de Desenvolvedores](/dev/) e conheça os [Plugins](/pt-br/plugins) e o [Tainacan CLI](/pt-br/tainacan-cli).
+
+**Guias por tipo de acervo (em preparação):** coleções biológicas, museológicas, artísticas e arquivísticas, cada uma com o vocabulário da sua área.
 
 ## Começar
 
@@ -197,7 +205,13 @@ Você pode navegar ou buscar assuntos específicos no menu lateral. A seguir, al
 
 - **Tem uma dúvida?** Veja as [Perguntas Frequentes](/pt-br/faq) ou pergunte no [fórum da comunidade](https://tainacan.discourse.group/c/suporte/5 ":ignore").
 - **O Tainacan apresentou um erro?** Conte o que aconteceu no [fórum](https://tainacan.discourse.group/c/suporte/5 ":ignore") ou abra uma [issue no GitHub do plugin](https://github.com/tainacan/tainacan/issues ":ignore").
-- **Encontrou um erro nesta wiki?** Avise no [GitHub da wiki](https://github.com/tainacan/tainacan-wiki/issues ":ignore") ou veja [como colaborar](/pt-br/CONTRIBUTING).
+- **Encontrou um erro nesta wiki?** Avise no [GitHub da wiki](https://github.com/tainacan/tainacan-wiki/issues ":ignore").
+
+## Contribua com a wiki
+
+Esta documentação é feita de forma colaborativa, e você pode ajudar: corrigir um erro, atualizar uma imagem ou sugerir um assunto que falta. Não é preciso programar, e dá para editar pelo navegador com uma conta no GitHub.
+
+Veja em [Colabore com esta Wiki](/pt-br/CONTRIBUTING) como fazer.
 
 ## Canais oficiais
 
