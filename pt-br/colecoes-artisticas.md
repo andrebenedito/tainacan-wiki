@@ -51,6 +51,10 @@ Se o acervo faz parte de um museu que envia dados ao INBCM, crie a coleção pel
 - **Deixar o público explorar o acervo:** crie [filtros](/pt-br/filters.md) por artista, técnica e local, e escolha os [modos de visualização](/pt-br/view-modes.md) que valorizam a imagem.
 - **Guardar dados internos:** deixe como “Privado” os metadados de valor de seguro e de localização.
 
+## Quem já usa
+
+O site oficial do Tainacan reúne casos de uso por tipo de acervo. Veja os da categoria [Artístico](https://tainacan.org/tipologia-do-acervo-no-tainacan/artistico/ ":ignore") ou [todos os casos de uso](https://tainacan.org/casos-de-uso/ ":ignore").
+
 ## Vocabulários prontos para baixar
 
 | Vocabulário | O que traz | Fonte |

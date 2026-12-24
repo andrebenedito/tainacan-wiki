@@ -51,6 +51,10 @@ A ficha do museu costuma ter mais campos. O livro do Ibram [Subsídios para elab
 - **Acompanhar quem alterou uma ficha:** consulte as [Atividades](/pt-br/activities.md).
 - **Mostrar ao público só o que pode ser mostrado:** deixe como “Privado” os metadados de uso interno, como localização e valor de seguro.
 
+## Quem já usa
+
+O site oficial do Tainacan reúne casos de uso por tipo de acervo. Veja os da categoria [Museológico](https://tainacan.org/tipo-de-acervo-no-tainacan/museologico/ ":ignore") ou [todos os casos de uso](https://tainacan.org/casos-de-uso/ ":ignore").
+
 ## Vocabulários prontos para baixar
 
 | Vocabulário | O que traz | Fonte |

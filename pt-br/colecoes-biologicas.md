@@ -52,6 +52,10 @@ O metadado do tipo Data pede dia, mês e ano. Se muitas etiquetas trazem só o a
 - **Proteger a localidade de espécies ameaçadas:** deixe os metadados de localidade e coordenadas com o “Status” **“Privado”**. Eles continuam visíveis para a equipe com permissão.
 - **Levar os dados para outro sistema:** use os [exportadores](/pt-br/exporters.md). O arquivo CSV sai com os nomes dos seus metadados. Para enviá-lo a uma rede de biodiversidade, troque os cabeçalhos pelos termos do Darwin Core.
 
+## Quem já usa
+
+O site oficial do Tainacan reúne casos de uso por tipo de acervo. Veja os da categoria [Biociência](https://tainacan.org/tipologia-do-acervo-no-tainacan/biociencia/ ":ignore"), a mais próxima das coleções biológicas, ou [todos os casos de uso](https://tainacan.org/casos-de-uso/ ":ignore").
+
 ## Vocabulários prontos para baixar
 
 | Vocabulário | O que traz | Fonte |

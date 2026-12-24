@@ -65,6 +65,10 @@ A NOBRADE tem 28 elementos, sete deles obrigatórios. Um dos obrigatórios não 
 - **Tornar os PDFs pesquisáveis:** veja como [buscar no conteúdo dos documentos](/pt-br/indexing-pdf.md).
 - **Compartilhar as descrições:** o Tainacan entrega registros em Dublin Core por [OAI-PMH](/pt-br/oai-pmh.md). Para o [Diretório Brasil de Arquivos (Dibrarq)](https://www.gov.br/conarq/pt-br/centrais-de-conteudo/publicacoes/Dibrarq_manual_FINAL_19082214h22.pdf), que recebe um CSV no padrão do AtoM, exporte a coleção e ajuste os cabeçalhos conforme o manual.
 
+## Quem já usa
+
+O site oficial do Tainacan reúne casos de uso por tipo de acervo. Veja os da categoria [Arquivístico](https://tainacan.org/tipo-de-acervo-no-tainacan/arquivistico/ ":ignore") ou [todos os casos de uso](https://tainacan.org/casos-de-uso/ ":ignore").
+
 ## Vocabulários prontos para baixar
 
 | Vocabulário | O que traz | Fonte |
