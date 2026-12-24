@@ -108,7 +108,9 @@ Se você já criou alguma página com ele então já conhece o template `Default
 
 Estes elementos podem ser indesejados em algumas situações. Suponhamos que você queira montar uma versão customizada da página inicial do seu repositório. Neste caso, é possível utilizar o template `Landing`, que da lista acime exibe apenas os itens **1**, **5** e **6**. Já o template `Landing with Breadcrumb` adiciona o item **2** à esta lista:
 
-![Exemplos de usos dos templates](/_assets/gifs/gutenberg_page_templates.gif)
+Os templates disponíveis dependem do tema. O Blocksy, por exemplo, não oferece templates de página: no lugar deles, ele traz as **"Configurações da página Blocksy"**, um painel no editor em que você pode, entre outras coisas, desativar o cabeçalho e o rodapé só daquela página. O resultado é parecido com o do template `Landing`:
+
+![Página no editor com as Configurações da página Blocksy, primeiro no padrão e depois sem cabeçalho e sem rodapé](/_assets/gifs/gutenberg_page_templates-ptbr.gif)
 
 ### WYSIWYG ou as Diferenças entre Editor e a Página
 
