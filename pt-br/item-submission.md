@@ -179,9 +179,9 @@ Para proteger seu site deste tipo de ataque, recomendamos fortemente o uso de um
 
 ### Configurando o reCAPTCHA no seu site
 
-No painel administrativo do Tainacan, vá em "Outros" -> "Configurações" e procure a seção "Formulário de Submissão de Itens com reCAPTCHA". Acessando ele, você encontrar dois campos que precisam ser preenchidos: A _chave do site_ e a _palavra secreta do site_.
+No painel administrativo do Tainacan, vá em "Outros" -> "Configurações" e procure a seção "Formulários de Submissão de Item com reCAPTCHA". Nela, você encontrará dois campos que precisam ser preenchidos: "Chave do Site do Google reCAPTCHA" e "Chave Secreta do Google reCAPTCHA".
 
-![Captura de tela do painel onde é configurado o site para usar o reCAPTCHA nos formulários de submissão de itens](pt-br/_assets/images/submissao-itens-captcha-1.png)
+![Captura de tela do painel onde é configurado o site para usar o reCAPTCHA nos formulários de submissão de itens](/_assets/images/submissao-itens-captcha-1-ptbr.png)
 
 Ambos os “campos” são obtidos no site do reCAPTCHA, quando você cadastra seu site neste link: https://www.google.com/reCAPTCHA/admin/create. Não esqueça de clicar em “Salvar alterações” ao concluir esta etapa.
 
