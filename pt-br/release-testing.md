@@ -20,10 +20,10 @@ Este roteiro é destinado para a realização de testes que verifiquem o funcion
 
 Há vários tipos de testes que podem ser feitos para cobrir o máximo de funcionalidades possíveis. Todos começam com as seguintes etapas básicas:
 
-![Menu de Admin do Tainacan](/_assets/images/release-testing-1.png ':class=alignright')
+![Menu de Admin do Tainacan](/_assets/images/release-testing-1-ptbr.png ':class=alignright')
 
 1. Acesse o **painel de controle do WordPress** onde a sua versão de testes do plugin Tainacan está instalada e ativada (geralmente, o endereço do seu site + `/wp-admin`);
-2. Na barra lateral esquerda, clique em **Diagnóstico da Instalação** na seção Tainacan:
+2. No menu do Tainacan, abra **Outros** e clique em **Diagnóstico do Sistema**;
 3. Verifique se a instalação está com os requisitos recomendados para o funcionamento do _Plugin do Tainacan_.
 4. Baixe o arquivo de log no botão `Baixar Log` para **anexar estas informações** ao Relatório de Testes.
 5. Na barra lateral esquerda, clique em Tainacan:

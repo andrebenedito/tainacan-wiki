@@ -187,7 +187,7 @@ Para cada “coleção” você pode configurar um conjunto diferente de metadad
 
 7. Clique em “Concluir” para salvar a alteração.
 
-   ![Botão “Concluir”, para salvar a alteração de status da coleção para removê-la do lixo](pt-br\_assets\images\salvar-alteracao-de-status-da-colecao.png)
+   ![Botão “Concluir”, para salvar a alteração de status da coleção para removê-la do lixo](/_assets/images/salvar-alteracao-de-status-da-colecao-ptbr.png)
 
 ### Excluir coleções permanentemente
 
