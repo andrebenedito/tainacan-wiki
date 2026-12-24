@@ -201,6 +201,25 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
     </div>
 </div>
 
+## Casos de uso
+
+Veja como outras instituições usam o Tainacan. No site oficial, os casos estão organizados por tipo de acervo:
+
+<div class="three-columns-list">
+
+- [Museológico](https://tainacan.org/tipo-de-acervo-no-tainacan/museologico/ ":ignore")
+- [Arquivístico](https://tainacan.org/tipo-de-acervo-no-tainacan/arquivistico/ ":ignore")
+- [Bibliográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/bibliografico/ ":ignore")
+- [Artístico](https://tainacan.org/tipologia-do-acervo-no-tainacan/artistico/ ":ignore")
+- [Histórico](https://tainacan.org/tipo-de-acervo-no-tainacan/historico/ ":ignore")
+- [Fotográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/fotografico/ ":ignore")
+- [Audiovisual](https://tainacan.org/tipo-de-acervo-no-tainacan/audiovisual/ ":ignore")
+- [Científico](https://tainacan.org/tipologia-do-acervo-no-tainacan/cientifico/ ":ignore")
+
+</div>
+
+Veja também [todos os casos de uso](https://tainacan.org/casos-de-uso/ ":ignore") ou [envie o caso da sua instituição](https://tainacan.org/formulario-de-submissao-de-itens-nos-casos-de-uso/ ":ignore").
+
 ## Precisa de ajuda?
 
 - **Tem uma dúvida?** Veja as [Perguntas Frequentes](/pt-br/faq) ou pergunte no [fórum da comunidade](https://tainacan.discourse.group/c/suporte/5 ":ignore").
