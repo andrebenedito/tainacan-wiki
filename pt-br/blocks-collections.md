@@ -15,25 +15,25 @@ Para apresentar várias coleções em sequência e ainda dar um ar mais "dinâmi
 
 ### Configurações Iniciais do Bloco
 
-![Selecionando as coleções no bloco](/_assets/gifs/blocks-collections-carousel-1.gif)
+![Selecionando as coleções no bloco](/_assets/gifs/blocks-collections-carousel-1-ptbr.gif)
 
-Para começar, escolha as coleções que serão adicionadas ao bloco. Você adiciona coleções através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima da coleção inserida.
+Para começar, escolha as coleções que serão adicionadas ao bloco. Você adiciona coleções através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima da coleção inserida. Depois da primeira escolha, o botão da barra do bloco passa a se chamar "Adicionar mais coleções".
 
 Com as coleções carregadas, você pode notar que o carrossel não se move. Na verdade, ele só é ativado na versão publicada ou pré-visualização do post ou página. Aqui no editor, você verá uma lista comum com scroll. Observe que ao clicar em uma coleção, o link te leva para a [Lista de Itens da Coleção](/pt-br/tainacan-pages#páginas-de-itens-de-uma-coleção) ou para sua página especial configurada. Agora, podemos realizar uma série de configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo. 
 
 ### Modos de Visualização da Coleção
 
-![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-collections-carousel-2.gif)
+![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-collections-carousel-2-ptbr.gif)
 
-Por padrão o Carrossel de Coleções vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da coleção. Assim, o bloco te apresenta uma prévia de como é aquela coleção. Se ao invés da **Grade de Itens** você desejar exibir a **Miniatura da Coleção**, basta trocar nas configurações do bloco na barra lateral do editor.
+Por padrão o Carrossel de Coleções vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da coleção. Assim, o bloco te apresenta uma prévia de como é aquela coleção. Se ao invés da **Grade de Itens** você desejar exibir a **Miniatura** da coleção, basta trocar nas configurações do bloco na barra lateral do editor.
 
 ### Opções do Carrossel
 
-Como em outros blocos, você pode escolher exibir ou não o nome da coleção abaixo da miniatura. As demais opções disponiveis pelo carrossel estão relacionadas à sua reprodução. São elas:
+Como em outros blocos, você pode escolher exibir ou não o nome da coleção abaixo da miniatura, com a opção "Esconder nome", que vem ligada por padrão. As demais opções disponiveis pelo carrossel estão relacionadas à sua reprodução. São elas:
 
-* Loop Slides - Fazer com que, ao atingir o final da lista, o carrossel volte para o início;
-* Auto Play - Reproduzir automaticamente o carrossel;
-* Intervalo de tempo entre cada troca de coleção;
+* "Fazer loop do último item para o primeiro" - Fazer com que, ao atingir o final da lista, o carrossel volte para o início;
+* "Auto Play" - Reproduzir automaticamente o carrossel;
+* Intervalo, em segundos, entre cada troca de coleção;
 * Posição das Setas: De que maneira as setas de navegação do carrossel devem estar dispostas;
 
 <br>
@@ -50,11 +50,11 @@ Com o bloco Lista de Coleções, você seleciona manualmente quais itens deseja 
 
 ### Configurações Iniciais do Bloco
 
-Para começar, escolha as coleções que serão adicionados ao bloco. Você adiciona coleções através do modal e as remove na própria lista, clicando no botão com "X" que aparece acima da coleção inserida. Ao clicar em uma coleção, o link te leva para a [Lista de Itens da Coleção](/pt-br/tainacan-pages#páginas-de-itens-de-uma-coleção) ou para sua página especial configurada.
+Para começar, clique em "Selecione as coleções" e escolha as coleções que serão adicionadas ao bloco. Você adiciona coleções através do modal e as remove na própria lista, clicando no botão com "X" que aparece acima da coleção inserida. Ao clicar em uma coleção, o link te leva para a [Lista de Itens da Coleção](/pt-br/tainacan-pages#páginas-de-itens-de-uma-coleção) ou para sua página especial configurada.
 
 Com as coleções carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo. 
 
-![Configurações Iniciais do Bloco](/_assets/gifs/blocks-collections-list-1.gif)
+![Configurações Iniciais do Bloco](/_assets/gifs/blocks-collections-list-1-ptbr.gif)
 
 ### Configurações da Exibição de Coleções
 
@@ -68,6 +68,6 @@ O modo padrão é a grade de coleções, que mostrará as miniaturas das coleç�
 
 #### ** Lista de Coleções **
 
-A lista de coleções permite uma visão mais simplificada, com miniaturas menores (54px _x_ 54px) e os nomes ao lado. Neste modo, você pode escolher não mostrar a miniatura, o ideal para coleções que não possuem imagens. 
+A lista de coleções permite uma visão mais simplificada, com miniaturas menores (54px _x_ 54px) e os nomes ao lado. Neste modo, a opção "Imagem" permite não mostrar a miniatura, o ideal para coleções que não possuem imagens. Ela só aparece no modo lista. 
 
 <!-- tabs:end -->
