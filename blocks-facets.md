@@ -24,11 +24,11 @@ Atualmente o Tainacan oferece um bloco de faceta:
 
 Para começar, escolha a origem da busca por metadados. Você pode procurar tanto por metadados nível repositório quando de uma coleção específica. Feito isto, serão listados os metadados daquela fonte. Agora escolha de qual deles deverão ser carregadas as facetas relacionadas. Se a sua escolha for um metadado tipo Taxonomia, aparecerão as imagens configuradas para os termos e os links levarão para a [Lista de Itens do Termo](/pt-br/tainacan-pages#páginas-de-itens-de-um-termo). Caso contrário, não haverão imagens e os links levarão para uma versão filtrada da [Lista de Itens da Coleção](/pt-br/tainacan-pages#páginas-de-itens-de-uma-coleção) ou da [Lista de Itens do Repositório](/pt-br/tainacan-pages#página-de-items-do-repositório).
 
-![Configurações Iniciais do Bloco](/pt-br/_assets/gifs/blocks-facets-list-1.gif)
+![Configurações Iniciais do Bloco](/_assets/gifs/blocks-facets-list-1-en.gif)
 
 Com as facetas carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo.
 
-![Lista de Configurações do Bloco Facetas](/pt-br/_assets/images/blocks_facets_list_1.png ':size=200 :class=alignright')
+![Lista de Configurações do Bloco Facetas](/_assets/images/blocks_facets_list_1-en.png ':size=200 :class=alignright')
 
 ### Configurações do Gerais das Facetas
 
@@ -36,7 +36,7 @@ Por padrão, são carregadas apenas 12 facetas no seu bloco. Para carregar mais 
 
 <div style="max-width: calc(100% - 240px);">
 
-![Configurando o carregamento de facetas](/pt-br/_assets/gifs/blocks-facets-list-2.gif)
+![Configurando o carregamento de facetas](/_assets/gifs/blocks-facets-list-2-en.gif)
 
 </div>
 
@@ -53,19 +53,19 @@ Este bloco oferece três modos de visualização. Para todos eles é possível h
 
 O modo padrão é a grade de facetas, que mostrará as miniaturas das facetas (185px _x_ 185px) relacionadas a termos de taxonomias, com seus nomes e número de itens abaixo. Neste modo, você pode configurar se deve ou não ser mostrado a imagem da faceta e se deseja um espaço maior entre as facetas. Lembrando que quanto maior o espaçamento, menos facetas cabem por linha.
 
-![Configurando o bloco no modo grade](/pt-br/_assets/gifs/blocks-facets-list-3.gif)
+![Configurando o bloco no modo grade](/_assets/gifs/blocks-facets-list-3-en.gif)
 
 #### ** Lista de Facetas **
 
 A lista de facetas permite uma visão mais simplificada, com miniaturas menores (54px _x_ 54px) e os nomes ao lado. Neste modo, você pode escolher não mostrar a miniatura, o ideal para facetas que não possuem imagens. 
 
-![Configurando o bloco no modo lista](/pt-br/_assets/gifs/blocks-facets-list-4.gif)
+![Configurando o bloco no modo lista](/_assets/gifs/blocks-facets-list-4-en.gif)
 
 #### ** Nuvem de Facetas **
 
 Por fim, o bloco de facetas possui um modo especial, inspirado nas _nuvens de tags_ frequentemente vistas em blogs. Com ele, a lista de facetas é mostrada centralizada e cada faceta tem um tamanho de fonte ajustado segundo uma razão de quantos itens estão associados à ela. Assim, facetas com vários itens tem proporcionalmente maior destaque. Esta proporção pode ser ajustada no painel lateral ao lado, na opção **Taxa de Crescimento** das configurações da nuvem.
 
-![Configurando o bloco no modo nuvem](/pt-br/_assets/gifs/blocks-facets-list-5.gif)
+![Configurando o bloco no modo nuvem](/_assets/gifs/blocks-facets-list-5-en.gif)
 
 <!-- tabs:end -->
 

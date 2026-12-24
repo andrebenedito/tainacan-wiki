@@ -17,7 +17,7 @@ Para apresentar várias coleções em sequência e ainda dar um ar mais "dinâmi
 
 ### Configurações Iniciais do Bloco
 
-![Selecionando as coleções no bloco](/pt-br/_assets/gifs/blocks-collections-carousel-1.gif)
+![Selecionando as coleções no bloco](/_assets/gifs/blocks-collections-carousel-1-en.gif)
 
 Para começar, escolha as coleções que serão adicionadas ao bloco. Você adiciona coleções através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima da coleção inserida.
 
@@ -25,7 +25,7 @@ Com as coleções carregadas, você pode notar que o carrossel não se move. Na 
 
 ### Modos de Visualização da Coleção
 
-![Vendo o carrossel em ação no tema](/pt-br/_assets/gifs/blocks-collections-carousel-2.gif)
+![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-collections-carousel-2-en.gif)
 
 Por padrão o Carrossel de Coleções vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da coleção. Assim, o bloco te apresenta uma prévia de como é aquela coleção. Se ao invés da **Grade de Itens** você desejar exibir a **Miniatura da Coleção**, basta trocar nas configurações do bloco na barra lateral do editor.
 
@@ -56,7 +56,7 @@ Para começar, escolha as coleções que serão adicionados ao bloco. Você adic
 
 Com as coleções carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo. 
 
-![Configurações Iniciais do Bloco](/pt-br/_assets/gifs/blocks-collections-list-1.gif)
+![Configurações Iniciais do Bloco](/_assets/gifs/blocks-collections-list-1-en.gif)
 
 ### Configurações da Exibição de Coleções
 

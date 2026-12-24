@@ -20,7 +20,7 @@ Para apresentar vários termos em sequência e ainda dar um ar mais "dinâmico" 
 
 ### Configurações Iniciais do Bloco
 
-![Selecionando os termos no bloco](/pt-br/_assets/gifs/blocks-terms-carousel-1.gif)
+![Selecionando os termos no bloco](/_assets/gifs/blocks-terms-carousel-1-en.gif)
 
 Para começar, escolha a Taxonomia de onde serão carregados os termos. Feito isto, escolha os termos que serão adicionados ao bloco. Você adiciona termos através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima do termo inserido.
 
@@ -28,7 +28,7 @@ Com os termos carregadas, você pode notar que o carrossel não se move. Na verd
 
 ### Modos de Visualização do Termo
 
-![Vendo o carrossel em ação no tema](/pt-br/_assets/gifs/blocks-terms-carousel-2.gif)
+![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-terms-carousel-2-en.gif)
 
 Por padrão o Carrossel de Termos, assim com o [Carrossel de Coleções](/pt-br/blocks-collections#carrossel-de-coleções), vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da lista deste termo. Assim, o bloco te apresenta uma prévia de como é aquela listagem. Se ao invés da **Grade de Itens** você desejar exibir a **Imagem do Termo**, basta trocar nas configurações do bloco na barra lateral do editor.
 
@@ -59,7 +59,7 @@ Para começar, escolha a Taxonomia de onde serão carregados os termos. Feito is
 
 Com os itens carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo. 
 
-![Configurações Iniciais do Bloco](/pt-br/_assets/gifs/blocks-terms-list-1.gif)
+![Configurações Iniciais do Bloco](/_assets/gifs/blocks-terms-list-1-en.gif)
 
 ### Configurações da Exibição de Termos
 

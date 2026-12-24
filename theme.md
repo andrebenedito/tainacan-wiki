@@ -67,7 +67,7 @@ The second most recommended that we mention here is not a child theme, but a pop
 - Automatic "More" dropdown button added to menu when number of items doesn't fit into current screen;
 - Many other layout options available thanks to the theme features;
 
-![Some screens from Blocksy theme](/pt-br/_assets/gifs/themes-blocksy.gif)
+![Some screens from Blocksy theme](/_assets/gifs/themes-blocksy-en.gif)
 
 ### Identidade do Governo (IDG-WP)
 

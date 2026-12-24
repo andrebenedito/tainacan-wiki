@@ -14,7 +14,7 @@ In late 2018, WordPress 5.0 introduced its new Post and Page editor to the world
 
 It's focused on providing a dynamic and visual way to edit content. In this editor, all elements of a page, from the simplest paragraphs to the most complex image gallery, are called "**Blocks**". With it, it becomes easy to build a collection launch post, using images with different alignments, columns, text grids, maps, titles, or more eye-catching buttons. In addition, [there are various existing plugins](https://br.wordpress.org/plugins/browse/blocks/ ":ignore") for WordPress that offer you new rich and attractive blocks.
 
-![List of Tainacan Gutenberg Blocks](pt-br/_assets/images/gutenberg-blocks-list.jpg ':size=450 :class=alignright')
+![List of Tainacan Gutenberg Blocks](/_assets/images/gutenberg-blocks-list-en.png ':size=450 :class=alignright')
 
 ## Tainacan Blocks
 
@@ -43,13 +43,13 @@ To use any of the blocks, simply edit a post or page and look for one of our blo
 
 Before you start exploring Tainacan blocks, however, it might be useful to understand some general concepts. The figure below shows the sessions related to your block when inserted in the editor:
 
-![Sessions related to the block in the editor](/pt-br/_assets/images/gutenberg-blocks-sections.jpg)
+![Sessions related to the block in the editor](/_assets/images/gutenberg-blocks-sections-en.png)
 
 1. This is the top bar of your block. It usually contains settings such as the display mode, block alignment, as well as options to delete, insert blocks before or after, and create a block group;
 2. This is the content area of the block itself. When active — that is, clicked, in focus — Tainacan blocks generally have a gray area with the main configuration to be made (usually choosing a data source, such as a collection). This area does not appear in the final version of the post, which can be observed by moving the focus away from the block;
 3. This is the editor's sidebar where, in addition to document settings, the options for the currently active block are located. It contains various types of block-related options. All blocks have an advanced setting at the end of this session that allows assigning classes to blocks, which can be used for advanced CSS customizations.
 
-![List of Possible Block Alignments](pt-br/_assets/images/gutenberg-blocks-alignments.png ':size=250 :class=alignright')
+![List of Possible Block Alignments](/_assets/images/gutenberg-blocks-alignments-en.png ':size=250 :class=alignright')
 
 ### Block Alignments
 
@@ -59,7 +59,7 @@ In general, a block starts with the "Center" setting by default. When you select
 
 The "Wide width" and "Full width" options are useful for themes that offer templates with wide margins that can be extended. The following figure demonstrates this:
 
-![List of Possible Block Alignments](/pt-br/_assets/images/gutenberg-wide-alignment.jpg)
+![List of Possible Block Alignments](/_assets/images/gutenberg-wide-alignment-en.png)
 
 The theme (Tainacan Interface) has a side margin that limits the post width to 1400px. In addition, within the post itself there is an internal margin that further reduces the width of the text body. Using "Wide width" in the [Items Carousel Block](#carrossel-de-itens) above, we extend the text body margin a bit, to give it prominence. But we can go further. Using "Full width", we make the [Collection Items Block](#lista-de-itens-da-coleção) just below, occupy the entire available width, overflowing the post margins. This feature is widely used to present visual highlights on your page, or to compose custom headers.
 
@@ -84,7 +84,9 @@ If you have already created a page with it, then you already know the `Default` 
 
 These elements may be undesirable in some situations. Suppose you want to create a customized version of your repository's homepage. In this case, you can use the `Landing` template, which from the list above displays only items **1**, **5**, and **6**. The `Landing with Breadcrumb` template adds item **2** to this list:
 
-![Examples of template uses](pt-br/_assets/gifs/gutenberg_page_templates.gif)
+The available templates depend on the theme. Blocksy, for example, has no page templates: instead, it offers its own page settings panel in the editor, where you can, among other things, use **Disable Header** and **Disable Footer** for that page only. The result is similar to the `Landing` template:
+
+![A page in the editor with the Blocksy page settings, first with the defaults and then without header and footer](/_assets/gifs/gutenberg_page_templates-en.gif)
 
 ### WYSIWYG or the Differences Between Editor and Page
 
