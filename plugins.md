@@ -21,7 +21,7 @@ Our plugin plugins so far are not submited to the WordPress oficial repository o
 
 A visual way of installing downloaded plugins is to go to your WordPress admin panel, move into Plugins section on the sidebar and click on "Add new". This will show you the list of plugins, above it you have the button "Upload Plugin", where you will select you `.zip` file.
 
-![Instaling a Plugin via WordPress Panel](/_assets/images/plugins_1.png)
+![Instaling a Plugin via WordPress Panel](/_assets/images/plugins_1-en.png)
 
 ### Instaling a Plugin via WP-CLI
 

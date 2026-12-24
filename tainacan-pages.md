@@ -16,7 +16,7 @@ As you create Collections, Items, and Terms, you will automatically have access 
 
 ## Tainacan's Special Pages
 
-![Set of screenshots exemplifying Tainacan's special pages](/pt-br/_assets/images/paginas_especiais_tainacan.png ':class=alignwide')
+![Set of screenshots exemplifying Tainacan's special pages](/_assets/images/paginas_especiais_tainacan-en.png ':class=alignwide')
 
 ### Collections Page
 
