@@ -9,7 +9,7 @@ Apesar de poder ser uma URL para uma fonte externa, um item no Tainacan costuma 
 
 Todas os arquivos utilizados no Tainacan também podem ser visualizados na _“Biblioteca de Mídia do WordPress”_, mas existem diferenças entre o fluxo de inserção feito pela bilioteca de mídias e pelo próprio Tainacan. A imagem a seguir nos auxilia a entender um pouco o que acontece por trás dos panos:
 
-![Diferenças no fluxo de upload de arquivos](pt-br/_assets/images/uploads.png  ':class=alignwide')
+![Diferenças no fluxo de upload de arquivos](/_assets/images/uploads-en.png  ':class=alignwide')
 
 Ao se enviar uma arquivo diretamente para a _“Biblioteca de Mídia do WordPress”_, este arquivo é armazenado na estrutura de pastas de uploads do _WordPress_, seguindo um sistema de pastas como o demonstrado, onde os arquivos estão organizados por data. Esta organização pode ser alterada no próprio _WordPress_ ou por uso de plugins.
 
@@ -43,7 +43,7 @@ Como mencionado, todos os arquivos utilizados no Tainacan ficam armazenados na _
 
 4. Arraste ou selecione a _“imagem”_ que deseja adicionar.
 
-   ![Inserir imagem na biblioteca](_assets/gifs/inserindo-imagens-biblioteca.gif)
+   ![Inserir imagem na biblioteca](/_assets/gifs/inserindo-imagens-biblioteca-en.gif)
 
 ### Editar imagens
 
@@ -71,7 +71,7 @@ Como mencionado, todos os arquivos utilizados no Tainacan ficam armazenados na _
 
    **“Recorte da imagem”**.
 
-![Inserir imagen na biblioteca](_assets/gifs/editando-imagens-biblioteca.gif)
+![Inserir imagen na biblioteca](/_assets/gifs/editando-imagens-biblioteca-en.gif)
 
 ---
 
@@ -89,21 +89,21 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
 
 1. Acesse o painel de controle do _WordPress_;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Acesse o painel de controle](/_assets/images/050-en.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Acesse o painel de controle](/_assets/images/051-en.png)
 
 3. Selecione uma coleção;
 
 4. Selecione o _“item”_ desejado e clique em _“Editar item”_;
 
-   ![Acesse o painel de controle](_assets\images\selecione_a_imagem.png)
+   ![Acesse o painel de controle](/_assets/images/selecione_a_imagem-en.png)
 
 5. Clique em _“Arquivo”_;
 
-   ![Acesse o painel de controle](_assets\images\138.png)
+   ![Acesse o painel de controle](/_assets/images/138-en.png)
 
 6. Selecione uma _“imagem”_ que já se encontra na _“Biblioteca de mídia”_ ou envie uma _“imagem”_ do seu computador;
 
@@ -133,7 +133,7 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
    
 8. No canto inferior direito da tela clique em:
 
-![Acesse o painel de controle](_assets\images\141.png)
+![Acesse o painel de controle](/_assets/images/141-en.png)
 
 - **“Enviar para a lixeira”**, para que o _“item”_ seja enviado para a lixeira;
 - **“Voltar para rascunho”**, para que o _“item”_ tenha seu _status_ alterado para _“rascunho”_;
@@ -143,11 +143,11 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
 
 1. Acesse o _“painel de controle”_ do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Acesse o painel de controle](/_assets/images/050-en.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Acesse o painel de controle](/_assets/images/051-en.png)
 
 3. Selecione uma _“coleção”_;
 
@@ -166,11 +166,11 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
    
 5. Clique em “Ações em massa” e então em “Editar itens selecionados em sequência”;
 
-   ![Acesse o painel de controle](_assets\images\143.png)
+   ![Acesse o painel de controle](/_assets/images/143-en.png)
 
 6. Clique em “Arquivo”
 
-   ![Acesse o painel de controle](_assets\images\138.png)
+   ![Acesse o painel de controle](/_assets/images/138-en.png)
 
 7. Selecione uma “imagem” que já se encontra na “Biblioteca de mídia” ou envie uma “imagem” do seu computador;
 
@@ -199,7 +199,7 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
 
    III. “Atualizar”, para confirmar as alterações realizadas no “item” e ir para o próximo.
 
-   ![Acesse o painel de controle](_assets\images\144.png)
+   ![Acesse o painel de controle](/_assets/images/144-en.png)
 
 ### Adição em massa de arquivos
 

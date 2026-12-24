@@ -161,17 +161,17 @@ De imediato é possível que você deseje dar mais espaço para a sua lista, o q
 <div style="display: flex; align-items: center; justify-contents: space-evenly;">
 <div style="margin: 0 12px">
 
-![Exemplo da lista configurada 1](pt-br/_assets/images/blocks-faceted-search-2.jpg)
+![Exemplo da lista configurada 1](/_assets/images/blocks-faceted-search-2-en.png)
 
 </div>
 <div style="margin: 0 12px">
 
-![Exemplo da lista configurada 2](pt-br/_assets/images/blocks-faceted-search-3.jpg)
+![Exemplo da lista configurada 2](/_assets/images/blocks-faceted-search-3-en.png)
 
 </div>
 <div>
 
-![Exemplo da lista configurada 3](pt-br/_assets/images/blocks-faceted-search-4.jpg)
+![Exemplo da lista configurada 3](/_assets/images/blocks-faceted-search-4-en.png)
 
 </div>
 </div>
