@@ -67,7 +67,7 @@ O segundo tema mais recomendado que mencionamos aqui não é um tema filho, mas 
 - Botão de "Mais" no menu do cabeçalho quando o nuḿero de itens não cabe na tela;
 - Várias outras opções de personalização do layout disponíveis pelo tema;
 
-![Algumas telas do tema Blocksy](/_assets/gifs/themes-blocksy.gif)
+![Algumas telas do tema Blocksy](/_assets/gifs/themes-blocksy-ptbr.gif)
 
 ### Identidade do Governo (IDG-WP)
 

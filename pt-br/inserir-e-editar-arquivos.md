@@ -52,23 +52,17 @@ Como mencionado, todos os arquivos utilizados no Tainacan ficam armazenados na _
 
 4. Clique em `Editar imagem`;
 
-5. Realize as edições desejadas:
+5. Realize as edições desejadas, com os botões no topo da imagem:
 
-   **“Recortar”**;
+   **“Recortar”**: arraste sobre a imagem para escolher a área, ou preencha os campos de **“Recortar imagem”**, e clique em **“Aplicar recorte”**;
 
-   **“Rotacionar para a esquerda”**;
+   **“Scale”**: abre **“Redimensionar a imagem”**, para mudar a largura e a altura;
 
-   **“Rotacionar para a direita”**;
+   **“Rotação da imagem”**: abre um menu com as opções de girar 90° à esquerda, girar 90° à direita, **“Gire 180°”**, **“Virar na vertical”** e **“Virar na horizontal”**.
 
-   **“Virar na vertical”**;
+6. Clique em **“Salvar edição”**. Se mudar de ideia, use **“Desfazer”** ou **“Cancelar edição”**.
 
-   **“Virar na horizontal”**;
-
-   **“Redimensionar a imagem”**;
-
-   **“Recorte da imagem”**.
-
-![Inserir imagen na biblioteca](_assets/gifs/editando-imagens-biblioteca.gif)
+![Editar imagem na biblioteca](_assets/gifs/editando-imagens-biblioteca.gif)
 
 ---
 

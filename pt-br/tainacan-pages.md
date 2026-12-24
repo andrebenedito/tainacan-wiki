@@ -6,6 +6,8 @@ Com o plugin Tainacan ativado em seu WordPress, algumas páginas especiais passa
 * Página de todos os Items do Repositório `/itens`;
 * Páginas de Itens de uma Coleção de slug *nome-da-colecao* `/nome-da-colecao`;
 * Páginas de Itens com algum metadado Taxonomia de slug *nome-da-taxonomia* que tenham um Termo de slug *nome-do-termo* `/nome-da-taxonomia/nome-do-termo`;
+* Página de Taxonomias `/taxonomias`;
+* Páginas de Termos de uma Taxonomia de slug *nome-da-taxonomia* `/taxonomias/nome-da-taxonomia`;
 
 A medida que você cria Coleções, Itens e Termos, automaticamente já poderá ter acesso no seu site nestes endereços. Em geral, no painel administrativo do Tainacan, você encontra links para estas páginas em botões com ícones de olho (como o que se encontra no topo direito desta página). Para além disso, também é possível configurar suas *próprias páginas* apresentando suas coleções ou explicando algo sobre seu repositório. São dois caminhos diferentes, mas que estão à sua disposição graças à **integração do Tainacan com o WordPress**. Saiba mais a seguir:
 
@@ -14,13 +16,13 @@ A medida que você cria Coleções, Itens e Termos, automaticamente já poderá 
 
 ## As páginas Especiais do Tainacan
 
-![Conjunto de captura de telas exemplificando as páginas especiais do Tainacan, no  tema Tainacan Interface](/_assets/images/paginas_especiais_tainacan.png ':class=alignwide')
+![Conjunto de capturas de tela das páginas especiais do Tainacan no tema Blocksy: lista de coleções, itens da coleção, página do item, itens do repositório, lista de taxonomias, termos da taxonomia e itens do termo](/_assets/images/paginas-especiais-tainacan.png ':class=alignwide')
 
 ### Página de Coleções
 
 `/colecoes` ou `/collections`, caso sua instalação esteja em inglês.
 
-Disponível no seu site a partir do momento em que é criada uma coleção, esta página lista suas coleções com opções de ordenação, busca, paginação e visualização em tabela ou cartões. É uma boa maneira de prover ao público uma visão sistemática de quais coleções existem no seu repositório.
+Disponível no seu site a partir do momento em que é criada uma coleção, esta página lista suas coleções. Dependendo do tema, ela pode trazer opções de ordenação, busca, paginação e visualização em tabela ou cartões: o tema Tainacan Interface oferece essas opções, enquanto o Blocksy mostra uma lista simples. É uma boa maneira de prover ao público uma visão sistemática de quais coleções existem no seu repositório.
 
 ### Página de Items do Repositório
 
@@ -50,3 +52,15 @@ Observe que a lista de itens é então a página de uma coleção em si. Se voc�
 Similar à lista de itens de uma coleção, esta página mostra todos os itens que possuem algum metadado tipo taxonomia e que tenham neste metadado um termo específico. A principal diferença da lista da coleção é que o cabeçalho terá a imagem e descrição do termo, configurável no seu formulário de edição.
 
 Esta página é uma excelente maneira de trazer o conceito de "Exposições" multi-coleção para o seu repositório. Por exemplo, se você tiver uma coleção de pinturas e uma coleção de arquitetura com diferentes metadados, mas tiver em ambos um metadado da Taxonomia **Movimento artístico**, você pode ver todos os itens do termo **Movimento renascentista** em um só lugar, agregando aí itens das duas coleções. 
+
+### Página de Taxonomias
+
+`/taxonomias` ou `/taxonomies`, caso sua instalação esteja em inglês.
+
+Lista as taxonomias do repositório. Ao clicar numa taxonomia, você vai para a lista dos seus termos.
+
+### Páginas de Termos de uma Taxonomia
+
+`/taxonomias/nome-da-taxonomia`
+
+Lista os termos de uma taxonomia, com opções de ordenação e busca por nome. Ao clicar num termo, você vai para a página de itens desse termo, descrita acima. Observe que o endereço `/nome-da-taxonomia` sozinho, sem o termo, não leva a esta lista.
