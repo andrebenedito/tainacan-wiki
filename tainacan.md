@@ -32,13 +32,13 @@ The **Tainacan** plugin will appear in the search results. Click the **Install N
 
 <br><br>
 
-![](/_assets/images/tainacan_05.png)
+![](/_assets/images/tainacan_05-en.png)
 
 The text of the button will change to the message **Installing...**. Just wait.
 
 <br><br>
 
-![](/_assets/images/tainacan_06.png)
+![](/_assets/images/tainacan_06-en.png)
 
 When it finish downloading the plugin and preparing to install, the button text will change again, this time to **Activate**. Click it to continue the process.
 

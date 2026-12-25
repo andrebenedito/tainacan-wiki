@@ -37,13 +37,16 @@ Activate our plugin on the _WordPress_ administrative panel section for plugins.
 
 ## Configuration
 
-Go to your collection settings page. Look for the Available View Modes section and check the ones that you wish to be available on theme list:
+Go to your collection settings page. Open the **Enabled view modes** list and check the ones that you wish to be available on theme list:
 
-![Setting up desired view modes](/_assets/images/plugins_extra_view_modes_1.png ":size=420")
+![Setting up desired view modes](/_assets/images/plugins_extra_view_modes_1-en.png ":size=420")
 
 ## Usage
 
-And that's it! Now you can view your list with a different style. Below are screenshots taken with the available view modes:
+And that's it! Now you can view your list with a different style. Below are screenshots taken with the available view modes.
+
+> [!WARNING]
+> In version 0.0.6 of the plugin, with Tainacan 1.5.3, the **Gallery** mode does not open, and the **Exhibition**, **Document** and **Polaroid** modes look broken when they show metadata. The three Gallery screenshots come from an older version. The Exhibition, Document and Polaroid screenshots show how these modes should look.
 
 <div style="display: flex;flex-wrap: wrap; justify-content: space-around;">
 
@@ -53,18 +56,18 @@ And that's it! Now you can view your list with a different style. Below are scre
 
 ![Screenshot of Gallery View Mode with Lightbox and metadata open](/_assets/images/plugin_extra_viewmodes_screenshot-3.png ":size=320")
 
-![Screenshot of Mosaic View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-4.png ":size=320")
+![Screenshot of Mosaic View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-4-en.png ":size=320")
 
-![Screenshot of Frame View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-5.png ":size=320")
+![Screenshot of Frame View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-5-en.png ":size=320")
 
-![Screenshot of Exhibition View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-6.png ":size=320")
+![Screenshot of Exhibition View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-6-en.png ":size=320")
 
-![Screenshot of Albums View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-7.png ":size=320")
+![Screenshot of Albums View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-7-en.png ":size=320")
 
-![Screenshot of Documents View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-8.png ":size=320")
+![Screenshot of Documents View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-8-en.png ":size=320")
 
-![Screenshot of Books View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-9.png ":size=320")
+![Screenshot of Books View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-9-en.png ":size=320")
 
-![Screenshot of Polaroid View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-10.png ":size=320")
+![Screenshot of Polaroid View Mode](/_assets/images/plugin_extra_viewmodes_screenshot-10-en.png ":size=320")
 
 </div>
