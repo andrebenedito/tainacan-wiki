@@ -613,6 +613,45 @@ img.medium-zoom-image {
         padding-right: 6px;
     }
 }
+/* Buttons with a small icon */
+.home-buttons p {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 12px;
+}
+.home-buttons a,
+.home-buttons a:hover {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: #187181;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+.home-buttons a:hover,
+.home-buttons a:focus-visible {
+    background: #0d4a52;
+}
+.home-buttons img {
+    width: 28px;
+    height: 28px;
+    margin: 0;
+}
+@media screen and (max-width: 768px) {
+    .home-buttons p {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .home-buttons a,
+    .home-buttons a:hover {
+        gap: 6px;
+        padding: 10px 8px;
+        font-size: 0.9375rem;
+    }
+}
 .home-panel .panel-heading a,
 .home-panel .panel-heading a:hover {
     color: white;

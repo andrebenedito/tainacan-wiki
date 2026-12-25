@@ -205,17 +205,17 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
 
 Veja como outras instituições usam o Tainacan. No site oficial, os casos estão organizados por tipo de acervo:
 
-<div class="three-columns-list">
+<div class="home-buttons">
 
-- [Arquivístico](https://tainacan.org/tipo-de-acervo-no-tainacan/arquivistico/ ":ignore")
-- [Artístico](https://tainacan.org/tipologia-do-acervo-no-tainacan/artistico/ ":ignore")
-- [Audiovisual](https://tainacan.org/tipo-de-acervo-no-tainacan/audiovisual/ ":ignore")
-- [Bibliográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/bibliografico/ ":ignore")
-- [Biociência](https://tainacan.org/tipologia-do-acervo-no-tainacan/biociencia/ ":ignore")
-- [Científico](https://tainacan.org/tipologia-do-acervo-no-tainacan/cientifico/ ":ignore")
-- [Fotográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/fotografico/ ":ignore")
-- [Histórico](https://tainacan.org/tipo-de-acervo-no-tainacan/historico/ ":ignore")
-- [Museológico](https://tainacan.org/tipo-de-acervo-no-tainacan/museologico/ ":ignore")
+[![](../_assets/images/Caso_arquivistico.png ":no-zoom") Arquivístico](https://tainacan.org/tipo-de-acervo-no-tainacan/arquivistico/ ":ignore")
+[![](../_assets/images/Caso_artistico.png ":no-zoom") Artístico](https://tainacan.org/tipologia-do-acervo-no-tainacan/artistico/ ":ignore")
+[![](../_assets/images/Caso_audiovisual.png ":no-zoom") Audiovisual](https://tainacan.org/tipo-de-acervo-no-tainacan/audiovisual/ ":ignore")
+[![](../_assets/images/Caso_bibliografico.png ":no-zoom") Bibliográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/bibliografico/ ":ignore")
+[![](../_assets/images/Caso_biociencia.png ":no-zoom") Biociência](https://tainacan.org/tipologia-do-acervo-no-tainacan/biociencia/ ":ignore")
+[![](../_assets/images/Caso_cientifico.png ":no-zoom") Científico](https://tainacan.org/tipologia-do-acervo-no-tainacan/cientifico/ ":ignore")
+[![](../_assets/images/Caso_fotografico.png ":no-zoom") Fotográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/fotografico/ ":ignore")
+[![](../_assets/images/Caso_historico.png ":no-zoom") Histórico](https://tainacan.org/tipo-de-acervo-no-tainacan/historico/ ":ignore")
+[![](../_assets/images/Caso_museologico.png ":no-zoom") Museológico](https://tainacan.org/tipo-de-acervo-no-tainacan/museologico/ ":ignore")
 
 </div>
 
