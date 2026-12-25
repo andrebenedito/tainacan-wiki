@@ -215,6 +215,7 @@ Veja como outras instituições usam o Tainacan. No site oficial, os casos estã
 - [Fotográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/fotografico/ ":ignore")
 - [Audiovisual](https://tainacan.org/tipo-de-acervo-no-tainacan/audiovisual/ ":ignore")
 - [Científico](https://tainacan.org/tipologia-do-acervo-no-tainacan/cientifico/ ":ignore")
+- [Biociência](https://tainacan.org/tipologia-do-acervo-no-tainacan/biociencia/ ":ignore")
 
 </div>
 
