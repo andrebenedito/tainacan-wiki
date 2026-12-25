@@ -37,13 +37,13 @@ O plugin **Tainacan** irá surgir nos resultados de busca. Clique no botão **In
 
 <br><br>
 
-![](/_assets/images/tainacan_05.png)
+![](/_assets/images/tainacan_05-ptbr.png)
 
 O texto do botão mudará para a mensagem **Instalando…**. Apenas aguarde.
 
 <br><br>
 
-![](/_assets/images/tainacan_06.png)
+![](/_assets/images/tainacan_06-ptbr.png)
 
 Ao terminar de baixar o plugin e preparar a instalação do mesmo, o texto do botão mudará novamente, dessa vez para **Ativar**. Clique nele para dar continuidade ao processo.
 

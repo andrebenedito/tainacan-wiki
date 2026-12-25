@@ -37,13 +37,16 @@ Ative o plugin na sessão de plugins do painel administrativo do _WordPress_.
 
 ## Configuração
 
-Vá para a página de configuração da sua coleção. Procure pela sessão de Modos de Visualização Disponíveis e marque aqueles que você deseja que estejam disponíveis na lista do tema:
+Vá para a página de configuração da sua coleção. Abra a lista **Modos de visualização ativados** e marque aqueles que você deseja que estejam disponíveis na lista do tema. Os nomes e as descrições dos modos do plugin aparecem em inglês, mesmo com o site em português:
 
-![Configurando modos de visualização](../_assets/images/plugins_extra_view_modes_1.png ":size=420")
+![Configurando modos de visualização](/_assets/images/plugins_extra_view_modes_1-ptbr.png ":size=420")
 
 ## Uso
 
-E é isso! Agora você pode ver sua lista de diferentes maneiras. A seguir temos capturas de tela com os diferentes modos:
+E é isso! Agora você pode ver sua lista de diferentes maneiras. A seguir temos capturas de tela com os diferentes modos.
+
+> [!WARNING]
+> Na versão 0.0.6 do plugin, com o Tainacan 1.5.3, o modo **Galeria** não abre, e os modos **Exibição**, **Documento** e **Polaroid** aparecem desmontados quando mostram metadados. As três imagens da Galeria são de uma versão antiga. As de Exibição, Documento e Polaroid mostram como esses modos deveriam aparecer.
 
 <div style="display: flex;flex-wrap: wrap; justify-content: space-around;">
 
@@ -53,18 +56,18 @@ E é isso! Agora você pode ver sua lista de diferentes maneiras. A seguir temos
 
 ![Captura de Tela do Modo de Visualização Gallery com destaque no item e nos metadados](../_assets/images/plugin_extra_viewmodes_screenshot-3.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Mosaico](../_assets/images/plugin_extra_viewmodes_screenshot-4.png ":size=320")
+![Captura de Tela do Modo de Visualização Mosaico](/_assets/images/plugin_extra_viewmodes_screenshot-4-ptbr.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Moldura](../_assets/images/plugin_extra_viewmodes_screenshot-5.png ":size=320")
+![Captura de Tela do Modo de Visualização Moldura](/_assets/images/plugin_extra_viewmodes_screenshot-5-ptbr.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Exibição](../_assets/images/plugin_extra_viewmodes_screenshot-6.png ":size=320")
+![Captura de Tela do Modo de Visualização Exibição](/_assets/images/plugin_extra_viewmodes_screenshot-6-ptbr.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Albuns](../_assets/images/plugin_extra_viewmodes_screenshot-7.png ":size=320")
+![Captura de Tela do Modo de Visualização Albuns](/_assets/images/plugin_extra_viewmodes_screenshot-7-ptbr.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Documentos](../_assets/images/plugin_extra_viewmodes_screenshot-8.png ":size=320")
+![Captura de Tela do Modo de Visualização Documentos](/_assets/images/plugin_extra_viewmodes_screenshot-8-ptbr.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Livros](../_assets/images/plugin_extra_viewmodes_screenshot-9.png ":size=320")
+![Captura de Tela do Modo de Visualização Livros](/_assets/images/plugin_extra_viewmodes_screenshot-9-ptbr.png ":size=320")
 
-![Captura de Tela do Modo de Visualização Polaroid](../_assets/images/plugin_extra_viewmodes_screenshot-10.png ":size=320")
+![Captura de Tela do Modo de Visualização Polaroid](/_assets/images/plugin_extra_viewmodes_screenshot-10-ptbr.png ":size=320")
 
 </div>
