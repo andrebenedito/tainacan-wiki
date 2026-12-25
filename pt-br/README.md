@@ -207,15 +207,15 @@ Veja como outras instituições usam o Tainacan. No site oficial, os casos estã
 
 <div class="three-columns-list">
 
-- [Museológico](https://tainacan.org/tipo-de-acervo-no-tainacan/museologico/ ":ignore")
 - [Arquivístico](https://tainacan.org/tipo-de-acervo-no-tainacan/arquivistico/ ":ignore")
-- [Bibliográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/bibliografico/ ":ignore")
 - [Artístico](https://tainacan.org/tipologia-do-acervo-no-tainacan/artistico/ ":ignore")
-- [Histórico](https://tainacan.org/tipo-de-acervo-no-tainacan/historico/ ":ignore")
-- [Fotográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/fotografico/ ":ignore")
 - [Audiovisual](https://tainacan.org/tipo-de-acervo-no-tainacan/audiovisual/ ":ignore")
-- [Científico](https://tainacan.org/tipologia-do-acervo-no-tainacan/cientifico/ ":ignore")
+- [Bibliográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/bibliografico/ ":ignore")
 - [Biociência](https://tainacan.org/tipologia-do-acervo-no-tainacan/biociencia/ ":ignore")
+- [Científico](https://tainacan.org/tipologia-do-acervo-no-tainacan/cientifico/ ":ignore")
+- [Fotográfico](https://tainacan.org/tipo-de-acervo-no-tainacan/fotografico/ ":ignore")
+- [Histórico](https://tainacan.org/tipo-de-acervo-no-tainacan/historico/ ":ignore")
+- [Museológico](https://tainacan.org/tipo-de-acervo-no-tainacan/museologico/ ":ignore")
 
 </div>
 
