@@ -17,11 +17,17 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
 2. In the left sidebar, click "Tainacan";
 
+   ![Open the WordPress dashboard and select Tainacan in the side menu](/_assets/images/abrir-tainacan-en.png)
+
 3. In the "Collections" section, click "Items list" on the card of the collection you want;
+
+   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
 
 4. Click "Add new", in the upper left corner, and select the option you want:
 
    ● Click "Add one item" to submit a single item;
+
+   ![Access the dashboard](/_assets/images/Criar_Itens_Adicionar_novo-en.png)
 
    ● Click "Bulk add items" to add items in a batch. See Bulk Actions to learn more;
 
@@ -66,6 +72,8 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    > Note: Since version 1.5.2, you can also drag a file from your computer and drop it on the document area, empty or already filled. While the file is over the area, the message "Drop the file here to set it as the item document." appears, and a bar shows the upload progress. If the item already has a document, Tainacan asks before replacing it, and the previous file stays in the attachments. If you drop several files, only the first one becomes the document. This feature only appears when the "File" document type is enabled in the collection.
 
+   ![Document area with the message to drop the file there to set it as the item document](/_assets/images/area-do-documento-arrastar-e-soltar-en.png)
+
 6. Set a thumbnail for the item
 
    > Note: Main documents in PDF, image, video and URL formats generate their own thumbnail automatically.
@@ -94,11 +102,15 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    > Note: In the collection items list, pending items appear in the "Pending" tab.
 
+   ![Access the dashboard](/_assets/images/Criar_Itens_Status_item-en.png)
+
 8. Set whether the item can receive comments;
 
    a. You can only allow comments on items if the feature is enabled in the collection settings;
 
    b. Comments can be managed in the comments section of the WordPress dashboard. Learn more in the WordPress documentation;
+
+   ![Access the dashboard](/_assets/images/Criar_Itens_Permitir_Comentarios-en.png)
 
    > Note: Since version 0.21.12, the form can show the "Publication data" section (its label can be changed in the collection settings), with the item author, the slug (the part of the URL that identifies the item), the status and the comments option. This section only appears if the collection administrator turns on at least one of the options "Allow changing the item slug", "Allow changing the item author" or "Allow enabling comments on items", under "Item edition form options", in the collection settings. When you change the author, a warning is shown and the change only applies after it is confirmed. Warning: the original author may lose permission to edit the item.
 
@@ -123,6 +135,10 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
     ● **"Discard"**: Creating the item is stopped, and the filled fields are not saved.
 
+    ![Footer of the item creation form, with the “Discard” and “Create item” buttons](/_assets/images/Criar_Itens_Descastar_Rascunho_Salvar-en.png)
+
+    ![Window asking if everything is ready to create the item, with the status choice](/_assets/images/janela-tudo-pronto-para-criar-item-en.png)
+
     > Note: Up to version 0.21.11, the footer had the "Publish" and "Save as draft" options. Since version 0.21.12, the status is chosen in the confirmation window and, afterwards, in the selector at the top of the form (see step 7).
 
 #### ** Edit **
@@ -134,7 +150,11 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
 2. In the left sidebar, click "Tainacan";
 
+   ![Open the WordPress dashboard and select Tainacan in the side menu](/_assets/images/abrir-tainacan-en.png)
+
 3. In the "Collections" section, click "Items list" on the card of the collection you want;
+
+   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
 
 4. Click the "pencil icon" next to the information of the item you want to edit:
 
@@ -144,6 +164,8 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    ● Items cannot be moved from one collection to another
 
+   ![Access the dashboard](/_assets/images/Editar_Itens_Selecionar_Lapis-en.png)
+
 5. To finish editing the item, choose one of the footer options:
 
    ● **"Finish"**: The changes to the item are saved and the form is closed;
@@ -151,6 +173,8 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
    ● **"Send to trash"**: The item is sent to the trash.
 
    > Note: To change the item status (for example, back to "Draft"), use the status selector in the upper right corner of the form. Up to version 0.21.11, the footer had the "Update", "Send to trash" and "Return to draft" options.
+
+   ![Access the dashboard](/_assets/images/Editar_itens_lixeira_rascunho_atualizar-en.png)
 
 #### ** Delete **
 ## Delete Items
@@ -161,7 +185,11 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
 2. In the left sidebar, click "Tainacan";
 
+   ![Open the WordPress dashboard and select Tainacan in the side menu](/_assets/images/abrir-tainacan-en.png)
+
 3. In the "Collections" section, click "Items list" on the card of the collection you want;
+
+   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
 
 4. Click the "trash icon" next to the information of the item you want to delete:
 
@@ -171,13 +199,19 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    !>**Warning**: Delete the item only if you are sure there will be no serious loss of information. See Activity Log to learn more.
 
+   ![Access the dashboard](/_assets/images/Editar_Itens_Selecionar_Lixeira-en.png)
+
 ### Restore items from the trash
 
 When you delete an item from a collection in Tainacan, it is sent to the trash. Before deleting an item permanently, you can restore it from the trash. To restore items from the trash in bulk, see the Bulk Actions section.
 
 1. Files sent to the trash are available in the collection's *"Trash"* tab;
 
+   ![Access the dashboard](/_assets/images/Restaurar_Item_da_Lixeira-en.png)
+
 2. Click the arrow to the left of the *"trash icon"* of each item you want to restore. When you restore an item from the trash, it goes back to its previous status, *published* or *private*.
+
+   ![Access the dashboard](/_assets/images/Restaurar_botão-en.png)
 
 ### Delete permanently
 
@@ -185,6 +219,10 @@ When you delete an item from a collection in Tainacan, it is sent to the trash. 
 
 1. Files sent to the trash are available in the collection's *"Trash"* tab;
 
+   ![Access the dashboard](/_assets/images/Deletar_Item_da_Lixeira-en.png)
+
 2. Click the *"trash icon"* to the right of the item information. Once an item is permanently deleted, it cannot be recovered.
+
+   ![Access the dashboard](/_assets/images/Deletar_Permanente_Item-en.png)
 
 <!-- tabs:end -->

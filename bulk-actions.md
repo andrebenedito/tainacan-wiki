@@ -14,15 +14,27 @@ Bulk creating items is different from importing items from a ".csv" file. Unlike
 
 1. Go to the *WordPress* dashboard;
 
+    ![Access the dashboard](/_assets/images/Painel_Adm_WordPress-en.png)
+
 2. In the left sidebar, click Tainacan;
+
+    ![Access the dashboard](/_assets/images/Painel_Acesso_Tainacan-en.png)
 
 3. In the "Collections" section, click "Items list" on the card of the collection where you want to create the items;
 
+    ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
+
 4. Click "Add new" and select the "Bulk add items" option;
+
+    ![Access the dashboard](/_assets/images/Adicionar_novo_Itens_Massa-en.png)
 
 5. Click or drag the media of the items you want to create to the "Documents upload" field;
 
+    ![Access the dashboard](/_assets/images/Itens_em_masas_Envio_arquivos-en.png)
+
 6. The selected files are uploaded automatically, and the upload progress can be followed in real time. At the end, the message "Process completed" appears. Each uploaded file already creates an item, with draft status until it is edited;
+
+    ![Access the dashboard](/_assets/images/Itensemmassaconcluidouploadarquivos-en.png)
 
     > [!TIP] New media files can be added at any time on this same screen while documents are being uploaded;
 
@@ -36,41 +48,67 @@ Bulk creating items is different from importing items from a ".csv" file. Unlike
 
 !>Warning: All values entered via bulk edition are assigned to all items created in bulk.
 
+![Access the dashboard](/_assets/images/Itensemmassacomandosfinais-en.png)
+
 ### Bulk Edit Items
 
 1. In the "Collections" section, click "Items list" on the card of the collection that holds the items you want to edit;
+
+   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
 
 2. Click the checkbox (to the left of the item thumbnails) of each one you want to edit, or click "Select all items on page";
 
    ● If you want, you can also select all items of the collection. To do this, first click "Select all items on page" and then click "Select all N items" (the number changes with the selection). This option only appears when there are more items than fit on the page.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_Massa_Editar_Itens_selecao-en.png)
+
+   ![Option to select all items of the collection](/_assets/images/Acoes_em_massa_selecionar_todos-en.png)
+
   3. On the right, click "Actions for the selection";
+
+     ![Access the dashboard](/_assets/images/Acoes_em_massa_Acoes_para_selecao-en.png)
 
   4. Select "Bulk edit selected items";
 
+     ![Access the dashboard](/_assets/images/editaritensselecionadosemmassa-en.png)
+
   5. Select the metadatum you want to edit in the window that opens;
+
+     ![Access the dashboard](/_assets/images/Acoes_em_massa_selecionar_metadado-en.png)
 
 6. Then select an action. The actions offered depend on the metadatum: a metadatum with the "Allow multiple values" setting enabled offers all the actions below; a single-value metadatum offers only "Set new value", "Clear values" and "Copy value from". Once chosen, the metadatum and the action are locked; to change them, cancel the criterion:
 
    ○ **"Add value"**: To add a new value to a metadatum with the "Allow multiple values" setting enabled;
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_adicionar_valor-en.png)
+
    ○ **"Set new value"**: To add a new value to the metadatum.
 
    I. If the selected items have values, they are replaced by the new value;
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_atribuir_novo_valor-en.png)
 
    ○ **"Replace value"**: To change an existing value to another one;
 
    I. A field to select the value to be replaced is shown, and another field is shown to enter the new value.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_substituir_valor-en.png)
+
    ○ **"Remove a value"**: To remove a specific value from a metadatum with the "Allow multiple values" setting enabled;
 
    I. A field to select the value to be removed is shown on the right.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_remover_um_valor-en.png)
+
    ○ **"Clear values"**: To remove all values of a metadatum;
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_limpar_valores-en.png)
 
    ○ **"Copy value from"**: To copy the values from another metadatum of the item. This action only appears when the collection has another metadatum of the same type;
 
    I. A field is shown to select the metadatum the value will be copied from. Note that the source and target metadata types must be the same. The following table shows the restrictions between metadata settings for copying.
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_copiar_valor-en.png)
 
    | Target metadatum                  | Source metadatum                   | Can be copied |
    | --------------------------------- | --------------------------------- | ----------------- |
@@ -90,7 +128,11 @@ Bulk creating items is different from importing items from a ".csv" file. Unlike
 
    ● To make more than one change at once, click "New bulk edit criterion" and repeat steps 5 to 7;
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_botao_play-en.png)
+
 8. Click "Apply to N items" (the number changes with the selection) to run the changes. The edition is added to the processes queue, and the "View processes" link shows its progress.
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_botao_concluir-en.png)
 
    > **Note**: Besides metadata, bulk edition lets you change the following settings of each item:
    >
@@ -106,33 +148,55 @@ Bulk creating items is different from importing items from a ".csv" file. Unlike
 
 1. In the "Collections" section, click "Items list" on the card of the collection that holds the items you want to delete;
 
+   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
+
 2. Click the checkbox (to the left of the item thumbnails) of each one you want to delete, or click "Select all items on page";
 
    ● If you want, you can also select all items of the collection. To do this, first click "Select all items on page" and then click "Select all N items" (the number changes with the selection). This option only appears when there are more items than fit on the page.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_Massa_Editar_Itens_selecao-en.png)
+
 3. On the right, click "Actions for the selection";
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_Acoes_para_selecao-en.png)
 
 4. Select "Send to trash" to delete the selected items;
 
    ○ A confirmation window is shown; confirm the operation.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_enviar_lixeira-en.png)
+
+   ![Confirmation window for sending to the trash](/_assets/images/Acoes_em_massa_enviar_lixeira_confirmacao-en.png)
+
 ### Bulk delete permanently or restore items from the trash
 
 1. Files sent to the trash are available in the collection's "Trash" tab;
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_itens_no_lixo-en.png)
 
 2. Click the checkbox (to the left of the item thumbnails) of each one you want to delete permanently, or click "Select all items on page";
 
    ○ If you want, you can also select all items in the trash. To do this, first click "Select all items on page" and then click "Select all N items" (the number changes with the selection). This option only appears when there are more items than fit on the page.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_selecao_itens_lixeira-en.png)
+
 3. On the right, click "Actions for the selection";
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_Lixeira_Acoes_para_selecao-en.png)
 
   4. Click "Delete permanently" to delete the items irreversibly;
 
      !>**Warning**: Once an item is permanently deleted, it cannot be recovered.
 
+     ![Access the dashboard](/_assets/images/Acoes_em_massa_Deletar_permanentemente-en.png)
+
      A warning window asks for confirmation. Confirm to delete, or click "Cancel" to give up.
 
+     ![Confirmation window for the permanent deletion](/_assets/images/Acoes_em_massa_Deletar_permanentemente_confirmacao-en.png)
+
   5. Or click "Restore from trash" to restore the selected items to the collection.
+
+     ![Access the dashboard](/_assets/images/Acoes_em_massa_Restaurar_do_Lixo-en.png)
 
 -----
 
@@ -140,15 +204,25 @@ Bulk creating items is different from importing items from a ".csv" file. Unlike
 
 1. In the "Collections" section, click "Items list" on the card of the collection whose items you want to edit;
 
+   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
+
 2. Click the checkbox (to the left of the item thumbnails) of each one you want to edit, or click "Select all items on page";
 
    ● If you want, you can also select all items of the collection. To do this, first click "Select all items on page" and then click "Select all N items" (the number changes with the selection). This option only appears when there are more items than fit on the page.
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_selecao_itens-en.png)
+
 3. On the right, click "Actions for the selection";
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_Acoes_para_selecao-en.png)
 
 4. Select "Edit selected items in sequence";
 
+   ![Option to edit the selected items in sequence](/_assets/images/Acoes_em_massa_editar_em_sequencia-en.png)
+
 5. Edit the fields you want. Changes are saved automatically when you leave each field;
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_editar_metadados-en.png)
 
   6. At the bottom of the page, a progress bar shows:
 
@@ -156,11 +230,17 @@ Bulk creating items is different from importing items from a ".csv" file. Unlike
 
      ○ The last time the changes were saved;
 
+     ![Access the dashboard](/_assets/images/Acoes_em_massa_barra_progresso-en.png)
+
 7. When you finish changing the item shown, click **"Next"** to move to the following item (from the second item on, **"Previous"** goes back to the previous item). Since changes are already saved, there is no update button;
 
    ○ To leave the item as a draft, change the **"Status"** field to "Draft". The other options are "Published", "Private" and "Pending".
 
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_concluir_alteracoes-en.png)
+
 8. On the last item, click "Finish" to go back to the items list.
+
+   ![Access the dashboard](/_assets/images/Acoes_em_massa_atualizar_concluir-en.png)
 
    > Note: By default, when sequence editing starts, the item metadata appear collapsed. To expand the metadata and see the filled values of each item, there are two ways: use the link above the metadata list, which expands or collapses all of them, or click one metadatum at a time.
 
