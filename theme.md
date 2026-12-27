@@ -108,13 +108,13 @@ This is a [child theme](https://github.com/tainacan/rife-free-child ":ignore") f
 - Animations and transition effects;
 - List of posts in blocks, optionally in a list of three columns;
 
-![Algumas telas do Tema Rife Free](/_assets/gifs/themes-rife-free-en.gif)
+![Some screens from Rife Free theme](/_assets/gifs/themes-rife-free-en.gif)
 
 ### Twenty Twenty (Child theme)
 
 Every year WordPress releases an "official theme", which is activated by default in its installations and usually has a popular design, with good application of gutenberg blocks in addition to accessibility and responsiveness tests. To validate our tests with the plugin, we created a child theme of [TwentyTweny](https://wordpress.org/themes/twentytwenty/ ":ignore"), available [at this link](https://github.com/tainacan/TwentyTwentyChild ":ignore").
 
-![Algumas telas do Tema Twenty Twenty](/_assets/gifs/themes-twentytwenty-en.gif)
+![Some screens from Twenty Twenty theme](/_assets/gifs/themes-twentytwenty-en.gif)
 
 ---
 

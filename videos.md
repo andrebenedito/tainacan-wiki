@@ -1,18 +1,15 @@
-> [!NOTE]
-This page is in _Brazilian Portuguese_ only so far. **If you can, please help us translate it to _English_.**
+# Videos
 
-# Vídeos
+There are some materials on the web, made by partners or users, that we recommend if you want to learn more about using Tainacan. They are in Portuguese.
 
-Existem alguns materiais pela web criados por parceiros ou por usuários que recomendamos caso você tenha interesse em conhecer mais sobre o uso do Tainacan.
-
-## Tutoriais pela equipe do WebMuseu.org
+## Tutorials by the WebMuseu.org team
 
 https://webmuseu.org/recursos/usabilidade-tutorial-tainacan/
 
-## Tutoriais pela equipe do IBRAM
+## Tutorials by the IBRAM team
 
 https://www.gov.br/museus/pt-br/assuntos/noticias/ibram-lanca-videos-tutoriais-sobre-o-tainacan
 
-## Webinários canal do YouTube do Tainacan
+## Webinars on the Tainacan YouTube channel
 
 https://www.youtube.com/c/Tainacan/videos
