@@ -1,78 +1,74 @@
-> [!NOTE] This page is in *Brazilian Portuguese* only so far. **If you can, please help us translate it to *English*.**
-
 # Terms Blocks
 
-Se seu repositório possui taxonomias de múltiplos termos, pode ser uma boa ideia apresentá-los na página inicial ou em um post de introdução ao acervo. Para estas situações vale a pena usar um bloco de termos. Atualmente, o Tainacan oferece dois destes:
+If your repository has taxonomies with several terms, it may be a good idea to present them on the home page or in a post introducing the collection. For these situations, it is worth using a terms block. Tainacan currently offers two of them:
 
-1. O [Carrossel de Termos](#carrossel-de-termos)
-2. A [Lista de Termos](#lista-de-termos) *(Estático)*
+1. The [Terms Carousel](#terms-carousel)
+2. The [Terms List](#terms-list) _(Static)_
 
-Não deixe de ver também um bloco similar:
+Also see a similar block:
 
-* [Lista de Facetas](/pt-br/blocks-facets#lista-de-facetas);
+- [Facets List](/blocks-facets#facets-list);
 
----------
+---
 
+## Terms Carousel
 
-## Carrossel de Termos
+To present several terms in sequence and give your publication a more "dynamic" feel, the Terms Carousel block is ideal.
 
-Para apresentar vários termos em sequência e ainda dar um ar mais "dinâmico" à sua publicação, o bloco Carrossel de Termos é ideal. 
+### Initial Block Settings
 
-### Configurações Iniciais do Bloco
+![Selecting the terms in the block](/_assets/gifs/blocks-terms-carousel-1-en.gif)
 
-![Selecionando os termos no bloco](/_assets/gifs/blocks-terms-carousel-1-en.gif)
+To start, choose the Taxonomy from which the terms will be loaded. Then choose the terms that will be added to the block. You add terms through the modal and remove them in the list itself, by clicking the "X" button that appears above the inserted term.
 
-Para começar, escolha a Taxonomia de onde serão carregados os termos. Feito isto, escolha os termos que serão adicionados ao bloco. Você adiciona termos através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima do termo inserido.
+With the terms loaded, you may notice that the carousel does not move. It is actually only activated in the published version or the preview of the post or page. Here in the editor, you will see a regular list with a scroll. Note that clicking a term takes you to the [Term Items List](/tainacan-pages#term-item-pages). Now we can make a series of settings available in the side panel while the block is active.
 
-Com os termos carregadas, você pode notar que o carrossel não se move. Na verdade, ele só é ativado na versão publicada ou pré-visualização do post ou página. Aqui no editor, você verá uma lista comum com scroll. Observe que ao clicar em uma termo, o link te leva para a [Lista de Itens do Termo](/pt-br/tainacan-pages#páginas-de-itens-de-um-termo). Agora, podemos realizar uma série de configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo. 
+### Term View Modes
 
-### Modos de Visualização do Termo
+![Seeing the carousel in action in the theme](/_assets/gifs/blocks-terms-carousel-2-en.gif)
 
-![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-terms-carousel-2-en.gif)
+By default, the Terms Carousel, like the [Collections Carousel](/blocks-collections#collections-carousel), looks quite different from the [Items Carousel](/blocks-items#items-carousel), because three images appear in each carousel unit. These images are from Items: actually, the first three items in the list of this term. This way the block gives you a preview of what that list is like. If, instead of the **Items's grid**, you want to show the term **Thumbnail**, just switch it in the block settings in the editor sidebar.
 
-Por padrão o Carrossel de Termos, assim com o [Carrossel de Coleções](/pt-br/blocks-collections#carrossel-de-coleções), vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da lista deste termo. Assim, o bloco te apresenta uma prévia de como é aquela listagem. Se ao invés da **Grade de Itens** você desejar exibir a **Imagem do Termo**, basta trocar nas configurações do bloco na barra lateral do editor.
+### Carousel Options
 
-### Opções do Carrossel
+As in other blocks, you can choose whether or not to show the term name below the image. The other carousel options are about playback. They are:
 
-Como em outros blocos, você pode escolher exibir ou não o nome do termo abaixo da imagem. As demais opções disponiveis pelo carrossel estão relacionadas à sua reprodução. São elas:
-
-* Loop Slides - Fazer com que, ao atingir o final da lista, o carrossel volte para o início;
-* Auto Play - Reproduzir automaticamente o carrossel;
-* Intervalo de tempo entre cada troca de termo;
-* Posição das Setas: De que maneira as setas de navegação do carrossel devem estar dispostas;
+- "Loop slides" - When the end of the list is reached, the carousel goes back to the beginning;
+- "Auto play" - Play the carousel automatically;
+- The interval, in seconds, between each term change;
+- Arrows position: how the carousel navigation arrows should be placed;
 
 <br>
 
----------
+---
 
+## Terms List
 
-## Lista de Termos
-
-Com o bloco Lista de Termos, você seleciona manualmente quais termos deseja exibir em uma lista com quebra de linha. 
+With the Terms List block, you manually select which terms you want to show in a list that wraps into lines.
 
 > [!WARNING]
-> Uma desvantagem é que este é um **bloco estático**. Isso significa que os termos selecionados (nome e imagem) serão salvos na configuração do bloco no post e não são atualizados se vc fizer alguma mudança na configuração do termo. Suponhamos que você escolheu alguns termos, salvou seu post e alguns dias depois alterou o nome ou a imagem daquele termo. Ao voltar para o bloco, estas mudanças não estarão refletidas, será preciso repetir a seleção. Por isso recomendamos seu uso com cautela e se possível o uso do Bloco do [Carrossel de Termos](#carrossel-de-termos) em seu lugar.
+> One drawback is that this is a **static block**. This means that the selected terms (name and image) are saved in the block settings in the post, and are not updated if you change the term settings. Suppose you chose some terms, saved your post and, a few days later, changed the name or the image of one of those terms. When you go back to the block, these changes will not be reflected, and you will need to repeat the selection. So we recommend using it with care and, if possible, using the [Terms Carousel](#terms-carousel) block instead.
 
-### Configurações Iniciais do Bloco
+### Initial Block Settings
 
-Para começar, escolha a Taxonomia de onde serão carregados os termos. Feito isto, escolha os termos que serão adicionados ao bloco. Você adiciona termos através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima do termo inserido. Ao clicar em um termo, o link te leva para a [Lista de Itens do Termo](/pt-br/tainacan-pages#páginas-de-itens-de-um-termo).
+To start, choose the Taxonomy from which the terms will be loaded. Then choose the terms that will be added to the block. You add terms through the modal and remove them in the list itself, by clicking the "X" button that appears above the inserted term. Clicking a term takes you to the [Term Items List](/tainacan-pages#term-item-pages).
 
-Com os itens carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo. 
+With the terms loaded, we can make some settings available in the side panel while the block is active.
 
-![Configurações Iniciais do Bloco](/_assets/gifs/blocks-terms-list-1-en.gif)
+![Initial Block Settings](/_assets/gifs/blocks-terms-list-1-en.gif)
 
-### Configurações da Exibição de Termos
+### Terms Display Settings
 
-Este bloco oferece dois modos de visualização, disponíveis na barra superior do bloco:
+This block offers two view modes, available on the block top bar:
 
 <!-- tabs:start -->
 
-#### ** Grade de Termos **
+#### ** Terms Grid **
 
-O modo padrão é a grade de termos, que mostrará as imagens dos termos (185px _x_ 185px), com seus nomes abaixo. Neste modo, você pode configurar se deve ou não ser mostrado o nome do termo.
+The default mode is the terms grid, which shows the term images (185px _x_ 185px) with their names below. In this mode, you can set whether the term name should be shown.
 
-#### ** Lista de Termos **
+#### ** Terms List **
 
-A lista de termos permite uma visão mais simplificada, com imagens menores (54px _x_ 54px) e os nomes ao lado. Neste modo, você pode escolher não mostrar a imagem, o ideal para termos que não possuem imagens. 
+The terms list gives a simpler view, with smaller images (54px _x_ 54px) and the names beside them. In this mode, the "Image" option lets you hide the image, which is ideal for terms without images. It only appears in list mode.
 
 <!-- tabs:end -->
