@@ -8,7 +8,7 @@ One of the reasons why _WordPress_ is so famous and versatile is its diversity o
 On this page we talk about:
 
 - What are [the themes that offer the best compatibility](#compatible-themes) for Tainacan and,
-- [How to install and manage themes](#manage-themes) in your _WordPress_.
+- [How to install and manage themes](#manage-themes-on-wordpress) in your _WordPress_.
 
 ## Compatible Themes
 
@@ -16,7 +16,7 @@ Besides inserting a new field in your _WordPress_ admin panel, where you access 
 
 Developing a compatible theme is not complicated and also does not need to be done from scratch, since many can be generated from [child themes](https://developer.wordpress.org/themes/advanced-topics/child-themes/) of others that already exist. Here on the Wiki we have [an entire session](/dev/creating-compatible-themes.md) dedicated to teaching this to developers.
 
-Currently, there is a theme developed by the Tainacan community and published in [WordPress official repository](https://wordpress.org/themes/). The others are available via GitHub. To install themes, access the WordPress theme installation panel and follow the steps in the [installation section](manage-themes).
+Currently, there is a theme developed by the Tainacan community and published in [WordPress official repository](https://wordpress.org/themes/). The others are available via GitHub. To install themes, access the WordPress theme installation panel and follow the steps in the [installation section](#manage-themes-on-wordpress).
 
 ### Tainacan Interface
 

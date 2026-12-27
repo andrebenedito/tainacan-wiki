@@ -106,7 +106,7 @@ Each type of metadata offers different types of filters for creation, see the va
 ## Create Filters
 
 1. Choose a metadata from the list of **metadata available**;
-  1. Each type of metadata offers different configuration options when creating the filter (See [Types of Metadata](/metadata#types-of-metadata)).
+  1. Each type of metadata offers different configuration options when creating the filter (See [Types of Metadata](/metadata#metadata-types)).
   2. When selecting a metadata type for the creation of the filter, an example screen will be displayed to illustrate the characteristics of each type of filter value input;
   3. See the [Available Filter Types](#types-of-filters)
 2. After setting up the filter, click `Next` or click `Cancel` to abort the mission.

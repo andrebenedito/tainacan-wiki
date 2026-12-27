@@ -23,7 +23,7 @@ Video tutorial in in Portuguese:
     allowfullscreen>
 </iframe>
 
-> See also how to [import Taxonomies](#import-csv-vocabulary-taxonomies) to create controlled vocabularies or to import thesaurus.
+> See also how to [import Taxonomies](#csv-vocabulary-importer-taxonomies) to create controlled vocabularies or to import thesaurus.
 
 ### *.csv* Parameters
 
@@ -101,7 +101,7 @@ several images,http://example.com/image.jpg%7C%7Chttp://example.com/image2.jpg%7
 images uploaded via FTP,myfolder/image.jpg||myfolder/image2.jpg
 ```
 
-#### Vídeo Tutorial: Import files and attachments (in Portuguese)
+#### Video Tutorial: Import files and attachments (in Portuguese)
 
 <iframe
     width="560"
@@ -212,7 +212,7 @@ Nome,subject|taxonomy|multiple|required,registration number|numeric|required|col
   
   > [!WARNING]
 > **Attention**: Once created, it is not possible to change the Metadata type. (For example, change a Metadata type Text to Long Text, or Numeric to Date).
-    * See [General metadata characteristics](metadata#general-metadata-characteristics) for more information.
+    * See [General metadata characteristics](metadata#general-characteristics-of-metadata) for more information.
 11.  When finished, click 'Run' to start the **import process**
 12. You will be redirected to the **Repository Activities** screen where you can follow the progress of the *import process*. This screen displays all the import processes already performed in this installation, from the most recent to the oldest.  When the process is completed, the **log file** will be displayed and, in case of errors, the **error file**.
 13. Once the import process is successfully completed, go to the import destination collection and review whether the **metadata**, **items** and **values** are as expected.

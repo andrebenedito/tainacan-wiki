@@ -9,7 +9,7 @@ This plugin expands the Tainacan plugin functionality by adding support to an ex
 
 In your _WordPress_ plugins page, search for "Tainacan" and activate the "Tainacan URL Metadata Type plugin". You will also find it [in this link](https://github.com/tainacan/tainacan-metadata-type-url ":ignore"). From there you can just install it by pressing a button.
 
-If you prefer, you can also download the [.zip](https://github.com/tainacan/tainacan-metadata-type-url/releases ":ignore") file from [the GitHub repository](https://github.com/tainacan/tainacan-extra-viewmodes ":ignore") and follow the install instructions described in [our plugins install secion](/plugins#instaling-a-plugin).
+If you prefer, you can also download the [.zip](https://github.com/tainacan/tainacan-metadata-type-url/releases ":ignore") file from [the GitHub repository](https://github.com/tainacan/tainacan-extra-viewmodes ":ignore") and follow the install instructions described in [our plugins install secion](/plugins#installing-a-plugin).
 
 Activate our plugin on the _WordPress_ administrative panel section for plugins.
 

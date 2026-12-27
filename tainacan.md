@@ -2,7 +2,7 @@
 
 <br>
 
-Continuing the installation of **wordpress**, we will now start the installation of **Tainacan**. If you have not installed **wordpress** yet, [see this tutorial on how to install it](wordpress#how-to-install-wordpress-on-windows). If you still do not have a web server on your local machine, [see this tutorial](xampp#install-tainacan-on-a-local-windows-machine-no-server).
+Continuing the installation of **wordpress**, we will now start the installation of **Tainacan**. If you have not installed **wordpress** yet, [see this tutorial on how to install it](wordpress). If you still do not have a web server on your local machine, [see this tutorial](xampp#install-tainacan-on-a-local-windows-machine-no-server).
 
 ## Entering the admin ##
 

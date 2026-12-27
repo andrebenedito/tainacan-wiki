@@ -6,7 +6,7 @@ Since this is still in beta, and might not work in all environments or with all 
 
 ## Activating
 
-To activate this feature, visit your [Tainacan Settings page](./settings-page.md#1-search-and-performance) and change the "PDF Content" setting. Or if you have access to your `wp-config.php` file, edit it and add the following line:
+To activate this feature, visit your [Tainacan Settings page](./settings-page.md#_1-search-and-performance) and change the "PDF Content" setting. Or if you have access to your `wp-config.php` file, edit it and add the following line:
 
 ```
 define('TAINACAN_INDEX_PDF_CONTENT', true);

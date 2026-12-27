@@ -100,7 +100,7 @@ Taxonomies can be created and used to classify items. Examples of common taxonom
 
 Terms can also have a description, an icon or an image that represents them and can also be linked to an existing concept or ontology. Terms can also have their own URL on the site, with a page listing all items related to it, including from different collections, so they behave as if they were a collection.
 
-> Taxonomies can be shared across multiple collections. [See the topic “Types of Metadata” to learn how.](#tipos-de-metadados)
+> Taxonomies can be shared across multiple collections. [See the topic “Types of Metadata” to learn how.](/metadata#metadata-types)
 
 ### Video Tutorial: Filters and Taxonomies
 
