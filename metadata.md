@@ -1,227 +1,237 @@
-# Metadados
+# Metadata
 
-No Tainacan, os _“itens”_ são organizados por meio de _“coleções”_ e, cada _“coleção”_, pode ter _“metadados”_ específicos ou compartilhar _“metadados”_ entre si. Os _“metadados”_ são usados para descrever os _“itens”_, visando sua recuperação.
+In Tainacan, _“items”_ are organized through _“collections”_, and each _“collection”_ can have specific _“metadata”_ or share _“metadata”_ with others. _“Metadata”_ are used to describe _“items”_, so they can be found later.
 
-> Os _“metadados”_ definem as características, parâmetros e especificidades das informações que serão inseridas junto com o documento digital durante o envio de _“itens”_ para as _“coleções”_. É similar, por exemplo, às configurações dos campos que farão parte de um “_formulário”_, ou aos campos de uma “_ficha museológica”_.
+> _“Metadata”_ define the characteristics, parameters and specifics of the information entered along with the digital document when _“items”_ are added to _“collections”_. They are similar, for example, to the settings of the fields of a _“form”_, or to the fields of a museum _“record card”_.
 
-Cada _“metadado”_ tem um conjunto de configurações possíveis: É um _“metadado obrigatório”_? Seus _“valores”_ são _únicos_ para cada _“item”_ (número de registro, por exemplo)? Ele aceita _“múltiplos valores”_ (vários autores, por exemplo)?
+Each _“metadatum”_ has a set of possible settings: is it a _“required metadatum”_? Are its _“values”_ _unique_ for each _“item”_ (a registration number, for example)? Does it accept _“multiple values”_ (several authors, for example)?
 
-Neste artigo, descrevemos:
+In this article, we describe:
 
-- As [características gerais dos metadados](#características-gerais-de-metadados), presentes em todos os tipos;
-- Como criar metadados, seja à [nível repositório](#criar-metadados) ou [nível coleção](#criar-metadados-à-nível-de-coleções);
-- Os [tipos de metadados](#tipos-de-metadados) e suas particularidades;
-- Como [editar metadados](#editar-metadados) existentes;
-- Como [excluir metadados](#excluir-metadados);
+- The [general characteristics of metadata](#general-characteristics-of-metadata), shared by all types;
+- How to create metadata, either at [repository level](#create-metadata) or at [collection level](#create-metadata-at-collection-level);
+- The [metadata types](#metadata-types) and their particularities;
+- How to [edit existing metadata](#edit-metadata);
+- How to [delete metadata](#delete-metadata);
 
-Em outros artigos, você também pode ver informações relevantes como:
+In other articles, you can also find relevant information such as:
 
-- Como organizar listas longas de metadados com o recurso das [Seções de Metadados](/pt-br/metadata-sections.md);
-- Como editar vários metadados de uma vez com as [Ações em Massa](/pt-br/bulk-actions.md);
-- Também é possível importar e exportar _“metadados predefinidos”_. [Consulte Importadores](/pt-br/importers.md);
+- How to organize long lists of metadata with [Metadata Sections](/metadata-sections);
+- How to edit several metadata at once with [Bulk Actions](/bulk-actions);
+- It is also possible to import and export _“predefined metadata”_. [See Importers](/importers);
 
 ---
 
-## Características gerais de metadados
+## General characteristics of metadata
 
-- Por padrão, todas as _“coleções”_ possuem os _“metadados”_ de _“Título”_ e _“Descrição”_, que não podem ser excluídos, mas, podem ser _“editados”_ ou _“desabilitados”_. Estes _“metadados”_ são usados em algumas listagens dentro do Tainacan para representar o _“item”_;
-- _“Metadados herdados”_ podem ser “_habilitados”_ ou “_desabilitados”_, o que implica na sua existência para o preenchimento durante o envio de um novo _“item”_ e, também, na sua ausência (com seus respectivos dados) durante a visualização de _“coleções”_ e dos _“itens”_;
-- **_“Metadados a nível de repositório”_ são herdados por todas as _“coleções”_** no repositório, assinalados com “_herdado_” à frente do nome;
-- Não é possível alterar o _“Tipo do Metadado”_. Por exemplo, alterar um _“metadado”_ do tipo “_Texto”_ para “_Texto Longo”_, ou “_Numérico”_ para “_Data”_, após sua criação;
-- _“Metadados”_ que não foram herdados do repositório podem ser excluídos, e apresentam um _“ícone de lixeira”_ à frente. Consulte [Excluir metadados](#excluir-metadados) para saber mais.
+- By default, all _“collections”_ have the _“Title”_ and _“Description”_ _“metadata”_, which cannot be deleted but can be _“edited”_ or _“disabled”_. These _“metadata”_ are used in some lists inside Tainacan to represent the _“item”_;
+- _“Inherited metadata”_ can be _“enabled”_ or _“disabled”_. This decides whether they are available to be filled in when a new _“item”_ is added and whether they (and their data) are shown when _“collections”_ and _“items”_ are viewed;
+- **_“Repository level metadata”_ are inherited by all _“collections”_** in the repository, and are marked with “_inherited_” next to their name;
+- It is not possible to change the _“Metadata Type”_ after creation. For example, changing a _“metadatum”_ of type _“Text”_ to _“Textarea”_, or _“Numeric”_ to _“Date”_;
+- _“Metadata”_ that were not inherited from the repository can be deleted, and show a _“trash icon”_ next to them. See [Delete metadata](#delete-metadata) to learn more.
 
-O Tainacan não possui um _“modelo de metadados padrão”_, e sim diferentes _“tipos de metadados”_ que podem ser escolhidos para atender as necessidades do usuário durante a montagem de seu acervo digital. A escolha correta do _“tipo de metadado”_ vai ajudar na hora do preenchimento das informações e, consequentemente, na recuperação mais precisa dos _“itens”_.
+Tainacan does not have a _“default metadata model”_, but different _“metadata types”_ that can be chosen to meet the user's needs while building their digital collection. Choosing the right _“metadata type”_ helps when filling in the information and, consequently, in retrieving _“items”_ more precisely.
 
-Os _“metadados”_ podem ser criados de forma automática durante a importação de dados em massa, ou manualmente durante a criação da _“coleção”_ pelo _“painel administrativo”_.
+_“Metadata”_ can be created automatically during bulk data import, or manually when the _“collection”_ is created in the _“admin panel”_.
 
-## Criar Metadados
+## Create Metadata
 
-Os _“metadados”_ podem ser criados manualmente no nível do _“repositório”_ ou da _“coleção”_. Os _“metadados”_ criados no nível de _“repositório”_ são herdados por todas as _“coleções”_.
+_“Metadata”_ can be created manually at _“repository”_ or _“collection”_ level. _“Metadata”_ created at _“repository”_ level are inherited by all _“collections”_.
 
-_“Metadados”_ a nível de _“Repositório”_ devem ser pensados para permitir a inserção de informações globais, ou seja, comuns a pelo menos grande parte do repositório. Por exemplo: _“Número de Registro”, “Tipo de arquivo”, “Data do registro do item”, “Estado de Conservação”_ e etc.
+_“Repository”_ level _“metadata”_ should be planned for global information, that is, information shared by at least a large part of the repository. For example: _“Registration Number”, “File type”, “Item registration date”, “Conservation State”_, etc.
 
-Novas _“coleções”_ podem ser criadas também com um modelo de “_metadados predefinido_” ou importadas por fontes externas. _“Coleções”_ criadas com _“metadados predefinidos”_ contam com um conjunto de _“metadados preestabelecidos”_ durante sua criação, e podem ser geridas da mesma maneira que outras _“coleções”_.
+New _“collections”_ can also be created with a _“predefined metadata”_ model, or imported from external sources. _“Collections”_ created with _“predefined metadata”_ come with a set of _“preset metadata”_ when they are created, and can be managed in the same way as other _“collections”_.
 
-​Desde a versão 0.6 do plugin, existe a opção para a criação de _“coleções”_ com um conjunto de _“metadados”_ a partir do modelo _“Dublin Core”_.
+Since version 0.6 of the plugin, there is an option to create _“collections”_ with a set of _“metadata”_ based on the _“Dublin Core”_ model.
 
-​Novos conjuntos de _“metadados”_ podem ser desenvolvidos de acordo com a necessidade individual de cada instalação, e/ou adicionados ao Tainacan. Consulte [Desenvolvimento do Plugin](/dev/) para saber mais sobre o desenvolvimento do Tainacan.
+New sets of _“metadata”_ can be developed according to the individual needs of each installation, and/or added to Tainacan. See [Plugin Development](/dev/) to learn more about developing Tainacan.
 
-1. Faça login no WordPress com seu _“nome de usuário”_ e _“senha”_;
+1. Log in to WordPress with your _“username”_ and _“password”_;
 
-   ![Acesse o painel de controle](/_assets/images/050-en.png)
+   ![Access the dashboard](/_assets/images/050-en.png)
 
-2. No _“painel administrativo”_, clique em _“Tainacan”_;
+2. In the _“admin panel”_, click _“Tainacan”_;
 
-   ![Acesse o painel de controle](/_assets/images/051-en.png)
+   ![Access the dashboard](/_assets/images/051-en.png)
 
-3. Clique em _“Metadados do Repositório”_;
+3. On the _“Repository”_ card (or in the _“Repository”_ side menu), click _“Metadata”_;
 
-   ![Acesse o painel de controle](/_assets/images/070-en.png)
+   ![Access the dashboard](/_assets/images/070-en.png)
 
-4. Para “_criar um novo metadado”_, basta clicar no _“metadado”_ e ele aparecerá por último na listagem do lado esquerdo. Você também pode usar o recurso de arrastar e soltar, que permite a _“ordenação do metadado”_ durante sua criação.
+4. To _“create a new metadatum”_, just click the _“metadata type”_ and it will appear last in the list on the left. You can also drag and drop, which lets you set the _“metadatum order”_ while creating it.
 
-## Criar Metadados à nível de Coleções
+## Create Metadata at collection level
 
-- “Metadados” a nível de “coleção” são aplicados apenas aos “itens” criados nesta “coleção”. Os metadados também são em coleções “filhas” desta coleção;
-- Crie ou escolha a “coleção” que deseja “criar novos metadados”. Consulte Criar coleção para saber mais;
+- _“Metadata”_ at _“collection”_ level apply only to the _“items”_ created in this _“collection”_. The metadata also apply to “child” collections of this collection;
+- Create or choose the _“collection”_ where you want to _“create new metadata”_. See [Collections](/collections) to learn more;
 
-1. Faça login no WordPress com seu _“nome de usuário”_ e _“senha”_;
+1. Log in to WordPress with your _“username”_ and _“password”_;
 
-   ![Acesse o painel de controle](/_assets/images/050-en.png)
+   ![Access the dashboard](/_assets/images/050-en.png)
 
-2. No _“painel administrativo”_ clique em _“Tainacan”;_
+2. In the _“admin panel”_, click _“Tainacan”_;
 
-   ![Acesse o painel de controle](/_assets/images/051-en.png)
+   ![Access the dashboard](/_assets/images/051-en.png)
 
-3. Crie uma _“coleção”_ como apresentado no tópico "_Criar Coleções_";
+3. Create a _“collection”_ as shown in [Collections](/collections);
 
-4. Acesse a _“coleção”_ criada e clique em _“Metadados”;_
+4. Open the _“collection”_ you created and click _“Metadata”_ in the _“collection”_ side menu;
 
-   ![Acesse o painel de controle](/_assets/images/064-en.png)
+   ![Access the dashboard](/_assets/images/064-en.png)
 
-5. Para _“criar um novo metadado”_, basta clicar no _“metadado”_ e ele aparecerá por último na listagem do lado esquerdo. Você também pode usar o recurso de arrastar e soltar, que permite a _“ordenação do metadado”_ durante sua criação. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados)[Tipos de metadados](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados) para saber o _“metadado”_ mais adequado para cada tipo de informação;
+5. To _“create a new metadatum”_, just click the _“metadata type”_ and it will appear last in the list on the left. You can also drag and drop, which lets you set the _“metadatum order”_ while creating it. See [Metadata types](#metadata-types) to find the most suitable _“metadatum”_ for each kind of information;
 
-6. Cada _“metadado”_ criado tem um conjunto de configurações e funções individuais para configuração. Abaixo, descrevemos as funções gerais que podem ser configuradas em praticamente todos os _“metadados”_. Consulte a área de metadados para aprender a usar configurações específicas (linkar);
+6. Each _“metadatum”_ has its own set of settings and functions. The settings open in a window. Below, we describe the general functions that can be set in almost every _“metadatum”_. See [Metadata types](#metadata-types) to learn about the settings specific to each type;
 
-   ![Acesse o painel de controle](/_assets/images/071-en.png)
+   ![Access the dashboard](/_assets/images/071-en.png)
 
-   **“Nome”**: Nome do _“Metadado”_, Por exemplo: _“Material do item”_, _“Estado de conservação”_, e etc.;
+   **“Name”**: name of the _“Metadatum”_. For example: _“Item material”_, _“Conservation state”_, etc.;
 
-   **“Descrição”**: Breve descrição, útil para descrever ou explicar como o _“metadado”_ deve ser preenchido. A descrição pode ser visualizada passando o cursor por sobre o ponto de interrogação, que fica ao lado do _“metadado”_, durante o preenchimento;
+   **“Description”**: a short description, useful to describe or explain how the _“metadatum”_ should be filled in. The description can be seen by hovering over the question mark next to the _“metadatum”_ while filling it in. With the **“Description below name”** option checked, it appears right below the _“metadatum”_ name;
 
-   ![Acesse o painel de controle](/_assets/images/descricao_metadado-en.png)
+   ![Access the dashboard](/_assets/images/descricao_metadado-en.png)
 
-   **“Placeholder (espaço reservado)”**: Campo usado por _metadados_ com campo de texto para dar uma curta instrução de preenchimento. Por exemplo: _"Digite aqui o nome completo..."_.
+   **“Placeholder”**: used by _metadata_ with a text field to give a short filling instruction. For example: _"Type the full name here..."_.
 
-   **“Status”**: Determina o nível de privacidade do _“metadado”_, ou seja, para informações sensíveis que não devem ficar disponíveis aos visitantes ou para um papel específico. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/users)[Permissões de Usuários](https://tainacan.github.io/tainacan-wiki/#/pt-br/users) para saber mais detalhes;
+   **“Status”**: sets the privacy level of the _“metadatum”_, for sensitive information that should not be available to visitors or should be available only to a specific role. See [User Roles](/users-roles) for more details;
 
-   ​ ■ “Visível para todos”: São exibidos junto com o “item”, a depender do nível de privacidade deste “item” e a “coleção” a qual pertence;
+   ​ ■ “Public” (visible to everyone): shown along with the “item”, depending on the privacy level of this “item” and of the “collection” it belongs to;
 
-   ​ ■ “Visível apenas para editores”: São exibidos apenas para administradores, editores e moderadores da _“coleção”_. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/users)[Permissões de Usuários](https://tainacan.github.io/tainacan-wiki/#/pt-br/users) para saber mais detalhes.
+   ​ ■ “Private” (only you and those with permission can see it): shown only to administrators, editors and moderators of the _“collection”_. See [User Roles](/users-roles) for more details.
 
-   **“Exibir na Listagem”**: Determina se o _“metadado”_ é apresentado por padrão na visualização dos itens:
+   **“Display on listing”**: sets whether the _“metadatum”_ is shown by default in the items view:
 
-   ​ ■ “Exibir por padrão”: O “metadado” é exibido por padrão na página de visualização da “coleção” (dependendo do tipo de visualização) e, na pré-visualização do “item”;
+   ​ ■ “By default”: the “metadatum” is shown by default on the “collection” view page (depending on the view mode) and in the “item” preview;
 
-   ​ ■ “Não exibir por padrão”: O “metadado” não é exibido por padrão na visualização da “coleção”, mas, pode ser selecionado para exibição pelo usuário (dependendo do tipo de visualização), e exibido na pré-visualização do “item”;
+   ​ ■ “Optional” (the choice already selected on a new _“metadatum”_): the “metadatum” is not shown by default in the “collection” view, but can be selected by the user for display (depending on the view mode), and is shown in the “item” preview;
 
-   ​ ■ “Nunca exibir”: O “metadado” não é exibido na visualização da “coleção” e, também não aparece como opção para seleção na página de visualização da “coleção”. O _“metadado”_ continua visível na visualização do _“item”_, altere o _“status do metadado”_ para mudar seu nível de privacidade.
+   ​ ■ “Never”: the “metadatum” is not shown in the “collection” view and does not appear as an option to select on the “collection” view page. The _“metadatum”_ is still visible on the _“item”_ page; change the _“metadatum status”_ to change its privacy level.
 
-   **“Opções de preenchimento”**:
+   **“Insertion options”**:
 
-   ​ ■ “Obrigatório”: Determina se o preenchimento do “metadado” é obrigatório. Isso implica no envio do “item”, que não é permitido caso o campo de preenchimento deste “metadado” esteja vazio;
+   ​ ■ “Required”: sets whether filling in the “metadatum” is required. The “item” cannot be submitted if the field of this “metadatum” is empty;
 
-   ​ ■ “Único ou Múltiplo”: Determina se o “metadado” permite a inserção de um único valor ou múltiplos valores, como, por exemplo, “metadados” sobre “Cor”, “Material” e etc;
+   ​ ■ “Allow multiple values”: sets whether the “metadatum” accepts a single value or multiple values, for example “metadata” about “Color”, “Material”, etc.;
 
-   ​ ■ “Valor Único”: Determina que o valor inserido no “metadado” não se repete em outros “itens” no repositório (para “metadados” criados a nível de repositório) ou na mesma “coleção” (para “metadados” criados a nível de “coleção”).
+   ​ ■ “Unique value across items”: sets that the value entered in the “metadatum” cannot be repeated in other “items” of the repository (for “metadata” created at repository level) or of the same “collection” (for “metadata” created at “collection” level).
 
-   **“URL Semântica”**: URL da descrição semântica do _“metadado”_. Configuração opcional;
+   **“Semantic Uri”** (under “Advanced metadata options”): URL of the semantic description of the _“metadatum”_. Optional setting;
 
-   Dependendo do _“tipo de metadado”_, também existem opções específicas a serem configuradas. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados)[Tipos de metadados](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados) para mais detalhes.
+   **“HTML formatting”**: for _“metadata”_ that accept multiple values, the “List” option shows the values as a list, one below the other, instead of separated by “|” on the same line. When there is only one value, it is not shown as a list. In multivalued _“compound metadata”_, the list is the default. Available since version 1.1;
 
-7. Após preencher e configurar o _“metadado”_, clique em _“Salvar”_, ou clique em _“Cancelar”_ para abortar a missão. Uma vez salvo, o _“metadado”_ criado aparecerá como um campo a ser preenchido durante o envio e a edição de novos _“itens”_.
+   **“Offer on advanced search”**: sets how the _“metadatum”_ appears in the advanced search. “By default” already shows it as a criterion when the advanced search is opened; “Optional” keeps it available only in the list of metadata to choose from; “Never” removes it from the advanced search. The three options exist since version 1.3;
 
-## Tipos de Metadados
+   Depending on the _“metadata type”_, there are also specific options to set. See [Metadata types](#metadata-types) for more details.
 
-A seguir, descrevemos cada um dos _“tipos de metadados”_ disponíveis e suas configurações.
+7. After filling in and setting up the _“metadatum”_, click _“Save”_, or click _“Cancel”_ to give up. Once saved, the new _“metadatum”_ will appear as a field to fill in when adding and editing _“items”_.
 
-### Texto simples
+## Metadata Types
 
-Para _“metadados”_ de textos curtos e livres. Não permite a inserção de parágrafos;
+Below, we describe each of the available _“metadata types”_ and their settings.
 
-![Acesse o painel de controle](/_assets/images/066-en.png)
+### Text
 
-### Área de Texto
+For short, free text _“metadata”_. Does not allow paragraphs;
 
-Para _“metadados”_ de textos curtos e livres. Permite a inserção de parágrafos;
+![Access the dashboard](/_assets/images/066-en.png)
 
-![Acesse o painel de controle](/_assets/images/067-en.png)
+### Textarea
 
-### Data
+For longer, free text _“metadata”_. Allows paragraphs;
 
-Para _“metadados”_ de datas completas no formato _“DD/MM/AAAA”_. Caso não tenha a data completa, sugerimos escolher outros campos para a inserção de datas, tais como _“numérico”_ e _“texto curto”_. Este _“metadado”_ permite a recuperação de _“itens”_ por intervalos de tempo em dois tipos de filtros. Acesse Filtros disponíveis para cada Tipo de Metadado para saber mais;
+> Note: Since version 1.5, formatted text (bold, italic, lists and links) can be used. To do this, turn on “Allow formatted text in text inputs” in the Tainacan Settings (“Input fields” section) and check “Use formatted text editor” in the _“metadatum”_ itself. The same applies to the main description of the _“item”_. In the public form of the Item Submission block, the field still has no formatting.
 
-![Acesse o painel de controle](/_assets/images/076-en.png)
+![Access the dashboard](/_assets/images/067-en.png)
 
-### Numérico
+### Date
 
-Para _“metadados”_ que contenham apenas números. Este tipo de _“metadado”_ permite a recuperação de _“itens”_ por intervalos. Acesse Filtros disponíveis para cada Tipo de Metadado para saber mais;
+For _“metadata”_ with full dates. If you do not have the full date, we suggest choosing other types for dates, such as _“Numeric”_ or _“Text”_. This _“metadatum”_ allows retrieving _“items”_ by time ranges with two types of filters. See [Filters](/filters) to learn more;
 
-​■**Configurações adicionais**
+![Access the dashboard](/_assets/images/076-en.png)
 
-​Passo: Você pode configurar quantidade a ser incrementada/decrementada ao clicar nos botões de controle durante o preenchimento do _“metadado”_. Por exemplo: ao usar o _“metadado numérico”_ como _"Década"_, você pode configurar o passo para 10. No preenchimento, ao clicar nas setas, o valor será incrementado de 10 em 10.
+### Numeric
+
+For _“metadata”_ that contain only numbers. This type of _“metadatum”_ allows retrieving _“items”_ by ranges. See [Filters](/filters) to learn more;
+
+​■ **Additional settings**
+
+​Step: you can set the amount added or subtracted when clicking the control buttons while filling in the _“metadatum”_. For example: when using a _“numeric metadatum”_ as _"Decade"_, you can set the step to 10. When filling it in, clicking the arrows will change the value 10 at a time.
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/_hRrB6wVY7k" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-### Lista de seleção
+### Selection
 
-Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Diferentemente da _“taxonomia”_, os termos não viram link na página do _“item”_ e não possuem uma página própria;
+For _“metadata”_ with a small set of controlled terms. Unlike a _“taxonomy”_, the terms do not become links on the _“item”_ page and do not have a page of their own. Up to version 1.2, this type was called “Select Box”;
 
-​■**Configurações adicionais**:
+​■ **Additional settings**:
 
-​Os termos são adicionados no campo _“Opções”_. Para adicionar mais valores, basta escrever o termo e clicar no \*“Enter”**\*;**
+​The terms are added in the _“Options”_ field. To add more values, just type the term and press _“Enter”_;
+
+​“Input type” (since version 1.3): sets how the options appear when filling in. “Select Box” (a dropdown list, the default); “Radio”, which shows radio buttons when the _“metadatum”_ accepts one value, or checkboxes when it accepts several; or “Selection buttons”, with the options shown as buttons;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/-UoNKi7KfBw" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-!>**Atenção**: Para criar novos termos na lista de seleção, é necessário que o usuário tenha permissão para a edição do “metadado” em questão. O “metadado” de lista de seleção não permite a criação de novos termos durante o preenchimento, estes termos precisam ser configurados previamente.
+!> **Attention**: To create new terms in the selection list, the user needs permission to edit the “metadatum” in question. The selection “metadatum” does not allow new terms to be created while filling it in; these terms must be set up beforehand.
 
-### Taxonomias
+### Taxonomy
 
-“\*Metadados do tipo Taxonomia**\*”** usam uma _“taxonomia”_ criada previamente. Este tipo de _“metadado”_ é especialmente útil para informações estruturadas a partir de um _“vocabulário controlado”_, permitindo inclusive a hierarquização de termos. Abaixo, apresentamos os passos para configurar um metadado do tipo _“Taxonomia”_.
+_“Taxonomy metadata”_ use a previously created _“taxonomy”_. This type of _“metadatum”_ is especially useful for information structured with a _“controlled vocabulary”_, and also allows terms in a hierarchy. Below are the steps to set up a _“Taxonomy”_ metadatum.
 
-​■**Configurações adicionais:**
+​■ **Additional settings:**
 
-​Como informado acima, é necessário criar primeiro uma _“Taxonomia”_. Esta será usada durante o processo de criação de um _“Metadado de Taxonomia”_:
+​As said above, you first need to create a _“Taxonomy”_. It will be used when creating a _“Taxonomy Metadatum”_:
 
-1.Crie uma _“taxonomia”_. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/taxonomies?id=criar-taxonomias)[Criar Taxonomias](https://tainacan.github.io/tainacan-wiki/#/pt-br/taxonomies?id=criar-taxonomias) para conhecer mais;
+1. Create a _“taxonomy”_. See [Taxonomies](/taxonomies) to learn more;
 
-2.Crie um _“metadado”_ do tipo _“Taxonomia”_. Consulte Criar Metadados para saber mais;
+2. Create a _“metadatum”_ of type _“Taxonomy”_. See [Create Metadata](#create-metadata) to learn more;
 
-3.Na área de _“edição do metadado”_, selecione a _“taxonomia”_ desejada para o preenchimento dos valores no _“metadado”_;
+3. In the _“metadatum edition”_ area, select the _“taxonomy”_ that will provide the values of the _“metadatum”_;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/bDy0FQFolAs" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-4.Escolha o tipo de entrada de informações durante o preenchimento dos valores no _“metadado”_;
+4. Choose the input type used when filling in the values of the _“metadatum”_;
 
-![Acesse o painel de controle](/_assets/images/077-en.png)
+![Access the dashboard](/_assets/images/077-en.png)
 
-​■**Entrada do tipo** **“Tag input”**:
+​■ **“Tag Input” input type**:
 
-Neste tipo de entrada, é oferecido ao usuário somente uma caixa de busca. Os termos podem ser explorados por meio de digitação e busca;
+In this input type, the user is offered only a search box. Terms can be explored by typing and searching;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/RUaAFqM_XmE" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-■**Entrada do tipo** **"Checkbox”:**
+■ **“Checkbox” input type:**
 
-Este tipo de entrada ajuda o usuário a saber quais são os termos disponíveis para escolha em uma determinada _“Taxonomia”_. Os termos podem ser explorados em ordem alfabética ou por meio de digitação e busca;
+This input type helps the user know which terms are available to choose in a given _“Taxonomy”_. Terms can be explored in alphabetical order or by typing and searching;
 
 <iframe    width="560"    height="513"     src="https://www.youtube.com/embed/6-3nRtvMvXQ" title="YouTube video player"    frameborder="0"    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"    allowfullscreen></iframe>
 
-5.Marque a opção _“Lista de opções sempre visível”_ se você está exibindo uma lista de caixa de seleção ou entrada de rádio e deseja que, durante o preenchimento, a lista de opções esteja sempre visível. Esta opção só está disponível para a entrada do tipo _“Checkbox”;_
+5. Check the _“Always visible options list”_ option if you are showing a checkbox or radio list and want the options list to be always visible while filling in. This option is only available for the _“Checkbox”_ input type;
 
-![Acesse o painel de controle](/_assets/images/080-en.png)
+![Access the dashboard](/_assets/images/080-en.png)
 
-6.Se necessário, habilite _“Permitir termos novos”_ para autorizar que novos termos de _“Taxonomia”_ sejam criados durante o envio de _“itens”_.
+6. If needed, turn on _“Allow new terms”_ to let new _“Taxonomy”_ terms be created when _“items”_ are added.
 
-![Acesse o painel de controle](/_assets/images/081-en.png)
+![Access the dashboard](/_assets/images/081-en.png)
 
-■**“Link filtrado para a coleção”**
+■ **“Link filtered by current collection”** and **“Link filtered by collections”**
 
-Os termos de _“Taxonomia”_ se transformam em itens na página do _“Item”_. Isto dá ao usuário a possibilidade de visitar uma faceta ou recorte do acervo. Por exemplo: em uma ficha de uma moeda de ouro, ao clicar no link referente ao termo _"ouro"_ o visitante terá acesso a todos os _“itens”_ que foram classificados com o mesmo material. Como uma _“Taxonomia”_ pode ser compartilhada entre diferentes _“coleções”_ no Tainacan, você pode configurar se o link do _“item”_ vai dar acesso a itens de outras coleções ou somente da coleção em que o item está inserido.
+_“Taxonomy”_ terms become links on the _“Item”_ page. This lets the user visit a facet or a slice of the collection. For example: on the record of a gold coin, clicking the link of the term _"gold"_ takes the visitor to all _“items”_ classified with the same material. Since a _“Taxonomy”_ can be shared by different _“collections”_ in Tainacan, you can set whether the link gives access to items of other collections or only of the collection the item belongs to: _“Link filtered by current collection”_ limits the link to the collection of the _“item”_, and _“Link filtered by collections”_ lets you choose one or more collections.
 
-![Acesse o painel de controle](/_assets/images/082-en.png)
+![Access the dashboard](/_assets/images/082-en.png)
 
-### Relacionamento
+### Relationship
 
-_“Metadados de Relacionamento”_ permitem fazer a conexão entre itens de uma mesma coleção ou entre itens de coleções distintas, ou seja, atribuem um item de uma coleção como valor para seu preenchimento;
+_“Relationship Metadata”_ connect items of the same collection or items of different collections, that is, they use an item of a collection as their value;
 
-​■**“Configurações adicionais”**
+​■ **Additional settings**
 
-1.Selecione a _“coleção relacionada”_ para apontar a origem da lista de _“itens”_ no preenchimento do _“metadado”_;
+1. Select the _“Related Collection”_ to set where the list of _“items”_ offered when filling in the _“metadatum”_ comes from;
 
-2.Quando uma _“coleção”_ é selecionada, a seção _“Metadados para busca”_ permite escolher os metadados desta _“coleção”_ que irão auxiliar na localização de _“itens”_ durante o preenchimento deste _“metadado”_;
+2. When a _“collection”_ is selected, the _“Metadata for search”_ section lets you choose the metadata of this _“collection”_ that will help find _“items”_ while filling in this _“metadatum”_;
 
-3.Habilite _“permitir itens repetidos”_ para que um mesmo _“item”_ da _“coleção relacionada”_ seja atribuído como valor do _“metadado”_ em diferentes _“itens”_.
+3. Turn on the option to allow repeated items so that the same _“item”_ of the _“related collection”_ can be used as the value of the _“metadatum”_ in different _“items”_.
+
+4. In _“Displayed related item metadata”_, choose the metadata of the _“related item”_ that should appear. This way, on the _“item”_ page, the value appears as a small record of the _“related item”_ instead of just its title. Available since version 1.1.
 
 <iframe
       width="560"
@@ -232,27 +242,27 @@ _“Metadados de Relacionamento”_ permitem fazer a conexão entre itens de uma
       allowfullscreen>
 </iframe>
 
-### Composto
+### Compound
 
-_“Metadados Compostos”_ são aqueles cujo valor não pode ser representado de maneira isolada por um único campo. Por exemplo, um endereço residencial pode ser composto por campos de _“texto”_, _“número”_ e até _“listas de seleção”_. Estes campos ou _“metadados”_ internos ao composto são chamados _“Metadados Filhos”_.
+_“Compound Metadata”_ are those whose value cannot be represented by a single field on its own. For example, a home address can be made of _“text”_ and _“number”_ fields and even _“selection lists”_. These fields, or _“metadata”_ inside the compound, are called _“Child Metadata”_.
 
-É importante diferenciar este conceito de uma [_“Sessão de Metadados”_](/pt-br/metadata-sections.md), cujo propósito é apenas de organizar dados _“agrupados”_. **Para simples separação visual, não o use**. No caso do _“metadado composto”_, é possível ter multivalores compostos, ou seja, uma lista de valores constituídos por diferentes sub-valores que se relacionam.
+It is important to tell this concept apart from a [_“Metadata Section”_](/metadata-sections), whose purpose is only to organize _“grouped”_ data. **Do not use it just for visual separation**. With a _“compound metadatum”_, you can have compound multiple values, that is, a list of values made of different related sub-values.
 
-Note que, ao usá-los:
+Note that, when using them:
 
-● Não é possível ter uma “Taxonomia” como “Metadado filho”;
+● A “Taxonomy” cannot be a “Child metadatum”;
 
-● Um “metadado composto” não pode ser marcado como “Obrigatório” ou “Valor Único”. Esse atributo será marcado nos filhos. Se o “metadado composto”, porém, está marcado como “Aceita múltiplos valores”, seus filhos não poderão ser marcados como “Obrigatório”;
+● A “compound metadatum” cannot be marked as “Required” or “Unique value”. This attribute is set on the children. If the “compound metadatum”, however, is marked to accept multiple values, its children cannot be marked as “Required”;
 
-● Os “metadados filhos” não podem ser marcados como “Multivalorados”, e não possuem opções de visualização (“Ver na lista”), estas configurações correspondem ao pai;
+● “Child metadata” cannot be marked as multivalued, and have no display options (“Display on listing”); these settings belong to the parent;
 
-● “Metadados compostos” não estão disponíveis como opção para “Busca Avançada” ou “Edição em Massa”, apenas seus filhos.
+● “Compound metadata” are not available as an option for “Advanced Search” or “Bulk Edition”, only their children.
 
-​■**Configurações adicionais:**
+​■ **Additional settings:**
 
-1.Logo ao se criar um _“metadado composto”_, uma área de criação dos filhos é formada abaixo de seu formulário. Arraste os tipos de _“metadados”_ desejados para dentro desta área para criar filhos;
+1. As soon as a _“compound metadatum”_ is created, an area to create its children appears below its form. Drag the desired _“metadata”_ types into this area to create children;
 
-2.Note que a ordenação funciona internamente entre filhos, mas, uma vez criados, não é possível promover os _“metadados”_ para _“não filhos”_.
+2. Note that ordering works among the children but, once created, the _“metadata”_ cannot be promoted to _“non-children”_.
 
 <iframe
       width="560"
@@ -263,112 +273,132 @@ Note que, ao usá-los:
       allowfullscreen>
 </iframe>
 
-### Usuário
+### User
 
-“_Metadados”_ do tipo _“Usuário”_ atribuem um usuário WordPress como valor para seu preenchimento. Com ele você pode vincular usuários à _“itens”_ e definir um significado para tal vínculo, em geral desejado para fins de gestão.
+_“User”_ _“metadata”_ use a WordPress user as their value. With it you can link users to _“items”_ and give a meaning to that link, usually for management purposes.
 
-§ Caso deseje que o campo seja de início preenchido com o valor do atual “Autor do item” (o usuário que o criou), marque a opção “Por padrão é o autor do item”.
+§ If you want the field to be filled in at first with the current “Item author” (the user who created it), check the option “Set the item author as default value”.
 
-> **Nota:** Marcar a opção acima não faz com que itens _“já existentes”_ tenham seus valores deste _“metadado”_ automaticamente preenchidos. Para isso, é possível usar o método _“Copiar”_ da edição em massa, passando dados para o _“metadado tipo usuário”_, vindos do atributo _“Criado por”_, que equivale ao _“autor do item”_.
+> **Note:** Checking the option above does not fill in automatically the values of this _“metadatum”_ for _“existing”_ items. To do that, you can use the _“Copy value from”_ method of the bulk edition, copying into the _“user metadatum”_ the data of the _“Created by”_ attribute, which is the _“item author”_.
 
-Atualmente o Tainacan tem nove tipos de _“metadados por padrão”_, mas novos conjuntos[ ](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type)[podem ser desenvolvidos](https://tainacan.github.io/tainacan-wiki/#/dev/creating-metadata-type) de acordo com a necessidade individual de cada instalação e/ou adicionados ao core do Tainacan. Consulte o artigo sobre o[ ](https://tainacan.github.io/tainacan-wiki/#/dev/)[Desenvolvimento do Plugin](https://tainacan.github.io/tainacan-wiki/#/dev/) para saber mais.
+### GeoCoordinate (Geolocation)
 
-## Editar Metadados
+Available since version 0.20, the _“GeoCoordinate”_ _“metadatum”_ stores geographic coordinates (latitude and longitude) and shows them on a map. It is what makes the _“Map”_ view mode available in the _“collection”_.
 
-Como detalhado na seção de criação de metadados, os _“metadados”_ podem ser criados tanto no _“nível de repositório”_ (serão herdados por todas as coleções), quanto no nível de uma determinada _“coleção”_. Por isso, os _“metadados”_ podem ser editados nestes dois níveis.
+​■ **Additional settings:**
 
-### Edição no Nível do repositório
+● **Map Tiles provider**: address of the service that provides the map. It comes filled in with OpenStreetMap, which is the recommended one;
 
-1. Acesse o _“painel de controle”_ do WordPress;
+● **Attribution**: credit shown over the map. It comes filled in with the OpenStreetMap credit;
 
-   ![Acesse o painel de controle](/_assets/images/050-en.png)
+● **Initial zoom** and **Maximum zoom** of the map, from 0 to 21.
 
-2. Na barra lateral esquerda, clique em _“Tainacan”_;
+​■ **Filling in:**
 
-   ![Acesse o painel de controle](/_assets/images/051-en.png)
+In the _“item”_ form, each _“GeoCoordinate”_ _“metadatum”_ shows a map. To mark a point, click the map or place the blue cursor and click the add button in the upper right corner. A marker can be dragged to move it or removed with the button in its corner. The _“metadatum”_ can accept multiple values (several points), except when it is a child of a _“compound metadatum”_, in which case it is the parent that can be multivalued.
 
-3. Clique em _"Metadados de Repositório"_ (metadados que são herdados por todas as coleções);
+​■ **Display:**
 
-   ![Acesse o painel de controle](/_assets/images/085-en.png)
+On the public _“item”_ page, the values appear on a map with markers. In the lists of the admin panel, only the coordinates appear. To use the _“Map”_ view mode, the _“metadatum”_ must be enabled and, preferably, set to “By default” in “Display on listing”.
 
-   !>**Atenção**: As modificações em configurações de _“metadados a nível de repositório”_ podem afetar dados já preenchidos e informações em itens que serão ou já foram criados em todo o repositório.
+In version 1.5, Tainacan offers eleven _“metadata”_ types: Text, Textarea, Date, Numeric, Selection, Relationship, Taxonomy, Compound, User, GeoCoordinate and URL. New types [can be developed](/dev/creating-metadata-type) according to the individual needs of each installation and/or added to the Tainacan core. See the article about [Plugin Development](/dev/) to learn more.
 
-4. Clique no _“ícone de lápis”_ à direita do _“metadado”_ que deseja editar;
+## Edit Metadata
 
-   ![Acesse o painel de controle](/_assets/images/086-en.png)
+As explained in the section about creating metadata, _“metadata”_ can be created both at _“repository level”_ (inherited by all collections) and at the level of a given _“collection”_. So _“metadata”_ can be edited at these two levels.
 
-5. Ao concluir as alterações, clique em _“Salvar”_ ou clique em _“Cancelar”_ para abortar a missão;
+### Edit at repository level
 
-   !>**Atenção**: Não é possível alterar o _“Tipo de Metadado”._ Por exemplo, alterar um _“metadado”_ do tipo _“Texto”_ para _“Texto Longo”_, ou _“Numérico”_ para _“Data”_.
+1. Open the WordPress _“dashboard”_;
 
-### Edição no nível da coleção
+   ![Access the dashboard](/_assets/images/050-en.png)
 
-1. Acesse o _“painel de controle”_ do WordPress;
+2. In the left sidebar, click _“Tainacan”_;
 
-   ![Acesse o painel de controle](/_assets/images/050-en.png)
+   ![Access the dashboard](/_assets/images/051-en.png)
 
-2. Na barra lateral esquerda, clique em _“Tainacan”_;
+3. On the _“Repository”_ card (or in the _“Repository”_ side menu), click _“Metadata”_ (metadata inherited by all collections);
 
-   ![Acesse o painel de controle](/_assets/images/051-en.png)
+   ![Access the dashboard](/_assets/images/085-en.png)
 
-3. Clique na _“coleção”_ que você deseja editar;
+   !> **Attention**: Changes to the settings of _“repository level metadata”_ can affect data already filled in and information in items that will be or have been created in the whole repository.
 
-   ![Acesse o painel de controle](/_assets/images/087-en.png)
+4. Click the _“pencil icon”_ to the right of the _“metadatum”_ you want to edit;
 
-4. Clique em _“metadados”_;
+   ![Access the dashboard](/_assets/images/086-en.png)
 
-![Acesse o painel de controle](/_assets/images/088-en.png)
+5. When you finish the changes, click _“Save”_, or click _“Cancel”_ to give up;
 
-5. Clique no _“ícone lápis”_ para editar o _“metadado”;_
+   !> **Attention**: It is not possible to change the _“Metadata Type”_. For example, changing a _“metadatum”_ of type _“Text”_ to _“Textarea”_, or _“Numeric”_ to _“Date”_.
 
-   ![Acesse o painel de controle](/_assets/images/089-en.png)
+### Edit at collection level
 
-!>**Atenção**: Não é possível alterar o _“Tipo de Metadado”_. Por exemplo, alterar um _“metadado”_ do tipo “_Texto”_ para “_Texto Longo”_, ou “_Numérico”_ para _“Data”_.
+1. Open the WordPress _“dashboard”_;
 
-## Excluir Metadados
+   ![Access the dashboard](/_assets/images/050-en.png)
 
-Excluir _“Metadados a nível de Repositório”_:
+2. In the left sidebar, click _“Tainacan”_;
 
-1. Acesse o _“painel de controle”_ do WordPress;
+   ![Access the dashboard](/_assets/images/051-en.png)
 
-   ![Acesse o painel de controle](/_assets/images/050-en.png)
+3. On the card of the _“collection”_ you want to edit, click _“Items list”_;
 
-2. Na barra lateral esquerda, clique em _“Tainacan”_;
+   ![Access the dashboard](/_assets/images/087-en.png)
 
-   ![Acesse o painel de controle](/_assets/images/051-en.png)
+4. Click _“Metadata”_ in the _“collection”_ side menu;
 
-3. Clique em _"Metadados de Repositório"_ (metadados que são herdados por todas as coleções);
+   ![Access the dashboard](/_assets/images/088-en.png)
 
-   ![Acesse o painel de controle](/_assets/images/085-en.png)
+5. Click the _“pencil icon”_ to edit the _“metadatum”_;
 
-4. Clique no “_ícone de lixeira”_ à direita do _“metadado”_ que deseja excluir;
+   ![Access the dashboard](/_assets/images/089-en.png)
 
-   ![Acesse o painel de controle](/_assets/images/090-en.png)
+!> **Attention**: It is not possible to change the _“Metadata Type”_. For example, changing a _“metadatum”_ of type _“Text”_ to _“Textarea”_, or _“Numeric”_ to _“Date”_.
 
-!>**Atenção**: Ao clicar no _“ícone de lixeira”_, o metadado é excluído imediatamente. Esta operação não poderá ser desfeita. A exclusão de _“metadados a nível de repositório”_ afetam **todos** os dados já preenchidos e informações em _“itens”_ que já foram criados em todo o repositório. Antes da exclusão do _“metadado”_, recomenda-se que este seja somente desabilitado (até que haja certeza de que a exclusão não implicará na perda de informações). Exclua o _“metadado”_ somente se tiver certeza de que não haverá perdas graves de informação. Consulte [Registro de atividades](/pt-br/activities) para saber mais.
+## Delete Metadata
 
-### Excluir Metadados a nível de _“Coleções”_
+Delete _“Repository level Metadata”_:
 
-1. Acesse o _“painel de controle”_ do WordPress;
+1. Open the WordPress _“dashboard”_;
 
-   ![Acesse o painel de controle](/_assets/images/050-en.png)
+   ![Access the dashboard](/_assets/images/050-en.png)
 
-2. Na barra lateral esquerda, clique em _“Tainacan”_;
+2. In the left sidebar, click _“Tainacan”_;
 
-   ![Acesse o painel de controle](/_assets/images/051-en.png)
+   ![Access the dashboard](/_assets/images/051-en.png)
 
-3. Clique na _“coleção”_ que você deseja editar;
+3. On the _“Repository”_ card (or in the _“Repository”_ side menu), click _“Metadata”_ (metadata inherited by all collections);
 
-   ![Acesse o painel de controle](/_assets/images/087-en.png)
+   ![Access the dashboard](/_assets/images/085-en.png)
 
-4. Clique em _“metadados”;_
+4. Click the _“trash icon”_ to the right of the _“metadatum”_ you want to delete;
 
-   ![Acesse o painel de controle](/_assets/images/088-en.png)
+   ![Access the dashboard](/_assets/images/090-en.png)
 
-5. Clique no _“ícone lixeira”_ para excluir o _“metadado”_;
+!> **Attention**: When you click the _“trash icon”_, Tainacan asks whether you want to permanently delete the metadatum. Once you confirm, it leaves the list, and the interface offers no way to undo the deletion. Deleting _“repository level metadata”_ affects **all** data already filled in and information in _“items”_ already created in the whole repository. Before deleting the _“metadatum”_, it is recommended to only disable it (until you are sure the deletion will not lose information). Delete the _“metadatum”_ only if you are sure there will be no serious loss of information. See [Activities](/activities) to learn more.
 
-   ![Acesse o painel de controle](/_assets/images/091-en.png)
+### Delete _“Collection”_ level Metadata
 
-!>**Atenção:** Excluir _“Metadados a nível de coleção”_ afeta as informações de todos os _“itens”_ criados nesta _“coleção”_; Na tela de edição de _“Metadados”_ (a nível de repositório ou a nível de coleção), é possível visualizar os _“metadados já criados”_ (ou herdados) na coluna à esquerda; A exclusão do _“metadado”_ implica, também, na exclusão de seus valores em todos os _“itens”_ aos quais se aplica. Antes da exclusão do _“metadado”_, recomenda-se que este seja somente desabilitado (até que haja certeza de que a exclusão não implicará na perda de informações). Para _“desabilitar um metadado”_, basta clicar no botão ao lado da _“caneta de edição”_.
+1. Open the WordPress _“dashboard”_;
 
-![Acesse o painel de controle](/_assets/images/092-en.png)
+   ![Access the dashboard](/_assets/images/050-en.png)
+
+2. In the left sidebar, click _“Tainacan”_;
+
+   ![Access the dashboard](/_assets/images/051-en.png)
+
+3. On the card of the _“collection”_ you want to edit, click _“Items list”_;
+
+   ![Access the dashboard](/_assets/images/087-en.png)
+
+4. Click _“Metadata”_ in the _“collection”_ side menu;
+
+   ![Access the dashboard](/_assets/images/088-en.png)
+
+5. Click the _“trash icon”_ to delete the _“metadatum”_;
+
+   ![Access the dashboard](/_assets/images/091-en.png)
+
+!> **Attention:** Deleting _“Collection level Metadata”_ affects the information of all _“items”_ created in this _“collection”_. On the _“Metadata”_ edition screen (at repository or collection level), you can see the _“metadata already created”_ (or inherited) in the left column. Deleting the _“metadatum”_ also deletes its values in all the _“items”_ it applies to. Before deleting the _“metadatum”_, it is recommended to only disable it (until you are sure the deletion will not lose information). To _“disable a metadatum”_, just click the switch next to the _“edit pencil”_.
+
+![Access the dashboard](/_assets/images/092-en.png)
