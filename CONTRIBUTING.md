@@ -1,90 +1,85 @@
 # Improve this Wiki
 
-> [!NOTE]
-This page is currently in *Brazilian Portuguese*. If you can, please help us translate to *English*.
+If you reached this page, you are probably thinking about contributing to our Wiki :smile: . That's great! As a Free Software project, Tainacan is built on the principles of collaboration at many levels: in **research**, in **code**, in **translation** and also in **documentation**. As a user, you can bring valuable contributions to make our material clearer and more accessible.
 
-Se você chegou a esta página, provavelmente está pensando em contribuir com a nossa Wiki :smile: . Isto é ótimo! Como projeto de Software Livre, o Tainacan está calcado nos princípios da colaboração em diversos níveis: na **pesquisa**, no **código**, na **tradução** e também na **documentação**. Como usuário, você pode trazer contribuições valorosas para deixar nosso material mais claro e acessível. 
+To collaborate, however, you need to get a little familiar with our documentation tools. Don't worry: here we give you the help you need to make quality contributions without difficulty! On this page you will see:
 
-Para colaborar, entretanto, é preciso se familiarizar um pouco com nossas ferramentas de documentação. Não se preocupe - aqui te daremos o auxílio necessário para que você possa fazer contribuições de qualidade sem dificuldades! Nesta página você vai ver:
+* [How to edit files online through GitHub](#editing-files-directly-on-github)
+* [How the syntax of Wiki articles works](#getting-familiar-with-markdown-formatting)
+* [How to test and make advanced contributions to the Wiki](#advanced-contribution-with-docsify)
+* [How the Wiki file structure works](#understanding-the-wiki-structure)
 
-* [Como editar arquivos online via GitHub](#editando-arquivos-diretamente-no-github)
-* [Como funciona a sintaxe dos artigos da Wiki](#familiarizando-se-com-a-formatação-markdown)
-* [Como testar e fazer contribuições avançadas na Wiki](#contribuição-avançada-com-a-docsify)
-* [Como funciona a estrutura de arquivos da Wiki](#entendendo-a-estrutura-da-wiki)
+## Editing files directly on GitHub
 
-## Editando arquivos diretamente no GitHub
+Our Wiki is hosted entirely on GitHub, in the following repository: https://github.com/tainacan/tainacan-wiki. You don't need much experience with Git to make small contributions, since the platform itself simplifies most of the process. For example, if you saw a spelling mistake in an article, click the **Edit on github** button in the upper right corner of the page. You will be taken to the "source code" of this page:
 
-Nossa Wiki está hospedada inteiramente no GitHub no seguinte repositório: https://github.com/tainacan/tainacan-wiki. Não é necessário ter muita experiência com Git para realizar contribuições pontuais, a própria plataforma já simplifica grande parte do processo. Por exemplo, se você viu algum erro de ortografia em um artigo, clique no botão **Edit on github** que aparece no canto superior direito da página. Você será redirecionado para o "código fonte" desta página:
- 
-![Captura de Tela da página de edição de conteúdo no Github, onde está em destaque o botão editar, formado por uma caneta.](/_assets/images/contributing.png)
+By clicking the edit button, shaped like a brush, you can make the changes you want and, at the end of the form, explain which changes you are proposing. When you submit a change proposal, GitHub is, behind the scenes, creating a *Fork* for you and opening a *Pull Request*.
 
-Clicando no botão de editar, em formato de pincel, você poderá fazer as alterações desejadas, e ao final do formulário, explicar quais mudanças estão sendo propostas. Ao submeter uma proposta de mudança, o GitHub está, por trás dos panos, criando uma *Fork* para você e aplicando uma *Pull-Request*.
+For more complex contributions, involving creating pages, adding images, tabs, videos, or even changes to the Wiki navigation structure, we suggest following our [instructions to run Docsify](#advanced-contribution-with-docsify).
 
-Para contribuições mais complexas, que envolvam criar páginas, inserção de imagens, abas, vídeos, ou mesmo alterações na estrutura de navegação da Wiki, sugerimos seguir nossas [instruções para rodar a Docsify](#contribuição-avançada-com-a-docsify).
+## Getting familiar with markdown formatting
 
-## Familiarizando-se com a formatação markdown
+Many collaborative systems adopt formatting conventions to make the work of editors easier. In our wiki, we use the **`markdown`** language for this, plus some extra features. This system consists of specific syntax and keywords that tell the software how a given text should be displayed.
 
-Vários sistemas colaborativos adotam determinadas convenções de formatação para tornar o trabalho dos editores mais fácil. Em nossa wiki, utilizamos a linguagem **`markdown`** para tal, mas também utlizamos alguns recursos extras. Esse sistema consiste em sintaxes e palavras-chave específicas para comunicar ao software como determinado texto deve ser exibido.
+### Work anywhere in the text:
 
-### Funcionam em qualquer lugar do texto:
-
-| O que é 	                                  |  O que você escreve 	                                  | O que você vê                         |
+| What it is 	                              |  What you write 	                                      | What you see                          |
 |---------------------------------------------|-----------------------------------------------------------|---------------------------------------|
-| Texto em itálico, negrito ou ambos 	      | `*itálico*, **negrito** ou ***ambos***` 	              | *itálico*, **negrito** ou ***ambos*** |
-| Texto pré-formatado                	      | ``Aqui vai o nome de uma função``        	              | `Aqui vai o nome de uma função`       |
-| Links para páginas da wiki 	              | `[Página principal](/pt-br/README.md)`                    | [Página principal](/pt-br/README.md)  |
-| Links para uma seção 	                      | `[Editando Coleções](/pt-br/collections#criar-coleções)`  | [Editando Coleções](/pt-br/collections#criar-coleções) |
-| Referência a um endereço de um website 	  | `https://tainacan.org`                                    | https://tainacan.org                                   |
-| Referência a um link com nome personalizado |	`[Site Oficial do Tainacan](https://www.wikipedia.org/)`  | [Site Oficial do Tainacan](https://www.wikipedia.org/) |
-| Comentários em texto 	                      | `<!--Este comentário não será exibido na página, somente em seu código-fonte-->` | <!--Este comentário não será exibido na página, somente em seu código-fonte-->  |
+| Italic, bold or both 	                      | `*italic*, **bold** or ***both***` 	                      | *italic*, **bold** or ***both*** |
+| Preformatted text                	          | ``Here goes the name of a function``        	          | `Here goes the name of a function`       |
+| Links to wiki pages 	                      | `[Home page](/README.md)`                                 | [Home page](/README.md)  |
+| Links to a section 	                      | `[Creating Collections](/collections#create-collections)` | [Creating Collections](/collections#create-collections) |
+| Reference to a website address 	          | `https://tainacan.org`                                    | https://tainacan.org                                   |
+| Reference to a link with a custom name      |	`[Tainacan Official Site](https://tainacan.org/)`         | [Tainacan Official Site](https://tainacan.org/) |
+| Comments in text 	                          | `<!--This comment will not be shown on the page, only in its source code-->` | <!--This comment will not be shown on the page, only in its source code-->  |
 
-### Funcionam apenas no início das linhas:
+### Work only at the start of lines:
 
-| O que é 	              |  O que você escreve 	               | O que você vê                                                     |
+| What it is 	          |  What you write 	                   | What you see                                                      |
 |-------------------------|----------------------------------------|-------------------------------------------------------------------|
-| Cabeçalho de Seção      | `## Nível 2`                           | <h2>Nível 2</h2>                                                  |
-| Cabeçalho de Seção      | `### Nível 3`                          | <h3>Nível 3</h3>                                                  |
-| Cabeçalho de Seção      | `#### Nível 4`                         | <h4>Nível 4</h4>                                                  |
-| Cabeçalho de Seção      | `##### Nível 5`                        | <h5>Nível 5</h5>                                                  |
-| Cabeçalho de Seção      | `###### Nível 6`                       | <h6>Nível 6</h6>                                                  |
-| Listas com marcadores   | `* Este é um ponto`<br>`* Este é outro ponto`<br>&nbsp;&nbsp;`* Ponto dentro de um ponto` | <ul><li>Este é um ponto</li><li>Este é outro  ponto<ul><li>Ponto dentro de um ponto</li></ul></li></ul> |
-| Listas enumeradas       | `1. Este é um ponto`<br>`2. Este é outro ponto`<br>&nbsp;&nbsp;`1. Ponto dentro de um ponto` | <ol><li>Este é um ponto</li><li>Este é outro  ponto<ol><li>Ponto dentro de um ponto</li></ol></li></ol> |
-| Lista de checks         | `- [ ] Este é um ponto`<br>`- [x] Este é outro ponto`<br>&nbsp;&nbsp;`- [ ] Ponto dentro de um ponto` | <ul class="task-list"><li class="task-list-item"><label><input disabled="" type="checkbox">Este é um ponto</label></li><li class="task-list-item"><label><input checked disabled="" type="checkbox">Este é outro ponto</label><ul class="task-list"><li class="task-list-item"><label><input disabled="" type="checkbox">Ponto dentro de um ponto</label></li></ul></li></ul> |
-| Destaques               | `> Esta é uma observação importante.`  | <blockquote><p>Esta é uma observação importante.</p></blockquote> |
-| Alertas                 | `> [!WARNING] **Aviso**: Esta é uma observação sensivível.` | <div class="callout warning"><p><strong>Aviso</strong> Esta é uma observação sensivível.</p></div>              |
-| Notas                   | `> [!NOTE] **Nota**: Esta é uma observação secundária.` | <div class="callout note"><p><strong>Nota</strong>: Esta é uma observação secundária.</p></div>  |
-| Dicas                   | `> [!TIP] **Dica**: Esta é uma observação útil.` | <div class="callout tip"><p><strong>Dica</strong>: Esta é uma observação útil.</p></div>  |
-| Importante                   | `> [!IMPORTANT] **Importante**: Esta é uma observação legal.` | <div class="callout important"><p><strong>Importante</strong>: Esta é uma observação legal.</p></div>  |
-| Perigo                   | `> [!CAUTION] **Perigo**: Esta é uma observação tensa.` | <div class="callout caution"><p><strong>Perigo</strong>: Esta é uma observação tensa.</p></div>  |
+| Section heading         | `## Level 2`                           | <h2>Level 2</h2>                                                  |
+| Section heading         | `### Level 3`                          | <h3>Level 3</h3>                                                  |
+| Section heading         | `#### Level 4`                         | <h4>Level 4</h4>                                                  |
+| Section heading         | `##### Level 5`                        | <h5>Level 5</h5>                                                  |
+| Section heading         | `###### Level 6`                       | <h6>Level 6</h6>                                                  |
+| Bulleted lists          | `* This is a point`<br>`* This is another point`<br>&nbsp;&nbsp;`* Point inside a point` | <ul><li>This is a point</li><li>This is another point<ul><li>Point inside a point</li></ul></li></ul> |
+| Numbered lists          | `1. This is a point`<br>`2. This is another point`<br>&nbsp;&nbsp;`1. Point inside a point` | <ol><li>This is a point</li><li>This is another point<ol><li>Point inside a point</li></ol></li></ol> |
+| Checklists              | `- [ ] This is a point`<br>`- [x] This is another point`<br>&nbsp;&nbsp;`- [ ] Point inside a point` | <ul class="task-list"><li class="task-list-item"><label><input disabled="" type="checkbox">This is a point</label></li><li class="task-list-item"><label><input checked disabled="" type="checkbox">This is another point</label><ul class="task-list"><li class="task-list-item"><label><input disabled="" type="checkbox">Point inside a point</label></li></ul></li></ul> |
+| Highlights              | `> This is an important remark.`       | <blockquote><p>This is an important remark.</p></blockquote> |
+| Warnings                | `> [!WARNING] **Warning**: This is a sensitive remark.` | <div class="callout warning"><p><strong>Warning</strong> This is a sensitive remark.</p></div>              |
+| Notes                   | `> [!NOTE] **Note**: This is a secondary remark.` | <div class="callout note"><p><strong>Note</strong>: This is a secondary remark.</p></div>  |
+| Tips                    | `> [!TIP] **Tip**: This is a useful remark.` | <div class="callout tip"><p><strong>Tip</strong>: This is a useful remark.</p></div>  |
+| Important               | `> [!IMPORTANT] **Important**: This is a key remark.` | <div class="callout important"><p><strong>Important</strong>: This is a key remark.</p></div>  |
+| Caution                 | `> [!CAUTION] **Caution**: This is a risky remark.` | <div class="callout caution"><p><strong>Caution</strong>: This is a risky remark.</p></div>  |
 
-### Linhas
+### Lines
 
-Para simples separação de sessões com uma linha, use:
+To simply separate sections with a line, use:
 
 ```
 ------
 ```
 
-Que será renderizado como:
+Which will be rendered as:
 
 ------
 
-> Obs: deixe pelo menos uma linha em branco entre este símbolo e qualquer outro texto, caso contrário será entendido como cabeçalho.
+> Note: leave at least one blank line between this symbol and any other text, otherwise it will be read as a heading.
 
-### Imagens
-| O que é 	              |  O que você escreve 	               | O que você vê                                                     |
+### Images
+| What it is 	          |  What you write 	                   | What you see                                                      |
 |-------------------------|----------------------------------------|-------------------------------------------------------------------|
-| Imagem e descrição      | `![Logo do Tainacan](../_assets/images/logo_tainacan.png)` | ![Logo do Tainacan](../_assets/images/logo_tainacan.png) |
-| Imagem e descrição, redimensionada | `![Logo do Tainacan](../_assets/images/logo_tainacan.png ':size=50')` | ![Logo do Tainacan](../_assets/images/logo_tainacan.png ':size=50') |
+| Image and description   | `![Tainacan logo](/_assets/images/logo_tainacan.png)` | ![Tainacan logo](/_assets/images/logo_tainacan.png) |
+| Image and description, resized | `![Tainacan logo](/_assets/images/logo_tainacan.png ':size=50')` | ![Tainacan logo](/_assets/images/logo_tainacan.png ':size=50') |
 
-Da mesma forma como você passa `:size=50` entre aspas simples, você também pode passsar uma classe CSS. Nós temos três classes CSS:
-- `:class=alignwide`: aumenta a largura da imagem para vazar um pouco dos limites do conteúdo da página;
-- `:class=alignright`: permite que o texto corra pelo lado esquerdo da imagem;
-- `:class=alignleft`: permite que o texto corra pelo lado direito da imagem;
+In the same way you pass `:size=50` between single quotes, you can also pass a CSS class. We have three CSS classes:
+- `:class=alignwide`: makes the image wider, so it goes a little beyond the limits of the page content;
+- `:class=alignright`: lets the text flow along the left side of the image;
+- `:class=alignleft`: lets the text flow along the right side of the image;
 
-### Vídeos
+### Videos
 
-Usamos um `iframe` para incorporar mídia, que é a alternativa padrão para a maioria das plataformas online de vídeo. Por exemplo, para incorporar um vídeo do YouTube:
+We use an `iframe` to embed media, which is the standard option for most online video platforms. For example, to embed a YouTube video:
 
 ```html
 <iframe 
@@ -94,15 +89,15 @@ Usamos um `iframe` para incorporar mídia, que é a alternativa padrão para a m
     frameborder="0" allow="accelerometer; 
     autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
 ```
-> [!NOTE] Note que estão configurados a largura (560px), a altura (513px) e também o tempo de início do vídeo (18s).
+> [!NOTE] Note that the width (560px), the height (513px) and the start time of the video (18s) are set.
 
-O resultado será como abaixo:
+The result will look like this:
 
 <iframe width="560" height="513" src="https://www.youtube.com/embed/gFJfyHRKaE0?start=18" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### Trechos de código
+### Code snippets
 
-Para mostrar trechos de código pré-formatado, o próprio `markdown` já possibilita isso, mas também podemos acrescentar diretivas para dar destaque a algumas linguagens, basta envolver o código desejado com três crases ` ``` ` antes e depois de seu conteúdo. Se for um código em `php`, por exemplo, basta começar com ` ```php `. O resultado será como abaixo:
+`markdown` itself can show preformatted code snippets, but we can also add directives to highlight some languages: just wrap the code with three backticks ` ``` ` before and after its content. For `php` code, for example, start with ` ```php `. The result will look like this:
 
 ```php
 <?php
@@ -114,181 +109,175 @@ function foo($arg_1, $arg_2, /* ..., */ $arg_n)
 ?>
 ```
 
-### Abas 
+### Tabs
 
-Uma das coisas extras que nossa Wiki consegue fazer para além do `markdown` renderizar abas. Elas podem ser úteis para segmentar conteúdos em seções dentro de uma mesma página. Por exemplo, o código abaixo:
+One of the extra things our Wiki can do beyond `markdown` is render tabs. They can be useful to split content into sections within the same page. For example, the code below:
 
 ```markdown
 <!-- tabs:start -->
 
-#### ** Aba 1 **
+#### ** Tab 1 **
 
-Conteúdo da Aba 1
+Content of Tab 1
 
-#### ** Aba 2 **
+#### ** Tab 2 **
 
-Conteúdo da Aba 2
+Content of Tab 2
 
-#### ** Aba 3 **
+#### ** Tab 3 **
 
-Conteúdo da Aba 3
+Content of Tab 3
 
 <!-- tabs:end -->
 
 ```
 
-Será renderizado como:
+Will be rendered as:
 <!-- tabs:start -->
 
-#### ** Aba 1 **
+#### ** Tab 1 **
 
-Conteúdo da Aba 1
+Content of Tab 1
 
-#### ** Aba 2 **
+#### ** Tab 2 **
 
-Conteúdo da Aba 2
+Content of Tab 2
 
-#### ** Aba 3 **
+#### ** Tab 3 **
 
-Conteúdo da Aba 3
+Content of Tab 3
 
 <!-- tabs:end -->
 
-### Collapses 
+### Collapses
 
-Para esconder alguns conteúdos extensos em regiões collpsáveis, usamos a tag `HTML` `<details></details>` e `<summary></summary>`. Por exemplo:
+To hide some long content in collapsible regions, we use the `HTML` tags `<details></details>` and `<summary></summary>`. For example:
 
 ```
 <details>
-<summary>Um collapse (Clique para expandir)</summary>
+<summary>A collapse (Click to expand)</summary>
 
-- Conteúdo markdown aqui dentro
-- E o que mais for preciso
+- Markdown content in here
+- And whatever else is needed
 
 </details>
 ```
 
-Resultará em:
+Will result in:
 <details>
-<summary>Um collapse (Clique para expandir)</summary>
+<summary>A collapse (Click to expand)</summary>
 
-- Conteúdo markdown aqui dentro
-- E o que mais for preciso
+- Markdown content in here
+- And whatever else is needed
 
 </details>
 
-> [!NOTE] Note que há uma linha de espaço entre o que é código `HTML` e o que é `markdown`.
+> [!NOTE] Note that there is a blank line between the `HTML` code and the `markdown`.
 
-### Tabelas
+### Tables
 
-A maneira de se criar tabelas é um pouco limitada em `markdown`. Segue um exemplo:
+Creating tables is a little limited in `markdown`. Here is an example:
 
 ```
-| Cabeçalho 1   | Cabeçalho 2   |
+| Header 1      | Header 2      |
 |---------------|---------------|
-| Dados 1       | Dados 2       |
-| Dados 3       | Dados 4       |
+| Data 1        | Data 2        |
+| Data 3        | Data 4        |
 ```
 
-Que gera a seguinte tabela:
+Which generates the following table:
 
-| Cabeçalho 1   | Cabeçalho 2   |
+| Header 1      | Header 2      |
 |---------------|---------------|
-| Dados 1       | Dados 2       |
-| Dados 3       | Dados 4       |
+| Data 1        | Data 2        |
+| Data 3        | Data 4        |
 
-Para inserir quebras de linha dentro de tabelas `markdown`, usamos a tag `HTML` `<br>`:
+To add line breaks inside `markdown` tables, we use the `HTML` tag `<br>`:
 
 ```
-| Cabeçalho 1   | Cabeçalho 2        |
+| Header 1      | Header 2           |
 |---------------|--------------------|
-| Dados 1       | Dados 2            |
-| Dados 3       | Dados 4<br>Dados 5 |
+| Data 1        | Data 2             |
+| Data 3        | Data 4<br>Data 5   |
 ```
 
-Que resulta na seguinte tabela:
+Which results in the following table:
 
-| Cabeçalho 1   | Cabeçalho 2        |
+| Header 1      | Header 2           |
 |---------------|--------------------|
-| Dados 1       | Dados 2            |
-| Dados 3       | Dados 4<br>Dados 5 |
+| Data 1        | Data 2             |
+| Data 3        | Data 4<br>Data 5   |
 
-## Contribuição Avançada com a Docsify
+## Advanced contribution with Docsify
 
-Tudo o que foi mostrado até o momento pode ser [editado diretamente via GitHub](#editando-arquivos-diretamente-no-github), porém fica difícil prever como irão ficar alguns recursos mais avançados, como as imagens ou as abas, que só podem ser visualizadas mesmo quando já submetidas para a Wiki. Para essas e outras contribuções mais avançadas, como mecher na estrutura de navegação, sugerimos o teste do conteúdo em sua máquina local, o que vai requerer alguns conhecimentos extras. 
+Everything shown so far can be [edited directly through GitHub](#editing-files-directly-on-github), but it is hard to predict how some more advanced features will look, such as images or tabs, which can only really be seen once submitted to the Wiki. For these and other more advanced contributions, such as changing the navigation structure, we suggest testing the content on your local machine, which requires some extra knowledge.
 
-### Preparando o ambiente
+### Preparing the environment
 
-Em sua máquina ter, é preciso ter instalados:
+On your machine, you need to have installed:
 
 * Git
 * NodeJS
 
-Primeiramente, faça uma *Fork* do nosso repositório no GitHub:
+First, make a *Fork* of our repository on GitHub:
 
-![Captura de Tela da página da Wiki no Github, onde está em destaque o botão de criar Fork.](/_assets/images/contributing_2.png)
-
-Clone e acesse sua cópia local. Nós assumimos aqui que você já tenha realizado as [configurações inicias do Git](https://git-scm.com/book/pt-br/v1/Primeiros-passos-Configura%C3%A7%C3%A3o-Inicial-do-Git), usando uma conta criada no GitHub:
+Clone and open your local copy. We assume here that you have already done the [initial Git setup](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup), using an account created on GitHub:
 
 ```
-git clone https://github.com/SEU_NOME_DE_USUARIO/tainacan-wiki
+git clone https://github.com/YOUR_USERNAME/tainacan-wiki
 cd tainacan-wiki
 ```
 
-O proximo comando garante que a sua *Fork* possa ser sincronizada futuramente com atualizações vindas do repositório original da Wiki:
+The next command makes sure your *Fork* can be synchronized in the future with updates from the original Wiki repository:
 
 ```
 git remote add upstream https://github.com/tainacan/tainacan-wiki.git
 ```
 
-Agora instale globalmente a `CLI` da Docsify, nossa framework que auxilia na criação da Wiki:
+Now install globally the Docsify `CLI`, the framework that helps us build the Wiki:
 
 ```
 npm i docsify-cli -g
 ```
 
-Tenha certeza de que está no diretório do respositóio (`cd tainacan-wiki`, ou qualquer caminho necessário) e inicie o servidor da Docsify:
+Make sure you are in the repository folder (`cd tainacan-wiki`, or whatever path is needed) and start the Docsify server:
 
 ```
 docsify serve
 ```
 
-Isso instanciará um servidor local de testes, geralmente na porta `http://localhost:3000`. Ao acessar este endereço no seu navegador, você terá uma prévia de como ficará a Wiki após as edições feitas na sua cópia local. Qualquer mudança em algum arquivo dentro do repositório será refletida automaticamente neste endereço, assim que o arquivo for salvo.
+This starts a local test server, usually at `http://localhost:3000`. When you open this address in your browser, you will have a preview of how the Wiki will look after the edits made in your local copy. Any change to a file inside the repository is reflected automatically at this address as soon as the file is saved.
 
-### Fazendo sua primeira contribuição via Pull-Request
+### Making your first contribution through a Pull Request
 
-O procedimento acima, exceto pelo último comando, só precisa ser executado uma vez. A seguir detalhamos como propor uma mudança para algum arquivo da Wiki. Suponha que você deseja acrescentar mais informações sobre [Hospedagem](/pt-br/hosting). Este arquivo, em português, se encontra em `/pt-br/hosting.md`, como pode ser visto pelo endereço na barra do navegador.
+The procedure above, except for the last command, only needs to be done once. Below we detail how to propose a change to a Wiki file. Suppose you want to add more information about [Hosting](/hosting). This file, in English, is at `/hosting.md`, as can be seen from the address in the browser bar.
 
-Uma boa prática é começar atualizando seu repositório local com as mudanças que podem ter sido feitas no repositório oficial da wiki:
+A good practice is to start by updating your local repository with the changes that may have been made in the official wiki repository:
 
 ```
 git fetch upstream
 git merge upstream/master
 ```
 
-Faça então as alterações que você deseja e salve o arquivo. Atualize o seu *Fork*:
+Then make the changes you want and save the file. Update your *Fork*:
 
 ```
 git add .
-git commit -m "Atualiza o conteúdo da página de hospedagem com mais opções."
+git commit -m "Update the hosting page with more options."
 git push
 ```
 
-Você deve poder ver as alterações no seu repositório no GitHub. Vá então para o [repositório oficial da Wiki](https://github.com/tainacan/tainacan-wiki) e clique na opção "Criar Pull Request":
+You should be able to see the changes in your repository on GitHub. Then go to the [official Wiki repository](https://github.com/tainacan/tainacan-wiki) and click the "Create Pull Request" option:
 
-![Captura de Tela da página da Wiki no Github, onde está em destaque o botão de criar Pull Request](/_assets/images/contributing_3.png)
+You will choose your *Fork* as the source of the *Pull Request* and can write a description summarizing your changes.
 
-Você escolherá seu *Fork* como origem para a *Pull Request* e poderá escrever uma descrição resumindo suas alterações. 
+Once the request is created, just wait for the team's review!
 
-![Captura de Tela da página da Wiki no Github, mostrando a opção de escolher a branch de origem da Fork](/_assets/images/contributing_4.png)
+## Understanding the Wiki structure
 
-Criada a requisição, é só aguardar a revisão da equipe!
+Now that you are able to collaborate and test changes in our Wiki, it is time to understand a little better how Docsify works. It turns the `markdown` files in our repository into the site you see hosted at https://tainacan.github.io/tainacan-wiki/.
 
-## Entendendo a estrutura da Wiki
-
-Agora que você já está capaz de colaborar e testar mudanças na nossa Wiki, está na hora de entender um pouco melhor como funciona a Docsify, responsável por transformar os arquivos `markdown` existentes em nosso repositório no site que você vê hospedado em https://tainacan.github.io/tainacan-wiki/#/pt-br/.
-
-Observando a estrutura de arquivos do repositório, temos as seguintes páginas e arquivos, entre outros:
+Looking at the file structure of the repository, we have the following pages and files, among others:
 
 ```
 /_assets
@@ -315,18 +304,18 @@ collections.md
 index.html
 style.css
 ```
-Vamos comentar sobre alguns:
+Let's comment on some of them:
 
-* **/_assets**: é a pasta onde guardamos imagens e demais arquivos de mídia. Ela existirá em níveis mais internos da Wiki para guardar arquivos relativos àquele escopo;
-* **/dev**: é a pasta que guarda a parte da Wiki relativa a documentação para desenvolvedores. Esta separação ajuda a organizar um pouco o conteúdo extenso da Wiki. No futuro, podem ser criadas outras pastas específicas para uma parte da Wiki, desde que ajustadas as referências paras os arquivos que ficam nela;
-* **/pt-br**: é a pasta onde está guardada a documentação da Wiki traduzida para Português Brasileiro. Observe que quase todos os arquivos e pastas do resto da Wiki estão replicadas aqui. Quando não há uma versão traduzida para um arquivo dentro desta pasta, o usuário será redirecionado para o arquivo correspondente na pasta raiz;
-* **CONTRIBUTING.md**: Instruções para quem deseja colaborar com a Wiki. Você está lendo a versão traduzida deste arquivo, que está em `/pt-br/CONTRIBUTING.md`;
-* **README.md**: Página Inicial da Wiki, que é carregada ao se acessar `/`. Usamos o nome README para que o GitHub também reconheça este arquivo como o de apresentação. A versão traduzida está em `/pt-br/README.md` e é carregada ao se acessar `/pt-br`. Internamente às pastas `/dev`, também há uma versão deste arquivo, que será a Página Inicial da sessão de Desenvolvedores;
-* **_coverpage.md**: Página de capa, que é carregada acima da página inicial;
-* **_navbar.md**: Barra superior da Wiki, atualmente contém link para o site oficial e um dropdown para escolher a linguagem do site. Esta é uma página especial que é renderizada pela Docsify, transformando sublistas, por exemplo, em dropdowns;
-* **_sidebar.md**: Lista de links que são exibidos na barra lateral. Observe que há uma dessas na pasta `/pt-br` com seu conteúdo traduzido, mas também há versões nas pastas `/dev` e `/dev/pt-br`. Isso garante que ao navegar em arquivos da sessão de desenvolvedores, seja mostrada uma lista de links dedicada para o assunto.
-* **collections.md**: Um exemplo de uma das várias páginas comuns que existem na Wiki. Estas páginas costumam ter sua própria hierarquia definida pelos cabeçalhos de sessão, que são exibidos também na barra lateral quando se entra nela;
-* **index.html**: Arquivo usadado para configurar a Docsify, plugins e imports. Não recomendamos alterações aqui, há menos que saiba o que está fazendo!
-* **style.css**: Folha de estilos CSS do site, que customiza a aparência da Wiki.
+* **/_assets**: the folder where we keep images and other media files. It exists at inner levels of the Wiki to keep files related to that scope;
+* **/dev**: the folder with the part of the Wiki related to developer documentation. This separation helps organize the long content of the Wiki. In the future, other folders for specific parts of the Wiki may be created, as long as the references to the files in them are adjusted;
+* **/pt-br**: the folder with the Wiki documentation translated into Brazilian Portuguese. Note that almost all files and folders of the rest of the Wiki are replicated here. When there is no translated version of a file in this folder, the user is redirected to the corresponding file in the root folder;
+* **CONTRIBUTING.md**: instructions for those who want to collaborate with the Wiki. You are reading this file; its translated version is at `/pt-br/CONTRIBUTING.md`;
+* **README.md**: the Wiki home page, loaded when you open `/`. We use the name README so that GitHub also recognizes this file as the presentation one. The translated version is at `/pt-br/README.md` and is loaded when you open `/pt-br`. Inside the `/dev` folders there is also a version of this file, which is the home page of the Developers section;
+* **_coverpage.md**: the cover page, loaded above the home page;
+* **_navbar.md**: the top bar of the Wiki; it currently has a link to the official site and a dropdown to choose the site language. This is a special page rendered by Docsify, which turns sublists, for example, into dropdowns;
+* **_sidebar.md**: list of links shown in the sidebar. Note that there is one in the `/pt-br` folder with translated content, and there are also versions in the `/dev` and `/pt-br/dev` folders. This makes sure that, when browsing files of the developers section, a list of links dedicated to the subject is shown.
+* **collections.md**: an example of one of the many ordinary pages of the Wiki. These pages usually have their own hierarchy defined by the section headings, which are also shown in the sidebar when you open the page;
+* **index.html**: the file used to configure Docsify, plugins and imports. We do not recommend changing it unless you know what you are doing!
+* **style.css**: the CSS stylesheet of the site, which customizes the look of the Wiki.
 
-Encorajamos fortemente a exploração desta estrutura e de alterações pelo servidor de testes locais da Docsify para se familiarizar com os conceitos. Para mais detalhes, consulte a [documentação da Docsify](https://docsify.js.org/).
+We strongly encourage exploring this structure and making changes with the local Docsify test server to get familiar with the concepts. For more details, see the [Docsify documentation](https://docsify.js.org/).
