@@ -1,121 +1,49 @@
-> [!NOTE]
-This page is in _Brazilian Portuguese_ only so far. **If you can, please help us translate it to _English_.**
+# Testing Guide
 
-# Roteiro de Testes
+This section describes the guide for integrity tests when installing or updating the Tainacan Plugin for WordPress:
 
-Este artigo descreve o roteiro para testes de integridade na instalação ou atualização do Plugin do Tainacan para WordPress:
+## Flow for releasing an RC _(Release Candidate)_ version
 
-## Fluxo para lançamento de versão RC _(Release Candidate)_
+These are the procedures for new versions of the Tainacan plugin to be validated beforehand by the community, so that the plugin is not sent to the WordPress repository with bugs:
 
-Este fluxo pretende estabelecer procedimentos para que novas versões do plugin do Tainacan sejam validadas previamente pela comunidade, evitando o envio do plugin com a presença de bugs para o repositório do WordPress.
+1. Announce the RC in the [Tainacan community](https://tainacan.discourse.group) so that usage tests are carried out;
+2. Run tests following the [Testing Guide](#plugin-testing-guide) below;
+3. Fix any problems found and release a new RC _(Release Candidate)_ version until the tests find no problems.
+4. From there, follow the steps to [release a new version](/dev/release.md) to WordPress.
 
-1. Divulgar a RC na [comunidade do Tainacan](https://tainacan.discourse.group) para que sejam realizados os testes de uso;
-2. Fazer testes seguindo este Roteiro de Testes;
-3. Resolver eventuais problemas encontrados e lançar uma nova versão RC _(Release Candidate)_ até os testes não apontarem problemas.
-4. A partir disso, seguir os passos para [lançar uma nova versão](/pt-br/dev/release.md) para WordPress.
+## Plugin Testing Guide
 
-## Roteiro de Testes do Plugin
-
-Este roteiro é destinado para a realização de testes que verifiquem o funcionamento adequado das funções e a realização de processos pelo Plugin do Tainacan.
-
-> Problemas encontrados podem ser reportados como [issue no GitHub](https://github.com/tainacan/tainacan/issues) ou para o [fórum da comunidade](https://tainacan.discourse.group) do Tainacan.
-
-1. Acesse o endereço onde a versão _RC_ do Tainacan está instalada;
-2. Acesse o **painel de controle do WordPress**;
-3. Verifique os _níveis de permissão do seu usuário_ (para os testes, recomenda-se **Administrador** ou **Editor**)
-4. Na barra lateral esquerda, clique em **Diagnóstico da Instalação** na seção Tainacan:
-5. Verifique se a instalação está com os requisitos recomendados para o funcionamento do _Plugin do Tainacan_.
-6. Baixe o arquivo de log no botão `Baixar Log` para **anexar estas informações** ao Relatório de Testes.
-7. Na barra lateral esquerda, clique em Tainacan:
-
-- Observe o tempo de carregamento da tela inicial;
-- Observe se todos elementos da página foram exibidos corretamente;
-  - Observe novamente estes aspectos ao concluir os processos a seguir para reportar eventuais alterações substanciais no tempo de carregamento de tela ou exibição incorreta dos elementos.
-
-### Coleções <!-- {docsify-ignore} -->
-
-1. Crie DUAS ou mais coleções
-2. Preencha seus campos, incluindo miniatura e imagem da Header;
-3. Defina status diferentes para cada uma, como Pública e Privado, ou Pública e Rascunho;
-4. Conclua ou clique em `Salve e ir para Metadados`;
-
-- Observe o tempo de carregamento da tela de _Criação de coleção_;
-- Observe se todos elementos da página foram exibidos corretamente;
-- Observe o tempo de conclusão ao **concluir** ou **salvar** as coleções;
-
-### Taxonomias <!-- {docsify-ignore} -->
-
-1. Crie uma ou mais taxonomias;
-2. Crie um ou mais termos em cada taxonomia criada;
-3. Envie uma _Imagem da Header_ em pelo menos um item de cada taxonomia;
-4. Busque preencher todos os campos, como **nome**, **descrição**, etc.
-5. Crie pelo menos um nível hierárquico em cada taxonomia;
-
-- Observe o tempo de carregamento da tela de _Criação de Taxonomia_;
-- Observe se todos elementos da página foram exibidos corretamente;
-- Observe o tempo de conclusão ao **salvar** cada taxonomia;
-- Observe o tempo de conclusão ao **salvar** cada termo;
-
-### Metadados <!-- {docsify-ignore} -->
-
-1. Crie os diferentes tipos de metadados a **nível de repositório**:
-1. Lembre-se de criar metadado do tipo _taxonomia_;
-1. Busque marcar opções diferentes entre os metadados em:
-
-   - Status;
-   - Exibir na listagem;
-   - Opções de Preenchimento;
-   - Demais campos de texto;
-
-1. Crie alguns metadados também a **nível de coleção**, em cada coleção:
-1. Lembre-se de criar metadado do tipo _relacionamento_;
-1. Busque marcar opções diferentes entre os metadados em:
-
-   - Status;
-   - Exibir na listagem;
-   - Opções de Preenchimento;
-   - Demais campos de texto;
-
-1. Teste as ações de _exclusão_ ou _edição de metadados_.
-
-- Observe o tempo de carregamento na criação de metadados;
-- Observe se todos elementos da página foram exibidos corretamente;
-- Observe o tempo de conclusão ao **salvar** cada metadado;
-
-### Itens <!-- {docsify-ignore} -->
-
-1. Abra uma coleção;
-2. Adicione um Item;
-3. Crie itens com diferentes tipos de documento;
-4. Edite a miniatura de diferentes itens;
-5. Edite e adicione anexos em diferentes itens;
-6. Preencha os campos de metadados;
-7. Teste o _não preenchimento_ de metadados marcados como obrigatório;
-8. Teste o preenchimento de campos de metadados do tipo taxonomia, e a criação de novos termos;
-9. Após criar itens em uma _primeira coleção_, teste o preenchimento de metadados do tipo relacionamento em _outra coleção_.
-
-- Observe o tempo de carregamento ao abrir as coleções;
-- Observe o tempo de carregamento ao criar itens;
-- Observe se todos elementos da página da coleção foram exibidos corretamente;
-- Observe se todos elementos da página da criação de item foram exibidos corretamente;
-- Observe se todos metadados a nível de repositório e da colação foram exibidos corretamente para preenchimento, na página da criação de item;
-- Observe se eventuais dicas de preenchimento, configuradas em determinados metadados, estão exibidas corretamente
-- Observe se o aviso de **preenchimento de metadados obrigatórios** funciona corretamente, ao **salvar** ou **publicar** cada item;
-- Observe o tempo de conclusão ao **salvar** ou **publicar** cada item;
-
-### Importadores <!-- {docsify-ignore} -->
+This guide is meant for tests that check that the Tainacan Plugin features work properly and that its processes run.
 
 > [!NOTE]
-> Implementar este roteiro de testes
+> Problems found can be reported as an [issue on GitHub](https://github.com/tainacan/tainacan/issues ":ignore") or in the Tainacan [community forum](https://tainacan.discourse.group ":ignore"). Some common errors, such as pages not loading, can be better described using the [tips on the FAQ page](/faq#i-think-i-found-an-error-how-should-i-proceed).
 
-### Processos <!-- {docsify-ignore} -->
+There are several kinds of tests that can be done to cover as many features as possible. They all start with these basic steps:
 
-> [!NOTE]
-> Implementar este roteiro de testes
+1. Go to the **WordPress dashboard** where your test version of the Tainacan plugin is installed and activated (usually, your site address + `/wp-admin`);
+2. In the Tainacan menu, open **Others** and click **System check**;
+3. Check that the installation meets the recommended requirements for the _Tainacan Plugin_ to work.
+4. Download the log file with the download button, to **attach this information** to the Test Report.
+5. In the left sidebar, click Tainacan:
 
-### Atividades <!-- {docsify-ignore} -->
+- [x] Note how long the home screen takes to load;
+- [x] Note whether every element of the page was displayed correctly;
+- [x] Check these aspects again after finishing the processes below, to report any substantial change in screen loading time or incorrect display of elements.
 
-> [!NOTE]
-> Implementar este roteiro de testes
+Once this is done, choose a topic you want to test in depth. These guides are in Portuguese:
 
-> Problemas encontrados podem ser reportados como [issue no GitHub](https://github.com/tainacan/tainacan/issues) ou para o [fórum da comunidade](https://tainacan.discourse.group) do Tainacan.
+<div style="column-count: 2; column-width: 250px;">
+
+- [Collections](/pt-br/testing-collections.md)
+- [Taxonomies](/pt-br/testing-taxonomies.md)
+- [Metadata](/pt-br/testing-metadata.md)
+- [Filters](/pt-br/testing-filters.md)
+- [Items](/pt-br/testing-items.md)
+- [Faceted Search](/pt-br/testing-search.md)
+- [Importers](/pt-br/testing-importers.md)
+- [Exporters](/pt-br/testing-exporters.md)
+- [Capabilities](/pt-br/testing-capabilities.md)
+- [Gutenberg Blocks](/pt-br/testing-gutenberg-blocks.md)
+- [Item Submission](/pt-br/testing-item-submission.md)
+
+</div>
