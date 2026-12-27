@@ -1,140 +1,172 @@
-# Items Submission
+# Item Submission
 
-> [!NOTE]
-This page is in _Brazilian Portuguese_ only so far. **If you can, please help us translate it to _English_.**
+Tainacan [version _0.17_](/releases#tainacan-beta-017) brings the possibility of opening collections to _public submission_ of items (also called _self-deposit_). This means that users without administrative privileges, or even site visitors, can create items in a Collection themselves, **widening the possibilities of a _collaborative_ collection built by many people**.
 
-A [versão _0.17_](/pt-br/releases#tainacan-beta-017) do Tainacan trás a possibilidade de se abrirem coleções para _submissão pública_ de itens (também referida como _auto-depósito_). Isto significa que usuários sem privilégios administrativos, ou até mesmo visitantes do site passam a poder eles mesmos criarem itens em uma Coleção, **ampliando assim as possibilidades de um acervo _colaborativo_ gerado por diversas pessoas**.
+Behind the scenes, Item Submission is nothing more than taking the [item creation form](/items#create-items), with the [metadata set up in the collection](/metadata#metadata-types), to a public page of the site. This is done with a [Gutenberg block](/gutenberg-blocks) and a few extra settings. On this page we explain how to set up your public Item Submission form. We will cover:
 
-Por trás dos panos, a Submissão de Itens nada mais é do que levar o [formulário de criação do item](/pt-br/items#criar-itens), com os [metadados configurados na coleção](/pt-br/metadata#tipos-de-metadados), para uma página pública do site. Isto é feito através de um [bloco gutenberg](/pt-br/gutenberg-blocks) e de algumas configurações extras. Nestas página, explicamos como configurar seu formulário de Submissão de Itens público. Cobriremos então:
+1. The adjustments needed in the [collection settings](#setting-up-the-collection);
+2. The process of [creating the form block](#creating-the-item-submission-block);
+3. Some [advanced settings](#advanced-block-settings) for the block;
+4. Protecting the site against attacks [using _reCAPTCHA_ verification](#recaptcha-verification-on-the-form);
+5. Some [frequently asked questions](#frequently-asked-questions) about this feature;
 
-1. Os ajustes necessários na [configuração da coleção](#configurando-a-coleção);
-2. O processo de [criação do bloco do formulário](#criando-o-bloco-de-submissão-de-itens);
-3. Alguns [ajustes avançados](#configurações-avançadas-do-bloco) para o bloco;
-4. A proteção contra ataques ao site [usando a verificação _reCAPTCHA_](#verificação-recaptcha-no-formulário);
-5. Algumas [dúvidas frequentes](#duvidas-frequentes) sobre esta funcionalidade;
+## Setting up the Collection
 
-## Configurando a Coleção
+The settings page of every Collection has a field that enables item submission.
 
-Na página de configuração de toda Coleção, há um campo que permite habilitar a submissão de itens. Ao habilitá-lo, novas opções surgem, como mostrada na captura de tela a seguir:
+1. Go to the collection where you want to enable item submission and click "Settings";
 
-![Captura de Tela das configurações relacionadas a submissão de itens na coleção](/_assets/images/colecao_submissao_de_item-en.png)
+2. In the "Item submission options" section, turn on "Allows item submission";
 
-Com este campo habilitado, esta coleção poderá ser listada para [o bloco de submissão de itens](#criando-o-bloco-de-submissão-de-itens), sobre o qual falaremos em breve. O campo seguinte, **"Permitir a submissão por usuários anônimos"**, diz respeito a quais usuários poderão enviar este formulário. Por padrão, não é qualquer pessoa que visita o site, mas pelo menos pessoas cadastradas no sistema do seu WordPress que tem este poder. Se habilitado, mesmo pessoas que nunca logaram no site poderão enviar informações.
+   ![Item submission settings in the collection](/_assets/images/colecao_submissao_de_item-en.png)
 
-> [!NOTE]
-> Se estiver no seu interesse abrir sua coleção para usuários anônimos, é importante entender que os itens não terão registro de _"quem"_ os criou. No sistema administrativo, o campo _"Criado por"_ conterá apenas a informação _"anônimo"_. Pode ser útil, neste caso, criar um Metadado que identifique o **autor da submissão**, como por exemplo, um metadado tipo Texto chamado "Nome do usuário" marcado como obrigatório.
+3. With this field on, this collection can be listed in the item submission block, which we will talk about soon. When you enable it, new options appear, as described below.
 
-Todo item criado pelo formulário, terá um **status padrão**. Para garantir que os itens possam ser validados antes de irem parar na coleçã pública, recomenda-se manter o seu status como "Privado" ou "Racunho". A principal diferença é que itens rascunho não precisam ter sido completados, portanto nem toda validação de metadados obrigatórios, por exemplo, foi feita. Itens privados só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de itens.
+**"Allows submission by anonymous user"**: this is about which users can send this form. By default, it is not anyone visiting the site, but at least people registered in your WordPress system who have this power. If enabled, even people who have never logged in to the site can send information.
 
-Por fim, como em qualquer formulário na Web, é importante proteger seu site contra ataques de usuários mal intencionados. Detalhamos melhor a funcionalidade da opção **Usar a verificação reCAPTCHA no formulário de submissão** em uma sessão separada.
+If you want to open your collection to anonymous users, it is important to understand that the items will have no record of who created them. In the admin system, the "Created by" field will only show "anonymous". In this case it may be useful to create a metadatum that identifies the **author of the submission**, for example a Text metadatum called "User name", marked as required.
 
-## Criando o Bloco de Submissão de Itens
+**"Default submission item status"**: Every item created by the form has a default status. To make sure items can be validated before they reach the public collection, we recommend not choosing "Published". The options are "Published", "Private", "Pending" (waiting for review before publishing) and "Draft". The main difference is that draft items do not need to be complete, so not every validation, such as that of required metadata, has been done. Private items will only be seen by logged-in users with permission to do so, possibly the reviewers of your item approval flow.
 
-Para ter seu formulário disponível para visitantes do site, é preciso criar uma página ou post no seu painel administrativo do _WordPress_. Como explicado em maiores detalhes [na nossa página sobre os Blocos Gutenberg](/pt-br/gutenberg-blocks), este é o novo editor de conteúdo do _WordPress_, no qual você poderá dar um nome a página ou mesmo incluir conteúdo para apresentar o seu formulário ao usuário, como um título e texto explicativo. Feito isto, uma busca pelo bloco "Formulário de Submissão de Itens" na lista de blocos, te permitirá inserir o formulário:
+> Note: If the collection is set to "Require document" (since version 1.5), the submission form also only accepts submissions with a document filled in. See Collections to learn more.
 
-![Processo de inserção do bloco de submissão de itens em uma página nova](/_assets/gifs/bloco_submissao_de_itens_1-en.gif)
+**"Use reCAPTCHA verification on submission form"**: Finally, as with any form on the Web, it is important to protect your site against attacks by malicious users. We describe this option in more detail in a separate section.
 
-De início, o bloco vem vazio, porque espera que você configure de qual coleção este formulário se refere. Ao clicar no botão "Selecione a Coleção destino", o modal apresentado mostrará apenas as coleções configuradas para aceitar a submissão pública de itens, como mencionado [na sessão anterior](#configurando-a-coleção).
+## Creating the Item Submission Block
 
-Escolhida a coleção, o bloco será preenchido com uma "prévia visual" de como ficará o formulário. Para realmente ver o formulário em ação, é preciso clicar em Visualizar ou Publicar a página.
+To make your form available to site visitors, you need to create a page or post in your WordPress admin panel. As explained in more detail on our Gutenberg Blocks page, this is the new WordPress content editor, where you can name the page or even add content to present your form to the user, such as a title and an explanatory text.
 
-![Visualizando o bloco de submissão de itens em uma página nova](/_assets/gifs/bloco_submissao_de_itens_2-en.gif)
+1. Go to the WordPress dashboard;
 
-O formulário preenchido no exemplo acima gerou um novo item privado na coleção, que pode então ser avaliado e configurado como público, caso aprovado, no painel do Tainacan.
+   ![Go to the dashboard](/_assets/images/050-en.png)
 
-![Opções do bloco de submissão](/_assets/gifs/bloco_submissao_de_itens_3-en.gif ':class=alignright')
+2. In the left sidebar, click "Posts" (if you want to insert the block in a post) or "Pages" (if you want to insert the block in a page);
 
-## Configurações Avançadas do Bloco
+3. Then search for the _"Tainacan Item Submission Form"_ block in the block list to insert the form;
 
-Clicando no bloco de submissão do item e na engrenagem que fica no canto superior direito da tela, o painel lateral direito do editor mostrará uma série de configurações do bloco. Nesta sessão vamos cobrir elas e demonstrar alguns casos de uso.
+   ![Inserting the item submission block in a new page](/_assets/gifs/bloco_submissao_de_itens_1-en.gif)
 
-<!-- tabs:start -->
+4. At first the block is empty, because it expects you to set which collection this form refers to. When you click the _"Select a target Collection"_ button, the modal shows only the collections set up to accept public item submission, as mentioned [in the previous section](#setting-up-the-collection);
 
-### ** Mensagem de Retorno da Submissão **
+   <iframe
+       width="560"
+       height="513" 
+       src="https://www.youtube.com/embed/m7B1Axx00bk" title="YouTube video player"
+       frameborder="0"
+       allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+       allowfullscreen>
+   </iframe>
 
-Esta configuração diz respeito a mensagem que vai ser mostrada quando o item tiver sido submetido com sucesso no formulário. Por padrão, esta informação aparece como na imagem abaixo:
+5. Once the collection is chosen, the block is filled with a _visual preview_ of the form. To actually see the form in action, you need to click _"Preview"_ or publish the page;
 
-![Opções do bloco de submissão](/_assets/images/bloco_submissao_de_itens_1-en.png)
+   ![Viewing the item submission block in a new page](/_assets/gifs/bloco_submissao_de_itens_2-en.gif)
 
-Pode ser um bom lugar para informar, por exemplo, que a submissão está sendo avaliada pela equipe administrativa e que se aprovado, o item será disponibilizado na listagem de itens da coleção.
+6. After the data is filled in, depending on the collection settings, the item may be published directly or go to the _draft tab_ of the collection. In this tab it can be evaluated and, if approved, made public in the Tainacan panel.
 
-### ** Rótulo das Sessões **
+## Advanced Block Settings
 
-Como é possível notar na prévia do bloco, o formulário de submissão de itens possui quatro grande sessões, na seguinte ordem:
+The _submission block_ has some additional settings.
 
-1. O **Documento** principal do item, que pode ser tanto um arquivo quando um texto puro ou um endereço online via link URL;
-2. A **Miniatura**, que representará o item nas listagens e que por padrão é gerada automaticamente a partir do Documento, mas pode ser submetida pelo usuário;
-3. A **lista de Anexos**, que pode ser de um ou mais arquivos relacionados de alguma maneira ao item;
-4. A **list de Metadados**, que constitui as informações gerais do item e dá cara aos dados exigidos pelo formulário.
+Click the _item submission block_ and then the _gear_ in the upper right corner of the screen; the right side panel of the editor shows a series of _block settings_;
 
-Estes rótulos podem fazer sentido na interface administrativa do Tainacan mas talvez você prefira usar termos que comuniquem melhor com o seu público. Por exemplo, talvez _"Informações"_ seja mais claro que _"Metadados"_ e _"Arquivos extras"_ seja melhor que _"Anexos"_. Por isto nesta sessão você pode alterar estes rótulos. Você também pode optar por deixá-los em branco, o que ocultará estas separações entres as sessões, dando uma noção de unidade aos campos do formulário.
+![Submission block options](/_assets/gifs/bloco_submissao_de_itens_3-en.gif ':class=alignright')
 
-### ** Entrada de Metadados **
+**"Submission feedback"**: Set the feedback fields shown to the user after filling in the form. The first one is the message shown when the item has been successfully submitted through the form;
 
-No painel Entrada de Metadados, você pode ver todos os campos que foram configurados na tela de metadados da configuração da coleção. Aqui você pode esconder alguns metadados que não considera apropriados para aparecerem neste formulário. Por exemplo, um campo que guarde a informação se aquele item foi aprovado após revisão, certamente não precisa estar no formulário público!. Note porém, que se o metadado em questão é obrigatório, ele não pode ser desabilitado, já que isto impediria a submissão.
+After sending, the message appears as in the image below. If you do not fill in these fields, the block uses a default text:
 
-### ** Elementos do Formulário **
+This may be a good place to say, for example, that the submission is being evaluated by the admin team and that, if approved, the item will be available in the collection items list.
 
-Este painel agrupa todas as funcionalidades de esconder/mostrar os demais elementos do formulário que não os metadados. Usando estas opções, você pode aproximar o layout do seu formulário com o de um formulário mais simples do seu site, ao invés de se assemelhar ao complexo e rico componente encontrado no painel administrativo do Tainacan:
+### Section labels
 
-1. Esconder qualquer botão redondo de escolha do tipo de documento. Escondendo os três, a sessão com o rótulo deixará de existir. Escondendo dois de três destes, o formulário deixará de exibir os botões redondos e já exibirá de imediato o campo para inserção do documento do único tipo restante:
-   1. Documento tipo arquivo;
-   2. Documento tipo texto simples;
-   3. Documento tipo URL;
-2. Esconder a sessão Miniatura - útil se você deseja confiar no processo de geração automático a partir do documento ou se seus itens são majoritariamente textuais e não necessitam de imagem;
-3. Esconder a sessão Anexos - caso seus itens não precisem deles;
-4. Mostrar o botão "Permitir comentários". Este é o único elemento do formulário de itens que começa escondido por padrão. No curioso caso em que você queira que o usuário por ele mesmo decicir se seu item pode receber ou não comentários, habilite esta opção;
-5. Esconder os colapses dos metadados - Toda a lista de metadados tem setinhas aos lados dos nomes e linhas abaixo dos inputs que denotam os colapses, botões que ao serem clicados escondem aquele metadado, para melhor aproveitamento do espaço. Se você prefere que esta funcionalidade não apareça, use esta opção. Deve ser o ideal a se fazer caso seu formulário possua poucos metadados;
-6. Esconder os botões de ajuda - Ao lado de todo metadado e das sessões do formulário, um botãozinho redondo com uma interrogação oferece para o usuário um balão com dicas de preenchimento. Estas dicas vem da configuração de cada metadado, do campo descrição. Se você considera que a informação não é necessária aqui, pode desabilitá-los com esta opção;
-7. Esconder o tipo de metadado - Todo campo de metadado do formulário tem, ao lado de seu rótulo um texto mais claro indicando o tipo de metadado (texto, relacionamento, número, taxonomia...). Esta informação pode não ser interessante no formulário público por isso pode ser desabilitada aqui.
+As you can see in the block preview, the _item submission form_ has four large sections, in this order:
 
-### ** Cores e Tamanhos **
+1. The "Main document of the item", which can be a file, plain text or an online address via URL link;
+2. The "Thumbnail", which represents the item in lists and is generated automatically from the "Document" by default, but can be submitted by the user;
+3. The "Attachments list", which can be one or more files related in some way to the item;
+4. The "Metadata list", which holds the general information of the item and gives shape to the data required by the form.
 
-Por fim, é possível alterar um pouco da aparência do formulário. Embora a estética dos componentes pode variar de acordo com o tema usado, alguns ajustes podem ser feitos neste painel. Pode ser desejável se modificar o tamanho da fonte base (a fonte utilizada no painel administrativo é tipicamente menor do que a encontrada em posts e páginas) e claro, cores em geral. As cores constituem-se no geral de variações de cinza para mostrar linhas e texto e duas cores primárias que vem da interface Azul Turquesa do Tainacan. Estas são importantes para links, botões, balões de ajuda e efeitos de mouse sobre itens. Vale observar os efeitos resultantes na prévia do bloco para se ter uma ideia.
+> Note: Since version 0.20, if the collection has [metadata sections](/metadata-sections.md), the block has the "Show metadata sections as steps on the form." option, which shows each section as a step, as in multi-page forms. Each step ends with a next button, and the submit button only appears on the last one.
 
-<!-- tabs:end -->
+These labels may make sense in the Tainacan admin interface, but you may prefer terms that communicate better with your public. For example, "Information" may be clearer than "Metadata", and "Extra files" better than "Attachments". So in this section you can change these labels. You can also leave them blank, which hides these separations between sections, giving the form fields a sense of unity.
 
-## Verificação reCAPTCHA no formulário
+### Metadata Input
 
-É muito comum, em sites que possuem formulários como estes, que usuários mal intencionados realizem ataques ao servidor. Uma das maneiras mais comuns de se realizar isso é fazendo uso de robôs (scripts automatizados) que submetem diversas vezes informações ao formulário, seja com objetivo de espalhar SPAM, seja com objetivo de sobrecarregar o servidor e possivelmente derrubá-lo.
+In the "Metadata Input" panel, you can see all fields set up on the metadata screen of the collection settings.
 
-Para proteger seu site deste tipo de ataque, recomendamos fortemente o uso de um mecanismo de verificação que consiga validar submissões feitas por usuários reais. Embora existam diversas soluções para isso, oferecemos integrada ao plugin aquela consideramos uma das mais simples e eficazes, o [reCAPTCHA da Google](https://developers.google.com/recaptcha/ ":ignore"). Você provavelmente já topou com ele algum formulário na web onde teve que apertar seu checkbox e realizar algum desafio para seguir a diante com a submissão. São dois passos para fazê-lo funcionar no seu formulário de submissão de itens:
+Here you can hide some metadata you do not consider appropriate for this form. For example, a field that stores whether the item was approved after review certainly does not need to be in the public form. Note, though, that if the metadatum is required, it cannot be disabled, since that would prevent submission.
 
-1. [Configurar o site](#configurando-o-recaptcha-no-seu-site) para obter a chave do reCAPTCHA;
-2. [Habilitar a coleção](#habilitando-a-coleção-para-uso-do-recaptcha) para uso do mesmo;
+### Form elements
 
-### Configurando o reCAPTCHA no seu site
+This panel groups all the "hide/show" features for the form elements other than metadata. With these options, you can bring the layout of your form closer to that of a simpler form on your site, instead of the complex and rich component found in the Tainacan admin panel:
 
-No painel administrativo do Tainacan, vá em "Outros" -> "Configurações" e procure a seção "Formulário de Submissão de Itens com reCAPTCHA". Acessando ele, você encontrar dois campos que precisam ser preenchidos: A _chave do site_ e a _palavra secreta do site_.
+![Submission block options](/_assets/gifs/bloco_submissao_de_itens_1-en.gif)
 
-![Captura de tela do painel onde é configurado o site para usar o reCAPTCHA nos formulários de submissão de itens](/_assets/images/submissao-itens-captcha-1-en.png)
+1. **Hide any of the round buttons for choosing the document type**: Hiding all three removes the labeled section. Hiding two of the three, the form no longer shows the round buttons and directly shows the field for the document of the only remaining type:
 
-Ambos os campos são obtidos no site do reCAPTCHA, quando vc cadastra seu site neste link: [https://www.google.com/recaptcha/admin/create](https://www.google.com/recaptcha/admin/create ":ignore"). Não esqueça de clicar em "Salvar alterações" ao concluir esta etapa.
+   a. **"Hide the Document type file button"**;
 
-### Habilitando a Coleção para uso do reCAPTCHA
+   b. **"Hide the Document type text button"**;
 
-Nas configurações relacionadas ao formulário de submissão dentro do formulário da coleção, habilite a opção que diz "Usar a verificação reCAPTCHA no formulário de submissão". Feito isto, salve a coleção.
+   c. **"Hide the Document type link button"**;
 
-> [!NOTE] Note que se você já havia criado um bloco de submissão antes de realizar estas configurações, será preciso excluir ele e refazer a inserção do bloco;
+2. **"Hide the thumbnail section"**: useful if you want to rely on automatic generation from the document, or if your items are mostly textual and need no image;
 
-## Duvidas Frequentes
+3. **"Hide the attachments section"**: if your items do not need it;
 
-### Onde configuro quais perguntas vão existir no formulário?
+4. **Show "allow comments" section**: This is the only element of the items form that starts hidden by default. In the unusual case where you want the user to decide by themselves whether their item can receive comments, enable this option;
 
-O formulário de submissão de itens oferecido nada mais é do que um mapeamento do formulário de edição de itens existente na sua coleção. Portanto, para configurar quais campos vão existir no mesmo, é preciso editar os metadados da sua coleção. Na página dos metadados, você poderá mexer com a ordem destes, os rótulos, descrições e particularidades tais como serem ou não obrigatórios. Mais informações [nesta página](/pt-br/metadata).
+5. **"Hide the metadata collapses"**: The whole metadata list has little arrows beside the names and lines below the inputs, which mark the collapses, buttons that hide that metadatum when clicked, to save space. If you prefer this feature not to appear, use this option. This is probably ideal if your form has few metadata;
 
-### Como montar um fluxo de validação para as submissões?
+6. **"Hide help information"**: Next to every metadatum and form section, a small round button with a question mark offers the user a "tooltip with filling tips". These tips come from the description field of each metadatum's settings. If you think this information is not needed here, you can disable them with this option;
 
-Não há um identificador específico que diga que "Este item veio de uma submissão". Por padrão itens submetidos via formulário serão enviados para a aba da lista de itens relativa ao [status configurado na coleção](#configurando-a-coleção). Esta é a maneira que você tem de assegurar que eles não se tornem públicos de imediato e possam antes ser revisados e aprovados. O que é possível é criar um metadado privado do tipo Seleção ou Taxonomia (que não apareça no formulário) e que te ajude a identificar possíveis subetapas de um fluxo de aprovações (como "Em avaliação", "Falta revisão"), antes dele ser definitivamente aprovado.
+7. **"Hide metadata type"**: Every metadata field in the form has, next to its label, a lighter text showing the metadata type (text, relationship, numeric, taxonomy…). This information may not be interesting in the public form, so it can be disabled here.
 
-### Não estou conseguindo criar termos novos pelo formulário, por quê?
+### Colors and Size
 
-Por enquanto, não é possível criar novos termos de metadados tipo taxonomia diretamente pelo formulário de submissão do item. Esta limitação existe porque Taxonomias são configurações a nível repositório e precisam de uma camada extra de segurança para que usuários externos não tragam problemas aos seus vocabulários controlados. Entretanto, a funcionalidade está aberta a discussão para desenvolvimento futuro.
+Finally, you can change some of the look of the form. Although the style of the components may vary depending on the theme used, some adjustments can be made in this panel. You may want to change the base font size (the font used in the admin panel is typically smaller than the one found in posts and pages) and, of course, colors in general. The colors are mostly shades of grey for lines and text, and two primary colors, which come from the Tainacan Turquoise Blue interface. These are important for links, buttons, help tooltips and hover effects on items. It is worth watching the resulting effects in the block preview to get an idea. The colors are in the "Styles" tab of the block settings.
 
-### Quero um formulário com campos não relacionados à coleção. É possível?
+## reCAPTCHA verification on the form
 
-O módulo de submissão de itens é voltado para itens de coleções Tainacan. Se você deseja obter uma informação de seu usuário e não considera esta uma informação de uma coleção em específico do seu repositório, talvez o que você precise seja um plugin de formulário para o seu site. Existem [diversos disponíveis para o WordPress](https://br.wordpress.org/plugins/search/form/ ":ignore") que podem inclusive ser inseridos na mesma página do seu bloco de submissão de itens, porém deixando claro que se tratam de informações separadas.
+On sites that have forms like these, it is very common for malicious users to attack the server. One of the most common ways to do this is using robots (automated scripts) that submit information to the form many times, either to spread SPAM or to overload the server and possibly bring it down.
 
-### Já uso um plugin de reCAPTCHA. Existe alguma integração com a submissão de itens?
+To protect your site from this kind of attack, we strongly recommend a verification mechanism that can validate submissions made by real users. Although there are many solutions for this, the plugin offers built in the one we consider one of the simplest and most effective, Google's reCAPTCHA. You have probably come across it in some form on the web, where you had to check its checkbox and complete a challenge to go on with the submission. There are two steps to make it work in your item submission form:
 
-De fato, existem [alguns plugins que já habilitam o reCAPTCHA](https://br.wordpress.org/plugins/search/reCaptcha/ ":ignore") na maioria dos formulários do seu site. Estes plugins entretanto não se integram automaticamente no Taiancan. Porém, uma vez usando eles, você pode aproveitar a _chave do site_ e a _palavra secreta_ gerada para eles e copiar e colar nos [campos de configuração](#configurando-o-recaptcha-no-seu-site), assim todos estarão protegidos pelo menos mecanismo e você pode inclusive acompanhar estatísticas de ataques e proteções no painel administrativo do Google reCAPTCHA.
+1. [Set up the site](#setting-up-recaptcha-on-your-site) to get the reCAPTCHA key;
+2. [Enable the collection](#enabling-the-collection-to-use-recaptcha) to use it;
+
+### Setting up reCAPTCHA on your site
+
+In the Tainacan admin panel, go to "Others" -> "Settings" and look for the "Item Submission Forms with reCAPTCHA" section. There you will find two fields that need to be filled in: "Google reCAPTCHA Site Key" and "Google reCAPTCHA Secret Key".
+
+![Screenshot of the panel where the site is set up to use reCAPTCHA in item submission forms](/_assets/images/submissao-itens-captcha-1-en.png)
+
+Both fields are obtained on the reCAPTCHA site, when you register your site at this link: https://www.google.com/reCAPTCHA/admin/create. Do not forget to click "Save Changes" when you finish this step.
+
+### Enabling the Collection to use reCAPTCHA
+
+In the submission form settings inside the collection form, turn on the "Use reCAPTCHA verification on submission form" option. Then save the collection.
+
+> [!NOTE] Note that if you had already created a submission block before making these settings, you will need to delete it and insert the block again;
+
+## Frequently Asked Questions
+
+### Where do I set which questions the form will have?
+
+The item submission form is nothing more than a mapping of the item editing form of your collection. So, to set which fields it will have, you need to edit the metadata of your collection. On the metadata page you can change their order, labels, descriptions and details such as whether they are required. More information [on this page](/metadata).
+
+### How do I build a validation flow for submissions?
+
+There is no specific identifier saying "This item came from a submission". By default, items submitted via the form are sent to the items list tab for the [status set in the collection](#setting-up-the-collection). This is how you make sure they do not become public right away and can be reviewed and approved first. What you can do is create a private Selection or Taxonomy metadatum (that does not appear in the form) to help you identify possible sub-steps of an approval flow (such as "Under evaluation", "Needs review") before the item is finally approved.
+
+### I cannot create new terms through the form. Why?
+
+For now, it is not possible to create new terms of _taxonomy metadata_ directly in the _item submission form_. This limitation exists because _Taxonomies_ are _repository-level_ settings and need an extra layer of security so that outside users do not cause problems in your _controlled vocabularies_. The feature is, however, open for discussion for future development.
+
+### I want a form with fields not related to the collection. Is that possible?
+
+The item submission module is meant for items of Tainacan collections. If you want to get information from your user and do not consider it information of a specific collection of your repository, what you may need is a form plugin for your site. There are [many available for WordPress](https://wordpress.org/plugins/search/form/ ":ignore") that can even be inserted on the same page as your item submission block, while making clear that they are separate information.
+
+### I already use a reCAPTCHA plugin. Is there any integration with item submission?
+
+Indeed, there are [some plugins that already enable reCAPTCHA](https://wordpress.org/plugins/search/reCaptcha/ ":ignore") in most forms of your site. These plugins, however, do not integrate automatically with Tainacan. But once you use them, you can take the _site key_ and the _secret key_ generated for them and copy them into the [settings fields](#setting-up-recaptcha-on-your-site), so everything is protected by the same mechanism, and you can even follow attack and protection statistics in the Google reCAPTCHA admin panel.
