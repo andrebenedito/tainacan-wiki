@@ -252,7 +252,7 @@ Term 3,Definition of term 3
 
 It is also possible to add the hierarchy. To do this, leave the cells on the left empty, indicating the hierarchy level between these terms.
 
-A planilha deve ficar parecida com este exemplo:
+The spreadsheet should look like this example:
 
 |           |                       |                           |                                |
 |-----------|-----------------------|---------------------------|--------------------------------|
