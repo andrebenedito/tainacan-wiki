@@ -1,74 +1,79 @@
-# Blocos do Item
+# Item Blocks
 
-> [!NOTE] 
-> **Note** This page is in _Brazilian Portuguese_ only so far. **If you can, please help us translate it to _English_.**
+Item blocks are blocks related to submitting or displaying a single item. There are currently 2 blocks of this kind:
 
-Os blocos do item são blocos relacionados ao envio ou exibição de um único item. Atualmente, existem 2 blocos com este perfil:
-
-1. A [Galeria de Mídia do Item](#galeria-de-midias-do-item)
-2. O [Formulário de Submissão de Itens](#formulário-de-submissão-de-itens)
+1. The [Item Media Gallery](#item-media-gallery)
+2. The [Item Submission Form](#item-submission-form)
 
 ---
 
-## Galeria de Mídias do Item
+## Item Media Gallery
 
-[Lançado na versão 0.19](https://tainacan.org/?p=10616 ":ignore"), este bloco busca oferecer uma maneira de se exibir as mídias do item em qualquer página ou post, da mesma maneira que estas são exibidas em uma página de item em temas que oferecem suporte ao Tainacan. É em resumo, uma galeria com o Documento principal e os Anexos do item, exibidos em um carrossel e com recursos de zoom e navegação.
+[Released in version 0.19](https://tainacan.org/?p=10616 ":ignore"), this block offers a way to show the item media on any page or post, the same way they are shown on an item page in themes that support Tainacan. In short, it is a gallery with the main Document and the Attachments of the item, shown in a carousel with zoom and navigation features.
 
-### Configurações Iniciais do Bloco
+### Initial Block Settings
 
-Logo ao se inserir o bloco, é necessário selecionar qual item será mostrado. Para isso, escolha primeiro a coleção onde será procurado e em seguida o item em si. Quando selecionado, o bloco irá carregar a galeria de mídias. Para evitar que este bloco pese demais a edição, seus recursos de navegação do carrossel e de lightbox com zoom estão desabilitados no editor. Para vê-los em ação, é necessário publicar ou pré-visualizar a página.
+In the editor, the block appears as "Tainacan Item Media Gallery". As soon as you insert the block, you need to select which item will be shown. To do this, click "Select item", first choose the collection where it will be searched and then the item itself, and confirm with "Create gallery from this item". Once selected, the block loads the media gallery. To keep this block from weighing down the editing, its carousel navigation and zoom lightbox features are disabled in the editor. To see them in action, you need to publish or preview the page.
 
-![Configurando o bloco de galeria de mídias do item](/_assets/gifs/blocks-item-gallery-1-en.gif)
+![Setting up the item media gallery block](/_assets/gifs/blocks-item-gallery-1-en.gif)
 
-### Configurações do Bloco
+### Block Settings
 
-No painel lateral do editor de blocos, é possível ver uma série de configurações que permitem modificar a aparência e comportamento da galeria. Veja a seguir detalhes sobre algumas destas opções.
+In the side panel of the block editor, there is a series of settings to change the look and behavior of the gallery. See details about some of these options below.
 
-![Configurando opções do bloco de galeria de mídias do item](/_assets/gifs/blocks-item-gallery-2-en.gif)
+![Setting up options of the item media gallery block](/_assets/gifs/blocks-item-gallery-2-en.gif)
 
 <!-- tabs:start -->
 
-#### ** Origem da Mídia do Item **
+#### ** Media item sources **
 
-Aqui é decidido se o bloco deverá mostrar o Documento, os Anexos ou os dois juntos. Desse modo, é possível ter mais de um bloco deste inserido na página caso você queira exibir estes elementos de formas diferentes.
+Here you decide whether the block should show the Document, the Attachments or both together. This way, you can have more than one of these blocks on the page if you want to show these elements in different ways.
 
-#### ** Elementos do Layout **
+#### ** Layout elements **
 
-A galeria de mídias pode funcionar de diferentes modos. Se configurada para exibir somente o carrossel de miniaturas, o clique nestes abrirá o lightbox. Se configurada para exibir ambos o slider principal e o carrossel de miniaturas, então as miniaturas servirão de apoio para a navegação do slider principal, enquanto o clique neste é que abrirá o ligthbox. Caso seus arquivos sejam primariamente documentos como PDFs ou áudio e não faça sentido haver um lightbox com zoom para sua galeria, é possível desabilitar o recurso nesta seção.
+The media gallery can work in different modes. If set to show only the thumbnails carousel, clicking them opens the lightbox. If set to show both the main slider and the thumbnails carousel, the thumbnails help navigate the main slider, and clicking the main slider opens the lightbox. If your files are mostly documents such as PDFs or audio, and a zoom lightbox makes no sense for your gallery, you can disable the feature in this section.
 
-#### ** Configurações do Slider Principal **
+#### ** Main slider settings **
 
-Aqui podem ser configuradas:
+Here you can set:
 
-- O tamanho das Setas de navegação do slider principal;
-- A altura máxima do slider principal (em relação ao tamanho da tela);
-- A largura máxima do slider principal (em relação ao tamanho da área onde está inserido o bloco);
-- A opção de não se mostrar o nome do arquivo no slider;
-- A opção de não se mostrar a legenda do arquivo no slider;
-- A opção de não se mostrar a descrição do arquivo no slider;
-- A exibição ou não do botão de download da mídia;
+- The size of the main slider navigation arrows;
+- The maximum height of the main slider (relative to the screen size);
+- The maximum width of the main slider (relative to the area where the block is inserted);
+- The option to hide the file name in the slider;
+- The option to hide the file caption in the slider;
+- The option to hide the file description in the slider;
+- Whether to show the media download button;
 
-#### ** Configurações do Carrossel de Miniaturas **
+#### ** Thumbnails settings **
 
-Aqui podem ser configuradas:
+Here you can set:
 
-- A largura máxima do carrossel de miniaturas (em relação ao tamanho da área onde está inserido o bloco);
-- A largura dos items do carrossel de miniaturas;
-- A opção de não se mostrar o nome do arquivo no carrossel;
-- A opção de não se mostrar a legenda do arquivo no carrossel;
-- A opção de não se mostrar a descrição do arquivo no carrossel;
+- The maximum width of the thumbnails carousel (relative to the area where the block is inserted);
+- The width of the thumbnails carousel items;
+- The option to hide the file name in the carousel;
+- The option to hide the file caption in the carousel;
+- The option to hide the file description in the carousel;
 
-#### ** Configurações do Lightbox **
+#### ** Lightbox settings **
 
-Aqui podem ser configurados:
+Here you can set:
 
-- O padrão de cor do lightbox onde será mostrado o zoom da imagem (claro ou escuro);
-- A opção de não se mostrar o nome do arquivo no lightbox;
-- A opção de não se mostrar a legenda do arquivo no lightbox;
-- A opção de não se mostrar a descrição do arquivo no lightbox;
+- The color scheme of the lightbox where the image zoom is shown (light or dark);
+- The option to hide the file name in the lightbox;
+- The option to hide the file caption in the lightbox;
+- The option to hide the file description in the lightbox;
 
 <!-- tabs:end -->
 
-## Formulário de Submissão de Itens
+### What's new in the gallery
 
-Na versão 0.17 do Tainacan, um novo recurso de submissão de itens foi apresentado, que é possível graças a este bloco e algumas configurações feitas na coleção. Para entender o funcionamento dele, recomendamos a leitura da página que trata do assunto como um todo: [Submissão de Itens](/pt-br/item-submission).
+- **Thumbnail size and cropping** (since version 0.21.5): the gallery can load images uncropped or in other sizes, with the "Thumbnails have fixed height" option. On the public theme pages, this depends on the theme settings (such as those of the Blocksy integration plugin);
+- **Fullscreen for URL documents** (since version 1.3): with the "Allow fullscreen on forced iframe" option, URL documents shown in an iframe can be opened in fullscreen;
+- **PDF cover instead of the reader** (since version 1.4): the "Show PDF cover instead of embedded reader" option shows a preview image of the PDF, instead of loading the reader on the page;
+- **"Expand" button** (since version 1.4): it appears next to the download button and opens the image or the PDF cover in the enlarged viewer. Videos, audio and embedded content keep their own controls;
+- **Thumbnails layout** (since version 1.4): in the thumbnails settings, the "Layout" option offers Carousel (default), Grid or List. This also applies to the items gallery block.
+
+## Item Submission Form
+
+In Tainacan version 0.17, a new item submission feature was introduced, made possible by this block and some collection settings. To understand how it works, we recommend reading the page that covers the subject as a whole: [Item Submission](/item-submission).
