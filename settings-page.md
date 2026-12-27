@@ -112,7 +112,7 @@ This section contains options that will be used as defaults for items lists in c
 
 ## 4. Item Submission Forms with reCAPTCHA
 
-This section allows you to configure Google reCAPTCHA for increased security when using the [Item's Submission block](./blocks-item.md#formulário-de-submissão-de-itens). Previous to version `1.0.0` this section was accessible via a Submenu of the Tainacan Admin menu and it is now moved to this page.
+This section allows you to configure Google reCAPTCHA for increased security when using the [Item's Submission block](./blocks-item.md#item-submission-form). Previous to version `1.0.0` this section was accessible via a Submenu of the Tainacan Admin menu and it is now moved to this page.
 
 ### Available Settings:
 

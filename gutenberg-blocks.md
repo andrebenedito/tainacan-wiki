@@ -24,18 +24,17 @@ Tainacan couldn't be left out and uses this tool to provide blocks dedicated to 
 
 To use any of the blocks, simply edit a post or page and look for one of our blocks in the list of available blocks. They are:
 
-- [Items List](/blocks-items#lista-de-itens) _(static)_;
-- [Collections List](/blocks-collections#lista-de-coleções) _(static)_;
-- [Terms List](/blocks-terms#lista-de-termos) _(static)_;
-- [Collection Items List](/blocks-items#lista-de-itens-da-coleção);
-- [Item Media Gallery](/pt-br/blocks-item#galeria-de-midias-do-item);
-- [Item Submission Form](/blocks-item#formulário-de-submissão-de-itens);
-- [Tainacan Search Bar](/blocks-items#barra-de-busca-tainacan);
-- [Faceted Search](/blocks-items#busca-facetada) - _(The Complete Items List)_;
-- [Facets List](/blocks-facets#lista-de-facetas);
-- [Items Carousel](/blocks-items#carrossel-de-itens);
-- [Collections Carousel](/blocks-collections#carrossel-de-coleções);
-- [Terms Carousel](/blocks-terms#carrossel-de-termos);
+- [Collections List](/blocks-collections#collections-list) _(static)_;
+- [Terms List](/blocks-terms#terms-list) _(static)_;
+- [Collection Items List](/blocks-items#collection-items-list);
+- [Item Media Gallery](/blocks-item#item-media-gallery);
+- [Item Submission Form](/blocks-item#item-submission-form);
+- [Tainacan Search Bar](/blocks-items#search-bar);
+- [Faceted Search](/blocks-items#faceted-search) - _(The Complete Items List)_;
+- [Facets List](/blocks-facets#facets-list);
+- [Items Carousel](/blocks-items#items-carousel);
+- [Collections Carousel](/blocks-collections#collections-carousel);
+- [Terms Carousel](/blocks-terms#terms-carousel);
 
 ---
 
@@ -61,7 +60,7 @@ The "Wide width" and "Full width" options are useful for themes that offer templ
 
 ![List of Possible Block Alignments](/_assets/images/gutenberg-wide-alignment-en.png)
 
-The theme (Tainacan Interface) has a side margin that limits the post width to 1400px. In addition, within the post itself there is an internal margin that further reduces the width of the text body. Using "Wide width" in the [Items Carousel Block](#carrossel-de-itens) above, we extend the text body margin a bit, to give it prominence. But we can go further. Using "Full width", we make the [Collection Items Block](#lista-de-itens-da-coleção) just below, occupy the entire available width, overflowing the post margins. This feature is widely used to present visual highlights on your page, or to compose custom headers.
+The theme (Tainacan Interface) has a side margin that limits the post width to 1400px. In addition, within the post itself there is an internal margin that further reduces the width of the text body. Using "Wide width" in the [Items Carousel Block](/blocks-items#items-carousel) above, we extend the text body margin a bit, to give it prominence. But we can go further. Using "Full width", we make the [Collection Items Block](/blocks-items#collection-items-list) just below, occupy the entire available width, overflowing the post margins. This feature is widely used to present visual highlights on your page, or to compose custom headers.
 
 ### Page Templates
 
