@@ -1,93 +1,90 @@
-> [!NOTE] This page is in *Brazilian Portuguese* only so far. **If you can, please help us translate it to *English*.**
-
 # Tainacan Capabilities
 
-As permissões do Tainacan são separadas em dois níveis: *repositório* e *coleções*. A principal diferença é que permissões de coleções podem tratar de todas as coleções do repositório ou de cada coleção em específico. 
+Tainacan capabilities are split into two levels: *repository* and *collections*. The main difference is that collection capabilities can apply to all collections in the repository or to each collection specifically.
 
-Algumas permissões podem garantir um acesso equivalente ao de outra permissões por serem consideradas "super permissões". Por exemplo, um usuário que possui a permissão "Gerenciar Tainacan" não precisa ter nenhuma outra permissão, já que esta lhe concedo acesso a todos os recursos. Veja suas descrições a seguir:
- 
+Some capabilities can grant access equivalent to other capabilities, because they are considered "super capabilities". For example, a user who has the "Manage Tainacan" capability does not need any other capability, since it gives them access to every feature. See their descriptions below:
 
 <!-- tabs:start -->
 
-### ** Nível Repositório **
+### ** Repository Level **
 
-## Repositório
+## Repository
 
-### Repositório em Geral
-| Nome						    	| Descrição		|
+### Repository in general
+| Name						    	| Description		|
 |-----------------------------------|---------------|
-| Gerenciar Tainacan	    		| Gerenciar todos os recursos do Tainacan e todas as coleções |
-| Gerenciar Permissões de Usuários	| [Gerenciar funções de usuários e permissões](manage-user-roles.md) | 
+| Manage Tainacan	    		| Manage all Tainacan features and all Collections |
+| Manage Users	| [Manage users roles and permissions](/manage-user-roles.md) |
 
-
-### Taxonomias
-| Nome					 	   | Descrição    |
+### Taxonomies
+| Name					 	   | Description    |
 |------------------------------|--------------|
-| Editar Taxonomias		  	   | Criar e editar taxonomias e seus termos |
-| Deletar Taxonomias	  	   | Deletar taxonomias e seus termos |
-| Editar Taxonomias	de Outros  | Editar taxonomias e termos criados por outros usuários |
-| Deletar Taxonomias de Outros | Deletar taxonomias e termos criados por outros usuários |
-| Ver Taxonomias Privadas 	   | Acessar taxonomias privadas e seus termos |
+| Create and edit taxonomies		  	   | Create new taxonomies and edit their terms |
+| Delete Taxonomies	  	   | Delete taxonomies and their terms |
+| Edit all Taxonomies  | Edit taxonomies and terms created by other users |
+| Delete all Taxonomies | Delete taxonomies and terms created by other users |
+| View private taxonomies 	   | Access private taxonomies and their terms |
 
-### Metadados
-| Nome					 | Descrição	|
+### Metadata
+| Name					 | Description	|
 |------------------------|--------------|
-| Editar Metadados		 | Criar e editar metadados nível repositório |
-| Deletar Metadados		 | Deletar metadados nível repositório |
-| Ver Metadados Privados | Acessar metadados privados no nível repositório |
-  
-### Filtros
-| Nome				   | Descrição	  |
+| Manage Repository Metadata		 | Create and edit repository-level metadata |
+| Delete Repository Metadata		 | Delete repository-level metadata |
+| View private repository metadata | Access private repository-level metadata |
+
+### Filters
+| Name				   | Description	  |
 |----------------------|--------------|
-| Editar Filtros	   | Criar e editar filtros nível repositório |
-| Deletar Filtros	   | Deletar filtros nível repositório |
-| Ver Filtros Privados | Acessar filtros privados no nível repositório |
+| Manage Repository Filters	   | Create and edit repository-level filters |
+| Delete Repository Filters	   | Delete repository-level filters |
+| View private repository filters | Access private repository-level filters |
 
-### Atividades
-| Nome				   | Descrição	  |
+### Activities
+| Name				   | Description	  |
 |----------------------|--------------|
-| Ver Atividades	   | Acessar registros de atividades e eventos do sistema. Note que atividades podem contrer informações de coleções, itens e taxonomias privadas.
+| View Logs	   | Access activity logs and system events. Note that activities may contain information about private collections, items and taxonomies. |
 
+#### ** Collections Level **
 
-#### ** Nível de Coleções **
+## Collections
 
-## Coleções
+Collection-level capabilities exist in two instances: the **general** one, which affects all collections, and the **specific** one, which affects only one collection. This way, you can set up user roles that have access to all collections or only to some. So all of the following capabilities can vary between these instances:
 
-Permissões nível coleção existem em duas instâncias: a **geral**, que afeta todas as coleções e a **específica**, que afeta apenas uma coleção em si. Desta maneira, é possível configurar funções de usuários que possuem acesso à todas as coleções ou a apenas a algumas. Portando, todas as permisssões a seguir podem variar nestas instâncias:
-
-### Coleção
-| Nome								| Descrição		|
+### Collection
+| Name								| Description		|
 |-----------------------------------|---------------|
-| Gerenciar Coleção					| Configurar a coleção, além de gerenciar todos os seus itens, metadados e filtros |
-| Gerenciar Permissões de Usuários	| Gerenciar funções de usuários e permissões no que diz respeito à esta coleção |
-| Editar Itens em Massa 			| Realizar operações de edição ou adição em massa em itens desta coleção. Note que sem outras permissões como "Editar item" ou "Editar Itens de Outros", esta permissão não terá efeito. |
+| Manage Collection					| Set up the collection and manage all its items, metadata and filters |
+| Edit users permissions	| Manage user roles and capabilities with regard to this collection |
+| Bulk edit items 			| Run bulk edition or bulk addition operations on items of this collection. Note that without other capabilities such as "Edit items" or "Edit others items", this capability has no effect. |
 
-### Metadados
-| Nome					 | Descrição	|
+### Metadata
+| Name					 | Description	|
 |------------------------|--------------|
-| Editar Metadados		 | Criar e editar metadados nesta coleção |
-| Deletar Metadados		 | Deletar metadados nesta coleção |
-| Ver Metadados Privados | Acessar metadados privados no nesta coleção |
-  
-### Filtros
-| Nome				   | Descrição	  |
+| Manage metadata		 | Create and edit metadata in this collection |
+| Delete metadata		 | Delete metadata in this collection |
+| View private metadata | Access private metadata in this collection |
+
+### Filters
+| Name				   | Description	  |
 |----------------------|--------------|
-| Editar Filtros	   | Criar e editar filtros nesta coleção |
-| Deletar Filtros	   | Deletar filtros nesta coleção |
-| Ver Filtros Privados | Acessar filtros privados nesta coleção |
+| Manage filters	   | Create and edit filters in this collection |
+| Delete filters	   | Delete filters in this collection |
+| View private filters | Access private filters in this collection |
 
-
-### Itens
-| Nome					 	    | Descrição    |
+### Items
+| Name					 	    | Description    |
 |-------------------------------|--------------|
-| Editar Itens		  	   		| Criar e editar itens nesta coleção  |
-| Deletar Itens	  	   			| Deletar itens nesta coleção  |
-| Editar Itens de Outros  		| Editar itens criados por outros usuários nesta coleção |
-| Editar Itens Publicados  		| Editar itens publicados nesta coleção |
-| Deletar Itens de Outros 		| Deletar itens criados por outros usuários nesta coleção |
-| Deletar Itens Publicados 		| Deletar itens publicados nesta coleção |
-| Ver Itens Privadas 	   		| Acessar itens privadas nesta coleção |
+| Edit items		  	   		| Create and edit items in this collection  |
+| Delete items	  	   			| Delete items in this collection  |
+| Edit others items  		| Edit items created by other users in this collection |
+| Edit published items  		| Edit published items in this collection |
+| Delete others items 		| Delete items created by other users in this collection |
+| Delete published items 		| Delete published items in this collection |
+| View others private items 	   		| Access private items in this collection |
+| Publish items				| Publish items in this collection. Without this capability, the user can only save their own items as draft or pending |
+| Edit private items			| Edit private items in this collection. Split from "Edit others items" since version 0.21.14 |
+| Delete private items		| Delete private items in this collection. Split from "Delete others items" since version 0.21.14 |
 
 <!-- tabs:end -->
 
-Estas são as permissões relacionadas ao Tainacan. Veja [aqui](manage-user-roles.md) como editar as funções de usuários para que eles possam ter mais ou menos destas, e [aqui](manage-specific-capabilities.md) como retirar ou adicionar exceções em certas coleções.
+These are the Tainacan-related capabilities. See [here](/manage-user-roles.md) how to edit user roles so they have more or fewer of them, and [here](/manage-specific-capabilities.md) how to remove or add exceptions in certain collections.
