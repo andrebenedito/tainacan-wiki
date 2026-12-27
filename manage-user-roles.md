@@ -1,52 +1,49 @@
-> [!NOTE] This page is in *Brazilian Portuguese* only so far. **If you can, please help us translate it to *English*.**
-
 # Manage User Roles
 
-Desde a versão 0.15 do Tainacan, é possível configurar as **funções de usuários** no que diz respeito [às permisssões do Tainacan](capabilities.md). Assim fica fácil limitar o acesso de *Editores do Tainacan* à algumas configurações ou até mesmo dar para *Autores* do seu site WordPress algumas permissões de edição no painel administrativo do seu repositório.
+Since Tainacan version 0.15, you can set up **user roles** with regard to [the Tainacan capabilities](/capabilities.md). This makes it easy to limit *Tainacan Editors'* access to some settings, or even to give *Authors* of your WordPress site some editing capabilities in your repository's admin panel.
 
-Esta função está disponibilizada pelo menu do plugin, que pode ser acessado no menu lateral do painel administrativo do WordPress:
+This feature is in the Tainacan menu, under "Others" > "User roles":
 
-![Tela de Gestão de Funções de Usuários](/_assets/images/manage-user-roles-1-en.png)
+![User Roles management screen](/_assets/images/manage-user-roles-1-en.png)
 
-Somente usuários que possuem a permissão de [Gerenciar Permissões de Usuários](capabilities#repositório-em-geral) poderão acessar esta tela.
+Only users with the [Manage Users](/capabilities#repository-in-general) capability can open this screen.
 
-## Permissões do WordPress vs. Permissões do Tainacan
+## WordPress capabilities vs. Tainacan capabilities
 
-Note que além das funções de usuários criadas para o Tainacan, são listadas também as funções padrão do WordPress. Você não pode deletar estas funções e o controle das permissões feitas terá relação apenas com o Tainacan. Para gerir outras permissões por função, tal como a de "Editar posts", "Trocar Tema", existem plugins específicos do WordPress. Aqui, tratamos apenas do que afeta o Tainacan.
+Note that, besides the user roles created for Tainacan, the default WordPress roles are also listed. You cannot delete these roles, and the capabilities you set here only concern Tainacan. To manage other capabilities by role, such as "Edit posts" or "Switch themes", there are specific WordPress plugins. Here we only deal with what affects Tainacan.
 
-Com esta divisão, seus usuários que possuírem apenas funções do Tainacan, não terão acesso à outras permissões do site, o que pode ser decidido concedendo ao usuário mais de uma função, ou atribuindo à funções do WordPress permissões do Tainacan.
+With this split, users who only have Tainacan roles will not have access to other capabilities of the site. You can change that by giving the user more than one role, or by assigning Tainacan capabilities to WordPress roles.
 
-## Editando uma Função de Usuário
+## Editing a User Role
 
-Ao clicar em *Editar* em qualquer uma das funções acima, a seguinte tela aparecerá:
+Clicking the pencil icon of any of the roles above opens the following screen:
 
-![Tela de Configuração de uma Função de Usuário, aba Repositório](/_assets/images/manage-user-roles-2-en.png)
+![User Role settings screen, Repository tab](/_assets/images/manage-user-roles-2-en.png)
 
-Além do nome, é possível marcar nas caixas qual permissão está atribuida àquela função de usuário. Note que, como explicado na [página sobre permissões](capabilities), algumas permissões afetam outras. A permissão "Gerenciar Tainacan", neste caso, já concede à função todas as outras permissões por padrão.
+Besides the name, in the "Role name" field, you can check the boxes for each capability assigned to that user role. Note that, as explained in the [capabilities page](/capabilities), some capabilities affect others. The "Manage Tainacan" capability, in this case, already grants the role all other capabilities by default.
 
-Na aba "Coleções", podemos gerenciar não apenas permissões que afetam a todas as coleções, mas também especificar para certas coleções se haverá ou não uma permissão para aquela função:
+In the "Collections" tab, we can manage not only capabilities that affect all collections, but also set, for certain collections, whether that role will have a capability or not:
 
-![Tela de Configuração de uma Função de Usuário, aba Coleções](/_assets/images/manage-user-roles-3-en.png)
+![User Role settings screen, Collections tab](/_assets/images/manage-user-roles-3-en.png)
 
-Neste caso, qualquer permissão que for marcada para todas as coleções, afetará a permissão de mesmo nome ao se trocar para as coleções específicas.
+In this case, any capability checked for all collections will affect the capability of the same name when you switch to specific collections.
 
+## Creating roles from scratch, or from other roles
 
-## Criando funções do zero, ou a partir de outras
+![Creating a user role based on another one](/_assets/images/manage-user-roles-4-en.png ':size=220 :class=alignright')
 
-![Criando uma função de usuário a partir de outra](/_assets/images/manage-user-roles-4-en.png ':size=220 :class=alignright')
+You may want to create a new user role with very specific capabilities. In this case, just click the "New role" button, next to the title of the User roles screen, and choose "Blank". This creates a clean role, with no capabilities.
 
-Pode ser desável criar uma função de usuário nova, com permisssões bem específicas. Neste caso, basta clicar em "Nova Função" no botão do canto superior esquerdo da tela de Funções do Usuário. Isto criará uma função limpa, sem nenhum permissão algum. 
+But if what you want is a role with capabilities very similar to those of a "Tainacan Editor", with a few exceptions, there is a simpler way: in the same "New role" button menu, under "Create a role based on:", choose one of the Tainacan roles as a *template*. The new role will then have the same capabilities as the template you chose.
 
-Porém, se o que pretende-se é criar uma função com permissões muito parecidas das de um "Editor", salvas algumas exceções, um caminho mais simples pode ser feito: basta clicar na setinha para usar alguma função existente como *modelo*. A nova função agora terá as mesmas permissões que a modelo escolhida de início.
+## Setting up specific capabilities
 
-## Configurando permissões específicas
+The process described on this page takes you through a settings path with this flow:
 
-O processo descrito nesta página te leva por um caminho de configuração no seguinte fluxo:
+> User Role > Capability > Repository > Collection
 
-> Função de Usuário > Permissão > Repositório > Coleção
+This works well for most cases. But there may be situations where you want to remove or add a capability for a role in one specific collection. In this case, a better flow would be:
 
-O que funciona bem para a maioria dos casos. Porém, podem haver situações em que se deseja remover ou adicionar uma permissão para uma função especificamente em uma coleção. Neste caso, um fluxo mais interessante seria:
+> Collection > Capability > User Role
 
-> Coleção > Permissão > Função de Usuário
-
-Para entender como fazer isso, acesse a documentação de como [Gerenciar Permissões Específicas](manage-specific-capabilities.md)
+To learn how to do that, see the documentation on how to [Manage Specific Capabilities](/manage-specific-capabilities.md)
