@@ -1,21 +1,18 @@
-> [!NOTE] This page is in *Brazilian Portuguese* only so far. **If you can, please help us translate it to *English*.**
-
 # Capabilities and Users
+Tainacan handles user capabilities in a way similar to [WordPress](https://wordpress.org/documentation/article/roles-and-capabilities/ ':ignore'). If you are used to WordPress roles and capabilities, you are already halfway there!
 
-O Tainacan lida com permissões de usuários de maneira simular ao [WordPress](https://codex.wordpress.org/pt-br:Pap%C3%A9is_e_Capacidades). Se você está acostumado com as funções e permissões do WordPress, você já tem meio caminho andado!
-
-> [!NOTE] Uma **permissão** é o que é verificado ao se fornecer acesso para um usuário à uma tela, um botão, qualquer função do sistema.
+> [!NOTE] A *"capability"* is what is checked when a user is given access to a *"screen"*, a *"button"* or any *"system feature"*.
 > 
-> Uma **função de usuário** é uma maneira de conceder um conjunto de permissões para um usuário.
+> A *"user role"* is a way of granting a *"set of capabilities"* to a user.
 > 
-> Atribuir uma ou mais funções a um usuário é algo que já pode ser feito o WordPress por qualquer administrador com permissões de editar usuários.
+> Assigning one or more *"roles"* to a user can already be done in WordPress by any administrator with the *"edit users"* capability.
 
-Com o Tainacan, novas funções são disponibilizadas: *Administrador no Tainacan*, *Editor no Tainacan* e *Autor no Tainacan*.
+Tainacan adds new *"roles"*: *"Tainacan Administrator"*, *"Tainacan Editor"* and *"Tainacan Author"*.
 
-A seguir, detalhamos:
+Below we cover:
 
-1. As [Funções de Usuários do Tainacan](/tainacan-roles.md) (e como se comparam com as padrão do WordPress)
-2. As [Permissões do Tainacan](/capabilities.md)
-3. Como [Gerenciar Funções de Usuários](/manage-user-roles.md)
-4. Como [Gerenciar Permissões Específicas](/manage-specific-capabilities.md) em certas coleções
-5. Como [Alterar aspectos da aparência do admin](/admin-appearance.md) por função de usuário
+1. The [Tainacan User Roles](/tainacan-roles.md) (and how they compare to the default WordPress ones)
+2. The [Tainacan Capabilities](/capabilities.md)
+3. How to [Manage User Roles](/manage-user-roles.md)
+4. How to [Manage Specific Capabilities](/manage-specific-capabilities.md) in certain collections
+5. How to [Change parts of the admin appearance](/admin-appearance.md) by user role
