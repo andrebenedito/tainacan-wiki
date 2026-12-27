@@ -6,6 +6,8 @@ Every action taken in Tainacan is logged and can be checked at the repository le
 
 Clicking "View changes" on an activity opens a window with:
 
+![Access the dashboard](/_assets/images/103-en.png)
+
 	a. The **activity description**;
 
 	b. The **date and time** of the activity;
@@ -34,6 +36,8 @@ Gathers activities such as creating, editing and deleting collections, repositor
 
 3. In the "Repository" side menu, click "Activities";
 
+   ![Access the dashboard](/_assets/images/104-en.png)
+
 4. On this page you can filter the activities by:
 
    a. **"Range of dates"**;
@@ -41,6 +45,8 @@ Gathers activities such as creating, editing and deleting collections, repositor
    b. **User**, in the "Search users to filter..." field;
 
    c. **General search**, in the "Type and press Enter..." field.
+
+   ![Access the dashboard](/_assets/images/105-en.png)
 
 ## Collection activity log
 
@@ -56,7 +62,11 @@ Gathers activities such as creating, editing and deleting items, collection-leve
 
 3. On the card of the collection you want, click "Items list" and then, in the collection side menu, "Activities";
 
+   ![Access the dashboard](/_assets/images/106-en.png)
+
 4. On this page you can filter the activities by:
+
+   ![Access the dashboard](/_assets/images/107-en.png)
 
    a. **"Range of dates"**;
 
@@ -78,9 +88,15 @@ Gathers activities such as creating, editing and deleting values in the item.
 
 3. On the card of the collection you want, click "Items list" and then open the item whose activities you want to check;
 
+   ![Access the dashboard](/_assets/images/108-en.png)
+
 4. At the bottom of the item, click "View activity logs";
 
+   ![Access the dashboard](/_assets/images/109-en.png)
+
 5. On this page you can filter the activities by:
+
+   ![Access the dashboard](/_assets/images/110-en.png)
 
    a. **"Range of dates"**;
 

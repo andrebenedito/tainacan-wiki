@@ -16,11 +16,15 @@ The settings page of every Collection has a field that enables item submission.
 
 1. Go to the collection where you want to enable item submission and click "Settings";
 
+   ![Collection settings button](/_assets/images/120-en.png)
+
 2. In the "Item submission options" section, turn on "Allows item submission";
 
-   ![Item submission settings in the collection](/_assets/images/colecao_submissao_de_item-en.png)
+   ![Item submission options in the collection settings](/_assets/images/121-en.png)
 
 3. With this field on, this collection can be listed in the item submission block, which we will talk about soon. When you enable it, new options appear, as described below.
+
+   ![New item submission options in the collection settings](/_assets/images/122-en.png)
 
 **"Allows submission by anonymous user"**: this is about which users can send this form. By default, it is not anyone visiting the site, but at least people registered in your WordPress system who have this power. If enabled, even people who have never logged in to the site can send information.
 
@@ -41,6 +45,8 @@ To make your form available to site visitors, you need to create a page or post 
    ![Go to the dashboard](/_assets/images/050-en.png)
 
 2. In the left sidebar, click "Posts" (if you want to insert the block in a post) or "Pages" (if you want to insert the block in a page);
+
+   ![Adding a new page or post](/_assets/images/123-en.png)
 
 3. Then search for the _"Tainacan Item Submission Form"_ block in the block list to insert the form;
 
@@ -73,13 +79,19 @@ Click the _item submission block_ and then the _gear_ in the upper right corner 
 
 **"Submission feedback"**: Set the feedback fields shown to the user after filling in the form. The first one is the message shown when the item has been successfully submitted through the form;
 
+![Submission feedback settings of the block](/_assets/images/128-en.png)
+
 After sending, the message appears as in the image below. If you do not fill in these fields, the block uses a default text:
+
+![Message shown after the submission](/_assets/images/form_submission-en.png)
 
 This may be a good place to say, for example, that the submission is being evaluated by the admin team and that, if approved, the item will be available in the collection items list.
 
 ### Section labels
 
 As you can see in the block preview, the _item submission form_ has four large sections, in this order:
+
+![Section labels settings of the block](/_assets/images/129-en.png)
 
 1. The "Main document of the item", which can be a file, plain text or an online address via URL link;
 2. The "Thumbnail", which represents the item in lists and is generated automatically from the "Document" by default, but can be submitted by the user;
@@ -94,13 +106,17 @@ These labels may make sense in the Tainacan admin interface, but you may prefer 
 
 In the "Metadata Input" panel, you can see all fields set up on the metadata screen of the collection settings.
 
+![Metadata Input settings of the block](/_assets/images/130-en.png)
+
 Here you can hide some metadata you do not consider appropriate for this form. For example, a field that stores whether the item was approved after review certainly does not need to be in the public form. Note, though, that if the metadatum is required, it cannot be disabled, since that would prevent submission.
 
 ### Form elements
 
 This panel groups all the "hide/show" features for the form elements other than metadata. With these options, you can bring the layout of your form closer to that of a simpler form on your site, instead of the complex and rich component found in the Tainacan admin panel:
 
-![Submission block options](/_assets/gifs/bloco_submissao_de_itens_1-en.gif)
+![Form elements settings of the block](/_assets/images/131-en.png)
+
+![More form elements settings of the block](/_assets/images/132-en.png)
 
 1. **Hide any of the round buttons for choosing the document type**: Hiding all three removes the labeled section. Hiding two of the three, the form no longer shows the round buttons and directly shows the field for the document of the only remaining type:
 
@@ -125,6 +141,12 @@ This panel groups all the "hide/show" features for the form elements other than 
 ### Colors and Size
 
 Finally, you can change some of the look of the form. Although the style of the components may vary depending on the theme used, some adjustments can be made in this panel. You may want to change the base font size (the font used in the admin panel is typically smaller than the one found in posts and pages) and, of course, colors in general. The colors are mostly shades of grey for lines and text, and two primary colors, which come from the Tainacan Turquoise Blue interface. These are important for links, buttons, help tooltips and hover effects on items. It is worth watching the resulting effects in the block preview to get an idea. The colors are in the "Styles" tab of the block settings.
+
+![Colors settings of the block](/_assets/images/133-en.png)
+
+![Colors settings of the block](/_assets/images/134-en.png)
+
+![Size settings of the block](/_assets/images/135-en.png)
 
 ## reCAPTCHA verification on the form
 

@@ -20,6 +20,8 @@ This guide is meant for tests that check that the Tainacan Plugin features work 
 
 There are several kinds of tests that can be done to cover as many features as possible. They all start with these basic steps:
 
+![Tainacan Admin menu](/_assets/images/release-testing-1-en.png ':class=alignright')
+
 1. Go to the **WordPress dashboard** where your test version of the Tainacan plugin is installed and activated (usually, your site address + `/wp-admin`);
 2. In the Tainacan menu, open **Others** and click **System check**;
 3. Check that the installation meets the recommended requirements for the _Tainacan Plugin_ to work.
