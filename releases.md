@@ -21,7 +21,7 @@ Since version 0.20, what is new in each version is described on the pages of thi
 | 1.3 | New [filter](/filters.md) and [advanced search](/search.md) options, input type of the Selection metadatum |
 | 1.4 | New features in the [media gallery](/blocks-item.md), more reliable processes, more security |
 | 1.5 | Formatted text, "Require document", sorting by relevance, logs migration from the panel |
-| 1.5.2 | Official [OAI-PMH importer](/pt-br/importers.md#importador-oai-pmh), "Search as you type" in the [search](/search.md), drag and drop of the document in the item form |
+| 1.5.2 | Official [OAI-PMH importer](/importers.md#oai-pmh-importer), "Search as you type" in the [search](/search.md), drag and drop of the document in the item form |
 
 ## Tainacan Beta 0.19
 
