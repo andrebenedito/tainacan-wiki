@@ -18,18 +18,31 @@ This section contains options that may impact your server's response time and pe
 - **Default**: 96 items
 - **Impact**: Larger numbers should be avoided as they impact server load time
 - **Note**: This setting can be overridden by the `TAINACAN_API_MAX_ITEMS_PER_PAGE` constant
+- **Collection items per page**: Since version 1.2, each collection can set, in its settings, how many items are shown per page (default 12), up to the limit set here.
 
 **PDF content**
 - **Description**: When enabled, Tainacan will try to index textual content from PDF files in search results. The indexing happens when the item is updated and it depends on certain server settings to work well. To know more about PDF indexing, check [this page](./indexing-pdf.md).
 - **Default**: Disabled
 - **Impact**: Increases search accuracy but also server load
-- **Note**: This setting can be overridden by the `TAINACAN_INDEX_PDF_CONTENT` constant
+- **Note**: This setting can be overridden by the `TAINACAN_INDEX_PDF_CONTENT` constant. Since version 1.2, the extracted text can be corrected and extracted again in the item form; see [Upload and edit files](files-upload-and-edition.md).
 
 **Fields for textual search**
 - **Description**: Enable search on every metadata field. When using the textual search input that exists in items lists, we look into every textual metadata that the item may have. This extends on the default WordPress behavior and thus costs in terms of performance. Disabling will make textual searched look only into core title and description fields.
 - **Default**: Enabled
 - **Impact**: If disabled, only title and description will be considered, which may improve search performance
 - **Note**: This setting can be overridden by the `TAINACAN_DISABLE_DEFAULT_SEARCH_ENGINE` constant
+
+**Search each word separately by default** (since version 1.3)
+- **Description**: By default, the textual search looks for the whole phrase typed. With this option, it considers each word separately and shows items that have any of them. Terms in quotes are still searched as an exact phrase. See [Search and Advanced Search](search.md).
+- **Default**: Disabled
+- **Note**: This setting can be overridden by the `TAINACAN_SEARCH_EACH_WORD_BY_DEFAULT` constant
+
+**Order textual search results by relevance** (since version 1.5)
+- **Description**: While there is a term in the search field and no other sorting has been chosen, results appear by relevance: first those with the phrase in the title, then all the words in the title, any word in the title, the phrase in the description and, last, the others.
+- **Default**: Enabled
+
+**Prevent videos from preloading** (since version 1.4)
+- **Description**: Prevents the videos of item pages from starting to download before the visitor clicks to watch, saving server bandwidth.
 
 **Filters dynamic values**
 - **Description**: Whenever a filter is applied in the faceted search you'll noticed that other filters are reloaded and their facets (options) are narrowed down. This behavior helps refining the search but can slow down the results. Disable it to keep all filter options available, even if selecting them may result in empty searches.
@@ -102,6 +115,10 @@ This section contains options that will be used as defaults for items lists in c
 - **Options**: 
   - Title
   - Creation date
+  - Modification date
+
+**Query parameters in item links** (since version 1.0.1)
+- **Description**: With the option "Include query parameters in item links from faceted search", the links to items carry in their address the filters, sorting and pagination of the current search. This lets the navigation between items (previous/next) follow the search. When it is off, links are cleaner, but the navigation between items follows the creation date.
 
 **Order**
 - **Description**: Default sorting direction for items
@@ -109,6 +126,34 @@ This section contains options that will be used as defaults for items lists in c
 - **Options**:
   - Ascending
   - Descending
+
+## Other sections added after version 1.0
+
+The Settings Page gained new options in each version. In version 1.5, the sections are: Search and performance; Input fields; Theme default templates; Default theme items list options; Repository and term item lists; Gutenberg blocks; and Item Submission Forms with reCAPTCHA. Since version 1.4.1, the "Sections" list leads straight to each of them.
+
+### Other options in Search and performance
+
+- **Search as you type**: updates the textual search results while the visitor types, without waiting for Enter. Terms with fewer than two characters are only searched with Enter;
+- **Extracted content character limit**: the maximum number of characters kept from the content extracted or edited from documents, for the search.
+
+### Input fields
+
+- **Formatted text** (since version 1.5): the option "Allow formatted text in text inputs" enables bold, italic, lists and links. Then it must be turned on in each Long Text metadatum and in the core description (see [Metadata](metadata.md)). The HTML of these fields is included in the textual search;
+- **Datepicker years before** and **Datepicker years after** (since version 1.4.1): set how many years back (default -200) and forward (default 50) the date picker offers. For historical collections, use a large negative number.
+
+### Repository and term item lists
+
+Since version 1.4, this section sets, for the item lists of the repository and of taxonomy terms (public and in the admin):
+
+- **Core title display** and **Core description display**: "By default", "Optional" or "Never";
+- **Core title on advanced search** and **Core description on advanced search**: "By default", "Optional" or "Never";
+- **Hide items thumbnail on lists**: never shows the thumbnail in these lists and hides the view modes that depend on it.
+
+Each collection keeps its own settings.
+
+### Gutenberg blocks
+
+Since version 1.1, the option **"Enabled Tainacan blocks"** lets you turn off the blocks you do not use, and three options control the variations of the Query Loop block (for collection items, for collections and for taxonomies). This makes the editor lighter and the block list simpler. See [Gutenberg Blocks](gutenberg-blocks.md).
 
 ## 4. Item Submission Forms with reCAPTCHA
 
@@ -128,4 +173,4 @@ This section allows you to configure Google reCAPTCHA for increased security whe
 
 ## Extra settings
 
-If you are using other plugins or theme, it may be the case that you see extra settings in this page. That is because developers can register options via Tainaca Settings Page API. To learn about how that works, read the [developer documentation](dev/creating-options-in-the-settings-page.md).
+If you are using other plugins or theme, it may be the case that you see extra settings in this page. That is because developers can register options via the Tainacan Settings Page API. To learn about how that works, read the [developer documentation](dev/creating-options-in-the-settings-page.md).
