@@ -113,6 +113,8 @@ Since version 0.21.7, the **Intersection** filter ("Dates Intersection" or "Nume
 
       ○ On the "Repository" card of the home screen (or in the "Repository" side menu), click "Filters" to set up "filters" inherited by all "collections". They should be planned to allow browsing by global information with objective vocabularies. For example: "File type", "Item registration date", "Conservation State", etc.
 
+      ![Access the dashboard](/_assets/images/Acessar_Filtros_Repositorio-en.png)
+
   4. Create Filters at **Collection** level.
 
       ○ "Collection level filters" apply only to the "items" created in this "collection". The view of the "collection filters" also inherits the "repository level filters";
@@ -122,6 +124,8 @@ Since version 0.21.7, the **Intersection** filter ("Dates Intersection" or "Nume
       ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
 
       I. In the side menu of the selected "collection", click "Filters";
+
+      ![Access the dashboard](/_assets/images/Acessar_Filtros_Colecao-en.png)
 
       II. To create "collection level filters", "metadata" must first be created in that "collection" (see [Create Metadata](/metadata#create-metadata)); then these "metadata" are available to be set up as "filters".
 
@@ -133,11 +137,17 @@ There is no difference in the process of creating *filters at repository level* 
 
 1. Choose a *metadatum* in the *"Available Metadata"* list;
 
+   ![Access the dashboard](/_assets/images/Criar_FIltro_Repositorio_Metadados_Disponiveis-en.png)
+
   2. Click the *metadatum* or drag it to the left to create the *filter*. If the list is long, use the search at the top of *"Available Metadata"*:
 
      I. A screen is shown for you to choose the "filter type". The "filter types" vary according to the "metadata types". See [Filters available for each Metadata Type](#filters-available-for-each-metadata-type) to learn more;
 
+     ![Access the dashboard](/_assets/images/Criar_Filtro_Selecao_Tipo-en.png)
+
      II. You can preview how each "filter" will be shown on your "collection" page. For this, hover over each type available for the selected "metadatum", as seen in the previous image.
+
+     ![Access the dashboard](/_assets/images/Criar_Filtro_Pre-visualizar_tipo-en.png)
 
   3. Select the *filter type* you want. A *filter* settings screen opens. Fill in the fields as you wish:
 
@@ -149,7 +159,11 @@ There is no difference in the process of creating *filters at repository level* 
 
      > **Note:** The settings available for each *filter* vary according to the *filter type* and the *metadata type*. If in doubt, click the *question mark icon* to learn more.
 
+     ![Access the dashboard](/_assets/images/Criar_Filtro_Configuracoes-en.png)
+
   4. Click *"Save"*;
+
+     ![Access the dashboard](/_assets/images/Criar_Filtro_Salvar-en.png)
 
 5. Once saved, the new *filter* appears in the left sidebar in the *collection* view.
 

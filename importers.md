@@ -199,17 +199,29 @@ Name,Subject|taxonomy|multiple|required,Registration Number|numeric|required|col
 
 1. Go to the _WordPress_ dashboard;
 
+   ![Access the dashboard](/_assets/images/Painel_Adm_WordPress-en.png)
+
 2. In the left sidebar, click Tainacan;
+
+   ![Access the dashboard](/_assets/images/Painel_Acesso_Tainacan-en.png)
 
 3. Go to the "Importers" section;
 
+   ![Access the dashboard](/_assets/images/Acesso_Importadores-en.png)
+
 4. In the "Available Importers" section, select "CSV";
 
+   ![Access the dashboard](/_assets/images/Acesso_Importador_CSV-en.png)
+
 5. Upload the *.csv* file in the "Source file" field;
+
+   ![Access the dashboard](/_assets/images/Importador_Seleção_Arquivo_CSV-en.png)
 
 6. Select or create a "Target Collection" to indicate where the items will be created;
 
     \*.If you choose to create a new blank collection, when you finish the collection you will be taken back to the importer.
+
+   ![Access the dashboard](/_assets/images/Importador_Seleção_Colecao-en.png)
 
 7. Set the following fields according to the settings of your *.csv* file:
 
@@ -223,6 +235,8 @@ Name,Subject|taxonomy|multiple|required,Registration Number|numeric|required|col
 
    e. **"Empty value"**: the expression used in the *.csv* file to mark metadata that will be cleared when items that already exist in a collection are updated. The default expression is [empty value].
 
+   ![Access the dashboard](/_assets/images/Importador_Parametros_Importacao-en.png)
+
 8. Set these fields according to your import preferences:
 
    a. **"Repeated Item"**: sets what Tainacan does when it finds identical items in the import process. Select "Update" so that the item receives the values of the *.csv* file, or select "Ignore" so that the item already in the collection is not changed;
@@ -231,11 +245,17 @@ Name,Subject|taxonomy|multiple|required,Registration Number|numeric|required|col
 
    I. As the documentation explains, enter the URL in the server path field.
 
+   ![Access the dashboard](/_assets/images/Importador_Parametros_Importacao-en.png)
+
 9. Click "Next";
 
    > Note: Since version 1.4, the uploaded *.csv* file is deleted from the server automatically when the import process ends or fails.
 
+   ![Access the dashboard](/_assets/images/Importador_CSV_Proximo-en.png)
+
 10. On the "Metadata Mapping" screen you can match the metadata set up in the *.csv* with the collection metadata;
+
+    ![Access the dashboard](/_assets/images/Importador_CSV_Tela_Mapeamento-en.png)
 
 11. Select the metadata found in the *.csv* (on the left) and their match in the target collection (on the right) in Tainacan;
 
@@ -252,6 +272,8 @@ Name,Subject|taxonomy|multiple|required,Registration Number|numeric|required|col
 
      ○ Or, if you want to create all of them at once, click "Set every metadata to be created".
 
+    ![Access the dashboard](/_assets/images/Marcar_todos_os_metadados_para_serem_criados-en.png)
+
 12. To create new metadata in the collection, select "Add more metadata". See [Metadata](/metadata.md) to learn more about creating metadata and the existing metadata types;
 
     !>**Attention**: In this process, metadata of the *.csv* file will not be created if they are not matched to a metadatum in the target collection.
@@ -264,7 +286,11 @@ Name,Subject|taxonomy|multiple|required,Registration Number|numeric|required|col
 
 13. When you are done, click "Run" to start the import process;
 
+    ![Access the dashboard](/_assets/images/Importador_CSV_Mapeamento_Executar_Importacao-en.png)
+
 14. You will be taken to the "Processes" screen, where you can follow the progress of the import process. This screen shows all the import processes already run in this installation, from the most recent to the oldest. When the process is complete, open the process row with the arrow to see the log file and, in case of errors, the error log file;
+
+    ![Access the dashboard](/_assets/images/Importador_CSV_Atividades_Processos-en.png)
 
 15. Once the import process has finished successfully, go to the target collection and check whether the metadata, items and values are as expected.
 
@@ -320,19 +346,35 @@ Once you have finished your *.csv* file with the terms you want, follow these st
 
 1. Go to the _WordPress_ dashboard;
 
+   ![Access the dashboard](/_assets/images/Painel_Adm_WordPress-en.png)
+
 2. In the left sidebar, click Tainacan;
+
+   ![Access the dashboard](/_assets/images/Painel_Acesso_Tainacan-en.png)
 
 3. Go to the "Importers" section;
 
+   ![Access the dashboard](/_assets/images/Acesso_Importadores-en.png)
+
 4. In the "Available Importers" section, select "Vocabulary CSV";
+
+   ![Access the dashboard](/_assets/images/Acesso_Importador_Vocabulario_CSV-en.png)
 
 5. Set the "CSV Delimiter" field according to the delimiter character of your *.csv* file;
 
+   ![Access the dashboard](/_assets/images/Importador_Vocabulario_CSV_parametros-en.png)
+
 6. Select the *.csv* file to upload;
+
+   ![Access the dashboard](/_assets/images/Importador_Vocabulario_CSV_selecao_arquivo-en.png)
 
 7. Create or choose the target taxonomy. See [Taxonomies](/taxonomies.md) to learn more;
 
+   ![Access the dashboard](/_assets/images/Importador_Vocabulario_CSV_selecao_taxonomia_destino-en.png)
+
 8. Click "Run";
+
+   ![Access the dashboard](/_assets/images/Importador_Vocabulario_CSV_Executar-en.png)
 
 9. You will be taken to the "Processes" screen, where you can follow the progress of the import process. This screen shows all the import processes already run in this installation, from the most recent to the oldest. When the process is complete, open the process row with the arrow to see the log file and, in case of errors, the error log file;
 
@@ -362,18 +404,32 @@ Unlike the CSV importers, we are not really importing data from an external sour
 
 1. Go to the _WordPress_ dashboard;
 
+   ![Access the dashboard](/_assets/images/Painel_Adm_WordPress-en.png)
+
 2. In the left sidebar, click Tainacan;
+
+   ![Access the dashboard](/_assets/images/Painel_Acesso_Tainacan-en.png)
 
 3. Go to the "Importers" section;
 
+   ![Access the dashboard](/_assets/images/Acesso_Importadores-en.png)
+
 4. In the "Available Importers" section, select "Test";
 
+   ![Access the dashboard](/_assets/images/Acesso_Importador_Teste-en.png)
+
 5. Fill in the first fields as you like. If a second collection is created, relationship metadata can link their items;
+
+   ![Access the dashboard](/_assets/images/Importador_Teste_Parametros-en.png)
 
 6. If you want to import images for your items, check "Add random images from flickr" (the images come from the LoremFlickr service). In this case, you can set specific dimensions ("height" x "width") or leave 0 so that they are random. You can also set a search term to filter the image content;
 
    a. Although varied, the images provided by LoremFlickr are quite small. This means that, even without parameters, they may come small and behave unexpectedly in some view modes, if these expect larger crops than the minimum created by the importer.
 
+   ![Access the dashboard](/_assets/images/Importador_Teste_Parametros_LoremFLickr-en.png)
+
 7. Run the import by clicking "Run";
+
+   ![Access the dashboard](/_assets/images/Importador_Teste_Executar_Importacao-en.png)
 
 8. Once the import process has finished successfully, go to the created collections and check whether the metadata, items and values are as expected.
