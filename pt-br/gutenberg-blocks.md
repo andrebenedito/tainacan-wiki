@@ -25,9 +25,9 @@ Para usar algum dos blocos, basta editar um post ou uma página e procurar na li
 - [Lista de Coleções](/pt-br/blocks-collections#lista-de-coleções) _(estático)_;
 - [Lista de Termos](/pt-br/blocks-terms#lista-de-termos) _(estático)_;
 - [Lista de Itens da Coleção](/pt-br/blocks-items#lista-de-itens-da-coleção);
-- [Galeria de Mídias do Item](/pt-br/blocks-item#galeria-de-midias-do-item);
-- [Formulário de Submissão de Itens](/pt-br/blocks-item#formulário-de-submissão-de-itens);
-- [Barra de Busca](/pt-br/blocks-items#barra-de-busca-tainacan) Tainacan;
+- [Galeria de Mídias do Item](/pt-br/block-item#galeria-de-mídias-do-item);
+- [Formulário de Submissão de Itens](/pt-br/block-item#formulário-de-submissão-de-itens);
+- [Barra de Busca](/pt-br/blocks-items#barra-de-busca) Tainacan;
 - [Busca Facetada](/pt-br/blocks-items#busca-facetada) - _(A Lista de Itens Completa)_;
 - [Lista de Facetas](/pt-br/blocks-facets#lista-de-facetas);
 - [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens);
@@ -85,7 +85,7 @@ Já as duas opções de "Largura ampla" e "Largura total" são úteis para temas
 
 ![Lista de Possíveis Alinhamentos de Bloco](/_assets/images/gutenberg-wide-alignment.png)
 
-Na figura, o tema limita a largura do corpo de texto com uma margem lateral (o _Tainacan Interface_, por exemplo, limita a largura do post a 1400px). Usando a "Largura ampla" no [Bloco de Carrossel de Itens](#carrossel-de-itens) acima, extrapolamos um pouco a margem do corpo de texto, para dar destaque à ele. Mas podemos ir mais longe. Usando a "Largura total", fazemos com que o [Bloco de Itens da Coleção](#lista-de-itens-da-coleção) logo abaixo, ocupe toda a largura disponível, vazando as margens do post. Este recurso é bastante utilizado para se apresentar destaques visuais na sua página, ou para compor cabeçalhos customizados.
+Na figura, o tema limita a largura do corpo de texto com uma margem lateral (o _Tainacan Interface_, por exemplo, limita a largura do post a 1400px). Usando a "Largura ampla" no [Bloco de Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens) acima, extrapolamos um pouco a margem do corpo de texto, para dar destaque à ele. Mas podemos ir mais longe. Usando a "Largura total", fazemos com que o [Bloco de Itens da Coleção](/pt-br/blocks-items#lista-de-itens-da-coleção) logo abaixo, ocupe toda a largura disponível, vazando as margens do post. Este recurso é bastante utilizado para se apresentar destaques visuais na sua página, ou para compor cabeçalhos customizados.
 
 ### Templates de Página
 

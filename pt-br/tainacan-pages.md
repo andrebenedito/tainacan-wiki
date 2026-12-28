@@ -11,7 +11,7 @@ Com o plugin Tainacan ativado em seu WordPress, algumas páginas especiais passa
 
 A medida que você cria Coleções, Itens e Termos, automaticamente já poderá ter acesso no seu site nestes endereços. Em geral, no painel administrativo do Tainacan, você encontra links para estas páginas em botões com ícones de olho (como o que se encontra no topo direito desta página). Para além disso, também é possível configurar suas *próprias páginas* apresentando suas coleções ou explicando algo sobre seu repositório. São dois caminhos diferentes, mas que estão à sua disposição graças à **integração do Tainacan com o WordPress**. Saiba mais a seguir:
 
-* [Páginas Especiais Geradas pelo Tainacan](#as-páginas-especiais-do-Tainacan)
+* [Páginas Especiais Geradas pelo Tainacan](#as-páginas-especiais-do-tainacan)
 * [Criando suas Próprias páginas com Blocos Gutenberg](/pt-br/gutenberg-blocks)
 
 ## As páginas Especiais do Tainacan

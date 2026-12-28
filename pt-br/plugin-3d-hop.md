@@ -9,7 +9,7 @@ Adiciona suporte a documentos com modelos 3D utilizando o [3D HOP](http://3dhop.
 
 ## Download
 
-Baize o [.zip](https://github.com/tainacan/wordpress-3dhop/archive/master.zip) do [repositório Github](https://github.com/tainacan/wordpress-3dhop) e siga as instruções na [página de plugins](/plugins#instaling-a-plugin) para instalá-lo.
+Baixe o [.zip](https://github.com/tainacan/wordpress-3dhop/archive/master.zip) do [repositório Github](https://github.com/tainacan/wordpress-3dhop) e siga as instruções na [página de plugins](/pt-br/plugins#instalando-os-plugins) para instalá-lo.
 
 ## Configuration
 

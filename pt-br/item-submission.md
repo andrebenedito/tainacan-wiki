@@ -168,7 +168,7 @@ Por fim, é possível alterar um pouco da aparência do formulário. Embora a es
 
 ![Acesse o painel de controle](_assets\images\135.png)
 
-## Verificação reCAPCHA no formulário
+## Verificação reCAPTCHA no formulário
 
 É muito comum, em sites que possuem “formulários” como estes, que usuários mal intencionados realizem ataques ao servidor. Uma das maneiras mais comuns de se realizar isso é fazendo uso de robôs (scripts automatizados) que submetem diversas vezes informações ao “formulário”, seja com objetivo de espalhar SPAM, seja com objetivo de sobrecarregar o servidor e, possivelmente, derrubá-lo.
 

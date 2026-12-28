@@ -4,7 +4,7 @@
 
 O **Tainacan** é um plugin de **wordpress**. Para utilizá-lo, caso não tenha nada preparado, você precisará realizar três instalações bem simples:
 1. Um servidor web na sua máquina. Aqui ensinamos [como instalar o XAMPP no windows](#baixando).
-2. O **wordpress**. Aqui ensinamos [como instalar o wordpress num servidor XAMPP (windows)](/pt-br/wordpress#como-instalar-o-wordpress-no-windows).
+2. O **wordpress**. Aqui ensinamos [como instalar o wordpress num servidor XAMPP (windows)](/pt-br/wordpress).
 3. O plugin do **Tainacan**. Ensinamos [como instalar o Tainacan no wordpress](/pt-br/tainacan#como-instalar-o-plugin-tainacan-no-wordpress).
 
 Se preferir, você pode assistir os mesmos tutoriais em vídeo:
@@ -103,6 +103,6 @@ Pronto. Já temos um servidor **XAMPP** rodando no **windows**.
 
 <br><br>
 
-Agora é hora de começar a instalar o [Wordpress](/pt-br/wordpress#como-instalar-o-wordpress-no-windows) no seu servidor **XAMPP**.
+Agora é hora de começar a instalar o [Wordpress](/pt-br/wordpress) no seu servidor **XAMPP**.
 
 <br><br>

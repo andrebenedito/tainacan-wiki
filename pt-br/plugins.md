@@ -25,7 +25,7 @@ Uma maneira visual de instalar os plugins que foram baixados é ir ao painel adm
 
 ![Instalando um plugin pelo painel do WordPress](_assets/images/plugins_1.png)
 
-### Instaling um plugin via WP-CLI
+### Instalando um plugin via WP-CLI
 
 Se você faz uso da [CLI do WordPress](https://wp-cli.org/#installing), as coisas ficam mais fáceis, Tudo que você precisa fazer é rodar, na seu diretório do _WordPress_:
 
