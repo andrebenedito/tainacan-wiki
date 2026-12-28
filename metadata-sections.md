@@ -29,10 +29,22 @@ We assume here that you are already familiar with the concept and the editing fl
 As mentioned before, unlike metadata, sections only exist at the collection level. There is also the default section, which already exists in every collection. So, to create a new section:
 
 1. Go to the metadata settings page of a collection;
-2. Below the "Available Metadata Types" list there is the "Add new Metadata Section" button. It can be clicked, or dragged and dropped between sections.
+2. Below the "Available Metadata Types" list there is the "Add new section" button. It can be clicked, or dragged and dropped between sections.
+
+   ![Add new section button](/_assets/images/metadata-sections-1-en.png)
+
 3. Clicking it opens the section editing form, where you need to fill at least the section name. The other fields are optional;
+
+   ![Metadata section form](/_assets/images/metadata-sections-2-en.png)
+
 4. Once the section is created, a new area that can receive metadata becomes available below its title. You can bring to this area both new metadata (by dragging metadata types to it) and existing metadata, from the default section or from other sections.
+
+   ![New section with its metadata](/_assets/images/metadata-sections-3-en.png)
+
 5. You can also change the order of the sections, by dragging and dropping them or using the arrows next to the drag icon.
+
+   ![Section arrows and drag icon](/_assets/images/metadata-sections-4-en.png)
+
 
 ## Conditional sections
 
@@ -40,10 +52,16 @@ Since version 0.20, a section can be shown only when a metadatum from another se
 
 1. In one section, create the metadatum that will be the condition, for example of the Selection type, with the options "Yes" and "No";
 2. Edit the other section, the one that should appear under the condition, and set the "Conditional section rules": choose the metadatum that will be the condition and the value (or values) that make the section appear;
+
+   ![Conditional section rules](/_assets/images/metadata-sections-5-en.png)
+
 3. Remember that metadata inside a conditional section cannot be required;
 4. Save the section.
 
 In the item editing form, the conditional section stays disabled until the condition is met. On the public item page, it is not shown while the condition is not met.
+
+![Conditional section disabled in the item form](/_assets/images/metadata-sections-6-en.png)
+
 
 > Note: Since version 1.5, when the condition uses a metadatum of a hierarchical taxonomy, a child term also meets the condition of its parent term. For example, a section conditioned on the term "Mammals" now appears for an item classified as "Cats".
 
@@ -53,6 +71,9 @@ A section can only be removed if it is not the default section and has no metada
 
 1. First, move or delete the metadata in the section;
 2. Click the trash button in the right corner of the section;
+
+   ![Section trash button](/_assets/images/metadata-sections-7-en.png)
+
 
 ## Viewing Sections on the Item Page
 
