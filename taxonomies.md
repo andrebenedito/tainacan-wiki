@@ -26,9 +26,15 @@ Each *taxonomy* has a set of *terms*. For example, a *genre taxonomy* can have *
 
 3. Click *"Taxonomies"*;
 
+   ![Access the dashboard](/_assets/images/093-en.png)
+
 4. Click *"New Taxonomy"*;
 
+   ![Access the dashboard](/_assets/images/094-en.png)
+
 5. Fill in the fields you want. The *terms* are on the same screen, in the *"Terms"* area:
+
+   ![Access the dashboard](/_assets/images/095-en.png)
 
    a) **"Name"**: name of the *taxonomy*;
 
@@ -54,11 +60,17 @@ Each *taxonomy* has a set of *terms*. For example, a *genre taxonomy* can have *
 
 6. Then, in the "Terms" area, click "New Term"
 
+   ![Access the dashboard](/_assets/images/096-en.png)
+
 ### Create Terms
 
 1. Click "New Term". To create several at once, use "Multiple terms";
 
+![Access the dashboard](/_assets/images/097-en.png)
+
 2. Fill in the following fields for each *term* to be created:
+
+![Access the dashboard](/_assets/images/098-en.png)
 
 a. **"Image"**: you can add an image that appears when the *term* of a *taxonomy* is viewed, depending on the settings and on the theme. The default Tainacan theme shows this image on the *taxonomy term* page;
 
@@ -103,6 +115,8 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 3. Click "Taxonomies";
 
+   ![Access the dashboard](/_assets/images/093-en.png)
+
 4. Click the *taxonomy* you want in the *list of taxonomies*:
 
 	a. Change the fields you want;
@@ -121,13 +135,21 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 3. Click "Taxonomies";
 
+![Access the dashboard](/_assets/images/093-en.png)
+
 4. Click the *taxonomy* you want in the *list of taxonomies*;
 
 5. Find the *term* in the "Terms" area;
 
+![Access the dashboard](/_assets/images/096-en.png)
+
 6. In the *list of terms*, hover over the term you want and click the *pencil icon* on the right to open the edition fields of this *term*;
 
+![Access the dashboard](/_assets/images/099-en.png)
+
 7. Change the fields you want;
+
+![Access the dashboard](/_assets/images/099-en.png)
 
 8. Click:
 
@@ -149,7 +171,11 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 3. Click "Taxonomies";
 
+   ![Access the dashboard](/_assets/images/093-en.png)
+
 4. Click the *trash icon* on the right of the *taxonomy* you want to delete;
+
+![Access the dashboard](/_assets/images/102-en.png)
 
 !> **Attention**: a warning is shown to confirm this action. *Deleting the taxonomy* also *deletes the information* in *metadata*, *items* and *collections* that use this *taxonomy*. Delete the *taxonomy* only if you are sure there will be no serious loss of information. See [Activities](/activities) to learn more.
 
@@ -165,8 +191,12 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 3. Click "Taxonomies";
 
+![Access the dashboard](/_assets/images/093-en.png)
+
 4. Click the *taxonomy* you want in the *list of taxonomies*;
 
 5. In the "Terms" area, hover over the *term* you want to delete and click the *trash icon* on the right;
+
+![Access the dashboard](/_assets/images/101-en.png)
 
 !> **Attention**: a warning is shown to confirm this action. *Deleting the term* also *deletes this value* in *metadata*, *items* and *collections* that use this *taxonomy*.

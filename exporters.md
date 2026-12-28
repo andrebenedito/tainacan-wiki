@@ -8,13 +8,23 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
 
 1. Go to the *WordPress Dashboard*:
 
+   ![Access the dashboard](/_assets/images/exportador_01-en.png)
+
 2. In the left sidebar, click Tainacan:
+
+   ![Select Tainacan](/_assets/images/exportador_02-en.png)
 
 3. In the "Repository" side menu, click "Exporters":
 
+   ![Select Exporters](/_assets/images/exportador_03-en.png)
+
 4. Choose the "CSV" option:
 
+   ![Select CSV](/_assets/images/exportador_04-en.png)
+
 5. On this page you can set the following CSV parameters:
+
+   ![Setting up the CSV exporter](/_assets/images/exportador_05-en.png)
 
    a. **"CSV Delimiter"**: the character used to separate each column in your CSV (e.g. , or ;);
 
@@ -31,6 +41,8 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
    > Note: the screen also has the "Include metadata section name" option, which adds to the file the name of the section of each metadatum.
 
 6. After making the settings, click "Run". You will be taken to the **Processes** screen, where you can follow the progress of the process. This screen shows all processes already run in this installation, from the most recent to the oldest. When the process is complete, open the process row with the arrow to see the **Log file** and, in case of errors, the **Error Log file**.
+
+   ![Processes](/_assets/images/exportador_06-en.png)
 
    a. **Action type**: name of the running or finished action, in this case "CSV Exporter";
 
@@ -50,17 +62,29 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
 
 7. At the end of the process, open the process row with the arrow and click the "Download" link to download the file:
 
+   ![Download](/_assets/images/exportador_07-en.png)
+
 ## Exporting controlled vocabularies
 
 1. Go to the WordPress dashboard;
 
+   ![Access the dashboard](/_assets/images/exportador_01-en.png)
+
 2. In the left sidebar, click "Tainacan";
+
+   ![Select Tainacan](/_assets/images/exportador_02-en.png)
 
 3. In the "Repository" side menu, click "Exporters";
 
+   ![Select Exporters](/_assets/images/exportador_03-en.png)
+
 4. Choose the "Vocabulary CSV" option;
 
+   ![Select Vocabulary CSV](/_assets/images/exportador_116-en.png)
+
 5. On this page you can set the following CSV parameters:
+
+   ![Setting up the Vocabulary CSV exporter](/_assets/images/exportador_117-en.png)
 
    a. **"CSV Delimiter"**: the character used to separate each column in your CSV (e.g. , or ;);
 
@@ -69,6 +93,8 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
    c. **"Send me an email when done."**: This process may take some time. Check this option to get an e-mail when the process is complete. You can also follow the process status on the "Processes" page.
 
 6. After setting the parameters, click "Run". You will be taken to the "Processes" screen, where you can follow the progress of the process. This screen shows all processes already run in this installation, from the most recent to the oldest. When the process is complete, open the process row with the arrow to see the "Log file" and, in case of errors, the "Error Log file";
+
+   ![Processes](/_assets/images/exportador_118-en.png)
 
    a. **Action type**: name of the running or finished action, in this case "Vocabulary CSV Exporter";
 
@@ -86,3 +112,4 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
 
 7. At the end of the process, open the process row with the arrow and click the "Download" link to download the file.
 
+   ![Download](/_assets/images/exportador_119-en.png)
