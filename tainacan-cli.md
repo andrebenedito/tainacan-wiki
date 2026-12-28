@@ -11,6 +11,7 @@ The following WP-CLI commands are supported by Tainacan:
     wp tainacan collection
     wp tainacan index-content
     wp tainacan control-metadata
+    wp tainacan logs
 ```
 
 
@@ -91,4 +92,16 @@ Recalculate values of metadata control
 EXAMPLES:
 ```
 wp tainacan control-metadata --collection=all --recreate-control-metadata-definitions
+```
+
+### wp tainacan logs migrate
+Available since version 1.1. Copies the old activity logs, stored in the WordPress posts table, to Tainacan's own logs table. It can safely be run more than once, because logs already migrated are skipped. See [Activities](/activities.md#migrating-the-legacy-logs).
+
+### wp tainacan logs purge-deprecated
+Deletes the old logs left in the posts table. Run it only after checking that the migration worked and after making a backup of the database, because the removal is permanent. To confirm the exact name of the subcommand in your version, use `wp help tainacan logs`.
+
+Example:
+```
+wp tainacan logs migrate
+wp tainacan logs purge-deprecated
 ```
