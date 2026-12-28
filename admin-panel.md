@@ -14,7 +14,11 @@ The Tainacan home screen (the "Home" link of the menu, also called the dashboard
 - A card with **help content**, with links to this Wiki and to the community forum;
 - A card with Tainacan **release news**.
 
+![Tainacan home screen, with the Repository, Collections, Help content and tutorials and News and events cards, and the card of a collection](/_assets/images/painel-inicio-en.png)
+
 The cards can be collapsed and reordered, and the arrangement is saved for each user. To hide a card, use "Screen Options", in the upper right corner, and uncheck the card. Developers can add their own cards.
+
+![Screen Options open on the home screen, with the choice of cards and the integration with the WordPress dashboard](/_assets/images/painel-opcoes-de-tela-en.png)
 
 ## Side menu
 
@@ -25,7 +29,11 @@ All of Tainacan is reached through a single side menu, organized in sections:
 - **Collections**: "Collections list", "All items" and **"My items"**. When a collection is opened, the menu shows the links of that collection (items, my items, settings, metadata, filters, activities, capabilities, exporters and reports);
 - **Others**: "[Settings](/settings-page)", "User roles" (where the [Admin Appearance](/admin-appearance) of each role is also found), "System check" and "Management tools".
 
+![Tainacan side menu, with the Repository section open](/_assets/images/painel-menu-lateral-en.png)
+
 The "Processes" screen lists the imports, exports and other background tasks.
+
+![Processes screen, with completed import and export processes](/_assets/images/painel-processos-en.png)
 
 The menu can be collapsed; in that case, the submenus open as floating panels when clicked. In full screen mode, the menu also shows a link back to the WordPress dashboard and a link to the public site.
 

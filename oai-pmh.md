@@ -37,3 +37,7 @@ Records are delivered in the `oai_dc` format (simple Dublin Core), following the
 ## Importing from another repository
 
 The reverse path, bringing into Tainacan the records of another OAI-PMH repository, is done with the OAI-PMH importer, in Repository → Importers. See [OAI-PMH Importer](/importers.md#oai-pmh-importer) (in Portuguese).
+
+![Available importers, with OAI-PMH highlighted](/_assets/images/oai-pmh-acesso-importador-en.png)
+
+![OAI-PMH Importer screen, with the URL Source link, Target Collection and Records to import fields](/_assets/images/oai-pmh-importador-en.png)

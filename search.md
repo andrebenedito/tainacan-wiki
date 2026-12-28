@@ -10,6 +10,8 @@ Tainacan items lists, in the admin panel, on the public pages and in the [Facete
 
 Type a term in the search field and press Enter. By default, Tainacan looks for the term in the title, in the description and in all text metadata of the items. This behavior can be adjusted on the [Settings Page](/settings-page), in the "Search and performance" section, and is explained in detail in [Search Engine](/pt-br/search-engine.md) (in Portuguese).
 
+![Items list search field, with the term "gato" typed](/_assets/images/busca-campo-de-busca-en.png)
+
 ### Whole phrase or each word
 
 - Since version 0.19.2, the text search looks for the **whole phrase** typed. When searching for `house of flour`, for example, only items with this exact sequence of words appear.
@@ -18,6 +20,8 @@ Type a term in the search field and press Enter. By default, Tainacan looks for 
 ### Search as you type
 
 With the **"Search as you type"** option on in Settings → Search and performance, the results are updated while the term is typed, with no need to press Enter. Terms with fewer than two characters are only searched with Enter. The option is off by default.
+
+![Items list already filtered while the term is typed](/_assets/images/busca-pesquise-enquanto-digita-en.png)
 
 ### Sorting by relevance
 
@@ -42,7 +46,11 @@ The advanced search lets you combine criteria on specific metadata, such as "Aut
 1. In the items list, click "Advanced search", next to the search field;
 2. Choose a metadatum, a comparison operator and the value to search for;
 3. To add more criteria, click "Add another search criterion";
+
+![Advanced search open, with the criterion Câmera, Contains, Canon](/_assets/images/busca-avancada-en.png)
 4. Click "Apply" to see the results. The criteria remain visible in the advanced search panel, where they can be changed or removed. In the admin panel, "Close search" undoes the advanced search.
+
+![Advanced search result, with the criterion in the panel above the list](/_assets/images/busca-avancada-resultado-en.png)
 
 ### "Has value" and "Has no value" operators
 
