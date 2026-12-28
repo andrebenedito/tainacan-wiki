@@ -28,7 +28,7 @@ Each *taxonomy* has a set of *terms*. For example, a *genre taxonomy* can have *
 
 4. Click *"New Taxonomy"*;
 
-5. In the *"Taxonomy"* tab, fill in the fields you want:
+5. Fill in the fields you want. The *terms* are on the same screen, in the *"Terms"* area:
 
    a) **"Name"**: name of the *taxonomy*;
 
@@ -44,21 +44,23 @@ Each *taxonomy* has a set of *terms*. For example, a *genre taxonomy* can have *
 
    	ii. **"Private"**: the *taxonomy* can be seen only by editors of the repository;
 
-   	iii. **"Draft"**: the *taxonomy* can be seen only by its author;
+   	iii. **"Pending"**: the *taxonomy* awaits review before being published;
 
-   	iv. **"Trash"**: the *taxonomy* and its *terms* will no longer be applied to your *items* and can be permanently deleted;
+   f) **"Allow terms hierarchy"**: lets you organize the *terms* in levels, with a *parent term* and *child terms*;
 
-   	v. **"Enabled for post types"**: lets you enable this *Taxonomy* for other post types in WordPress.
+   g) **"Enabled for post types"**: lets you enable this *Taxonomy* for other WordPress post types ("Posts", "Pages", "Patterns" and "Collections").
 
-6. Then click the "Terms" tab and click "Create New Term"
+   > Note: a deleted *taxonomy* goes to the *"Trash"* tab of the list of taxonomies. There, it and its *terms* are no longer applied to *items* and can be permanently deleted.
+
+6. Then, in the "Terms" area, click "New Term"
 
 ### Create Terms
 
-1. Click "Create New Term";
+1. Click "New Term". To create several at once, use "Multiple terms";
 
 2. Fill in the following fields for each *term* to be created:
 
-a. **"Header Image"**: you can add an image that appears when the *term* of a *taxonomy* is viewed, depending on the settings and on the theme. The default Tainacan theme shows the header image on the *taxonomy term* page;
+a. **"Image"**: you can add an image that appears when the *term* of a *taxonomy* is viewed, depending on the settings and on the theme. The default Tainacan theme shows this image on the *taxonomy term* page;
 
 b. **"Name"**: name of the *term* that will be part of the *taxonomy*;
 
@@ -68,7 +70,26 @@ d. **"Parent Term"**: sets the hierarchical level of the *term* in relation to t
 
 3. Click "Save" to finish creating the *term*.
 
-Repeat to *add new terms*, clicking "Create New Term" again. *Taxonomies* can also be created with the *vocabulary importer*. See [CSV Vocabulary Importer](/importers#csv-vocabulary-importer-taxonomies) to learn more.
+Repeat to *add new terms*, clicking "New Term" again. *Taxonomies* can also be created with the *vocabulary importer*. See [CSV Vocabulary Importer](/importers#csv-vocabulary-importer-taxonomies) to learn more.
+
+## Terms on the item page
+
+Since version 1.1, when the taxonomy is hierarchical, the terms of an item appear on the item page as a nested list, showing the hierarchy. For this, set the "HTML formatting" option to "List" in the taxonomy metadatum (see [Metadata](/metadata)).
+
+## Term cover page
+
+Since version 1.2, like collections, each term can have a **cover page**. When it is set, the term link opens a page built in the block editor, instead of the term items list.
+
+## Taxonomies applied to collections (experimental)
+
+Since version 1.0, you can use a taxonomy to classify the collections themselves, for example by institution or by theme:
+
+1. In the list of taxonomies, create a taxonomy and, in the **"Enabled for post types"** field, check "Collections". Prefer taxonomies without hierarchy;
+2. Add the terms;
+3. In the settings of each collection, a new section appears with the terms of this taxonomy. Choose the terms of the collection and save;
+4. In the collections list of the panel, a filter lets you show only the collections linked to a term.
+
+!> **Attention**: This feature is still experimental.
 
 ## Edit taxonomies
 
@@ -84,9 +105,9 @@ Repeat to *add new terms*, clicking "Create New Term" again. *Taxonomies* can al
 
 4. Click the *taxonomy* you want in the *list of taxonomies*:
 
-	a. Change the fields you want in the *Taxonomy tab*;
+	a. Change the fields you want;
 
-	b. In the *Terms tab* you can *add*, *edit* or *delete* terms of this *taxonomy*.
+	b. In the "Terms" area, on the same screen, you can *add*, *edit* or *delete* terms of this *taxonomy*.
 
 ### Edit terms
 
@@ -102,9 +123,9 @@ Repeat to *add new terms*, clicking "Create New Term" again. *Taxonomies* can al
 
 4. Click the *taxonomy* you want in the *list of taxonomies*;
 
-5. Click the "Terms" tab;
+5. Find the *term* in the "Terms" area;
 
-6. In the *list of terms*, select the one to edit and click the *pencil icon* on the right to open the edition fields of this *term*;
+6. In the *list of terms*, hover over the term you want and click the *pencil icon* on the right to open the edition fields of this *term*;
 
 7. Change the fields you want;
 
@@ -144,6 +165,8 @@ Repeat to *add new terms*, clicking "Create New Term" again. *Taxonomies* can al
 
 3. Click "Taxonomies";
 
-4. Click the *trash icon* on the right of the *term* you want to delete;
+4. Click the *taxonomy* you want in the *list of taxonomies*;
+
+5. In the "Terms" area, hover over the *term* you want to delete and click the *trash icon* on the right;
 
 !> **Attention**: a warning is shown to confirm this action. *Deleting the term* also *deletes this value* in *metadata*, *items* and *collections* that use this *taxonomy*.
