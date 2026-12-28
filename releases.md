@@ -8,20 +8,20 @@ Since version 0.20, what is new in each version is described on the pages of thi
 
 | Version | Main new features |
 |--------|----------------------|
-| 0.20 | [GeoCoordinate metadatum](/metadata.md#geocoordinate-geolocation) and [Map view mode](/pt-br/view-modes.md), [conditional sections](/metadata-sections.md#conditional-sections), sections as steps in [Item Submission](/item-submission.md), Query Loop block variations |
+| 0.20 | [GeoCoordinate metadatum](/metadata.md#geocoordinate-geolocation) and [Map view mode](/view-modes.md), [conditional sections](/metadata-sections.md#conditional-sections), sections as steps in [Item Submission](/item-submission.md), Query Loop block variations |
 | 0.21.5 | More metadata and view modes in the items list block, thumbnail size and cropping in the gallery |
-| 0.21.7 | [Mosaic mode](/pt-br/view-modes.md), [Intersection filters and horizontal filters](/filters.md) |
+| 0.21.7 | [Mosaic mode](/view-modes.md), [Intersection filters and horizontal filters](/filters.md) |
 | 0.21.12 | Item ["Publication data"](/items.md) (author and slug), status selector at the top of the form, `special_item_author` and `special_item_slug` columns in the [importer](/importers.md) |
 | 0.21.14 | ["Pending"](/items.md) status and specific [capabilities](/capabilities.md) for private items |
-| 1.0 | [New admin panel](/pt-br/admin-panel.md), [Settings Page](/settings-page.md), [Admin Appearance](/admin-appearance.md) by role, "My items", Items Related to This block, Processes page |
-| 1.0.1 | "Has value" and "Has no value" operators in the [advanced search](/pt-br/search.md) |
+| 1.0 | [New admin panel](/admin-panel.md), [Settings Page](/settings-page.md), [Admin Appearance](/admin-appearance.md) by role, "My items", Items Related to This block, Processes page |
+| 1.0.1 | "Has value" and "Has no value" operators in the [advanced search](/search.md) |
 | 1.0.2 | Command palette and accessibility improvements |
 | 1.1 | Redesigned [Activities](/activities.md), multivalued metadata as a list, term hierarchy in the item, disabling blocks |
-| 1.2 | [Editing extracted content and AI alternative text](/files-upload-and-edition.md), redesigned [OAI-PMH](/pt-br/oai-pmh.md), term cover page |
-| 1.3 | New [filter](/filters.md) and [advanced search](/pt-br/search.md) options, input type of the Selection metadatum |
+| 1.2 | [Editing extracted content and AI alternative text](/files-upload-and-edition.md), redesigned [OAI-PMH](/oai-pmh.md), term cover page |
+| 1.3 | New [filter](/filters.md) and [advanced search](/search.md) options, input type of the Selection metadatum |
 | 1.4 | New features in the [media gallery](/blocks-item.md), more reliable processes, more security |
 | 1.5 | Formatted text, "Require document", sorting by relevance, logs migration from the panel |
-| 1.5.2 | Official [OAI-PMH importer](/pt-br/importers.md#importador-oai-pmh), "Search as you type" in the [search](/pt-br/search.md), drag and drop of the document in the item form |
+| 1.5.2 | Official [OAI-PMH importer](/pt-br/importers.md#importador-oai-pmh), "Search as you type" in the [search](/search.md), drag and drop of the document in the item form |
 
 ## Tainacan Beta 0.19
 
