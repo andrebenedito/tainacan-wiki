@@ -29,10 +29,22 @@ Parte-se aqui do pressuposto que você já está familiarizado com o conceito e 
 Como mencionado anteriormente, diferentemente dos metadados, a seção só existe à nível de coleção. Há também a chamada seção padrão, que já existe em toda coleção. Para se criar uma nova seção, portanto, deve-se:
 
 1. Acessar a página de configuração dos metadados de uma coleção;
-2. Abaixo da lista de "tipos de metadados disponveis" estará o botão de "Criar nova seção de metadados". Ele pode ser clicado ou arrastado e soltado para regiões entre seções.
+2. Abaixo da lista "Tipos de Metadados disponíveis" estará o botão "Adicionar nova seção". Ele pode ser clicado ou arrastado e soltado para regiões entre seções.
+
+   ![Botão Adicionar nova seção](/pt-br/_assets/images/metadata-sections-1-ptbr.png)
+
 3. Ao se clicar, o formulário de edição de seção aparecerá, onde é necessário preencher pelo menos o Nome da seção. Os demais campos são opcionais;
+
+   ![Formulário da seção de metadados](/pt-br/_assets/images/metadata-sections-2-ptbr.png)
+
 4. Com a seção criada, uma nova área que pode receber metadados estará disponível, abaixo de seu título. Para esta área podem ser levados tando novos metadados (arrastando-se tipos de metadado para ela), quanto metadados existentes, oriundos da seção padrão ou de outras já criadas.
+
+   ![Nova seção com seus metadados](/pt-br/_assets/images/metadata-sections-3-ptbr.png)
+
 5. Também pode ser trocada a ordem entre seções, movendo as com o arrastar e soltar, ou usando as setas ao lado do ícone de arraste.
+
+   ![Setas e ícone de arraste da seção](/pt-br/_assets/images/metadata-sections-4-ptbr.png)
+
 
 ## Seções condicionais
 
@@ -40,10 +52,16 @@ A partir da versão 0.20, uma seção pode ser exibida apenas quando um metadado
 
 1. Em uma seção, crie o metadado que servirá de condição, por exemplo do tipo Seleção, com as opções "Sim" e "Não";
 2. Edite a outra seção, a que deve aparecer sob condição, e configure as “Regras da seção condicional”: escolha o metadado que servirá de condição e o valor (ou valores) que fazem a seção aparecer;
+
+   ![Regras da seção condicional](/pt-br/_assets/images/metadata-sections-5-ptbr.png)
+
 3. Lembre que metadados dentro de uma seção condicional não podem ser obrigatórios;
 4. Salve a seção.
 
 No formulário de edição do item, a seção condicional fica desabilitada até que a condição seja atendida. Na página pública do item, ela não é exibida enquanto a condição não for atendida.
+
+![Seção condicional desabilitada no formulário do item](/pt-br/_assets/images/metadata-sections-6-ptbr.png)
+
 
 > Nota: A partir da versão 1.5, quando a condição usa um metadado de taxonomia hierárquica, um termo filho também atende a condição do termo pai. Por exemplo, uma seção condicionada ao termo "Mamíferos" passa a aparecer para um item classificado como "Gatos".
 
@@ -53,6 +71,9 @@ A remoção de seções só pode ser feita caso esta não seja a seção padrão
 
 1. Primeiramente, remova ou exclua os metadados existentes na seção desejada;
 2. Clique no botão de lixeira no canto direito da seção;
+
+   ![Botão de lixeira da seção](/pt-br/_assets/images/metadata-sections-7-ptbr.png)
+
 
 ## Visualizando Seções na Página do Item
 
