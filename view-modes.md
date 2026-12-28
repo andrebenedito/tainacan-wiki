@@ -2,6 +2,8 @@
 
 **View modes** define how an items list is shown: as a table, as cards, as a mosaic, on a map, etc. They are available in the items lists of the admin panel, on the public pages of collections and of the repository, and in the [Faceted Search](/blocks-items#faceted-search) block. Visitors can switch modes with the selector above the list.
 
+![The "Visualization" menu open in the admin items list, with the available modes](/_assets/images/modos-de-visualizacao-menu-en.png)
+
 ## Available modes
 
 | Mode | How it shows the items |
@@ -17,6 +19,14 @@
 | **Slides** | Items in full screen, one at a time, showing the item document, like a slideshow |
 
 Themes and plugins can register other modes. The [Extra View Modes](/plugin-extra-view-modes) plugin, for example, offers additional modes.
+
+Items list in Cards mode:
+
+![Items list in Cards mode](/_assets/images/modo-cartoes-en.png)
+
+Items list in Mosaic mode:
+
+![Items list in Mosaic mode](/_assets/images/modo-mosaico-en.png)
 
 > Note: Since version 0.21.7, the "Mosaic" mode is part of Tainacan. Those who used the experimental mosaic mode of the extra modes plugin still have the old links working.
 
