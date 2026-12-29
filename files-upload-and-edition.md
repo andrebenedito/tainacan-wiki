@@ -85,7 +85,7 @@ Since version 1.2, Tainacan can generate the alternative text (alt) of images wi
 
 With this, in the item form, below the "Alternative text" field, the **"Generate with AI"** button appears. Documents and attachments have the same option in the WordPress media library.
 
-!>**Warning**: The image is sent to the server that runs the AI model, even if the item is private.
+!>**Warning**: The image is sent to the server that runs the AI model, even if the item is private. We recommend not using this feature on private items or items with sensitive content.
 
 ## Add an image to an item
 

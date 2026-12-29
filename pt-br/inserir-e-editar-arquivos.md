@@ -86,7 +86,7 @@ A partir da versão 1.2, o Tainacan pode gerar o texto alternativo (alt) das ima
 
 Com isso, no formulário do item, abaixo do campo “Texto alternativo”, aparece o botão **“Gerar com IA”**. Documentos e anexos têm a mesma opção na biblioteca de mídia do WordPress.
 
-!>**Atenção**: A imagem é enviada ao servidor que roda o modelo de IA, mesmo que o item seja privado.
+!>**Atenção**: A imagem é enviada ao servidor que roda o modelo de IA, mesmo que o item seja privado. Recomendamos não usar esse recurso em itens privados ou com conteúdo sensível.
 
 ## Inserir imagem ao item
 
