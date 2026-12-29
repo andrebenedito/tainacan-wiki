@@ -44,6 +44,14 @@ This is the standard theme of the Tainacan project and is available in the offic
 
 ![Some screens of the Tainacan Interface theme](/_assets/gifs/themes-tainacan-interface-en.gif)
 
+The order of the item page sections is chosen in **Appearance → Customize → Tainacan single item pages → Items page layout and elements**, in the **"Layout sections order."** option. There are three layouts:
+
+![The three section orders of the item page in the Tainacan Interface theme: Document - Attachments - Metadata, Metadata - Document - Attachments and Document - Metadata - Attachments](/_assets/images/tema-tainacan-interface-layouts-en.png)
+
+The change shows in the preview beside it and takes effect after clicking "Publish":
+
+![Customize open in Items page layout and elements, with the Layout sections order option highlighted](/_assets/images/tema-tainacan-interface-ordem-secoes-en.png)
+
 ### Blocksy
 
 The second most recommended that we mention here is not a child theme, but a popular theme [available on the WordPress repository](https://wordpress.org/themes/blocksy/ ":ignore"). It's integration with Tainacan is provided via a plugin, also released on [the WordPress repository](https://wordpress.org/plugins/tainacan-blocksy/ ":ignore"). Having both the plugin and the theme (or a child theme of it) activated, you'll have access to a series of settings available for the customizer. We cover these options in details on [the release post](https://tainacan.org/en/blog/2021/06/14/using-the-blocksy-theme-with-tainacan/ ":ignore") and it is also a good idea to check their [official page](https://creativethemes.com/blocksy/ ":ignore"). To cover a bit its features:
