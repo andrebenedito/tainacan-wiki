@@ -21,13 +21,13 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
 3. In the "Collections" section, click "Items list" on the card of the collection you want;
 
-   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
+   ![Tainacan home screen with an arrow pointing to “Items list” on the collection card](/_assets/images/Selecao_Colecao-en.png)
 
 4. Click "Add new", in the upper left corner, and select the option you want:
 
    ● Click "Add one item" to submit a single item;
 
-   ![Access the dashboard](/_assets/images/Criar_Itens_Adicionar_novo-en.png)
+   ![“Add new” menu open, with “Add one item” indicated](/_assets/images/Criar_Itens_Adicionar_novo-en.png)
 
    ● Click "Bulk add items" to add items in a batch. See Bulk Actions to learn more;
 
@@ -102,7 +102,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    > Note: In the collection items list, pending items appear in the "Pending" tab.
 
-   ![Access the dashboard](/_assets/images/Criar_Itens_Status_item-en.png)
+   ![Item form with the status options open: Published, Private, Pending and Draft](/_assets/images/Criar_Itens_Status_item-en.png)
 
 8. Set whether the item can receive comments;
 
@@ -110,7 +110,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    b. Comments can be managed in the comments section of the WordPress dashboard. Learn more in the WordPress documentation;
 
-   ![Access the dashboard](/_assets/images/Criar_Itens_Permitir_Comentarios-en.png)
+   ![Item creation form with the “Allow comments” option highlighted](/_assets/images/Criar_Itens_Permitir_Comentarios-en.png)
 
    > Note: Since version 0.21.12, the form can show the "Publication data" section (its label can be changed in the collection settings), with the item author, the slug (the part of the URL that identifies the item), the status and the comments option. This section only appears if the collection administrator turns on at least one of the options "Allow changing the item slug", "Allow changing the item author" or "Allow enabling comments on items", under "Item edition form options", in the collection settings. When you change the author, a warning is shown and the change only applies after it is confirmed. Warning: the original author may lose permission to edit the item.
 
@@ -154,7 +154,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
 3. In the "Collections" section, click "Items list" on the card of the collection you want;
 
-   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
+   ![Tainacan home screen with an arrow pointing to “Items list” on the collection card](/_assets/images/Selecao_Colecao-en.png)
 
 4. Click the "pencil icon" next to the information of the item you want to edit:
 
@@ -164,7 +164,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    ● Items cannot be moved from one collection to another
 
-   ![Access the dashboard](/_assets/images/Editar_Itens_Selecionar_Lapis-en.png)
+   ![Items list with the pencil icon of an item highlighted](/_assets/images/Editar_Itens_Selecionar_Lapis-en.png)
 
 5. To finish editing the item, choose one of the footer options:
 
@@ -174,7 +174,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    > Note: To change the item status (for example, back to "Draft"), use the status selector in the upper right corner of the form. Up to version 0.21.11, the footer had the "Update", "Send to trash" and "Return to draft" options.
 
-   ![Access the dashboard](/_assets/images/Editar_itens_lixeira_rascunho_atualizar-en.png)
+   ![Item form with the “Send to trash” and “Finish” buttons highlighted](/_assets/images/Editar_itens_lixeira_rascunho_atualizar-en.png)
 
 #### ** Delete **
 ## Delete Items
@@ -189,7 +189,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
 3. In the "Collections" section, click "Items list" on the card of the collection you want;
 
-   ![Access the dashboard](/_assets/images/Selecao_Colecao-en.png)
+   ![Tainacan home screen with an arrow pointing to “Items list” on the collection card](/_assets/images/Selecao_Colecao-en.png)
 
 4. Click the "trash icon" next to the information of the item you want to delete:
 
@@ -199,7 +199,7 @@ An item is the set of a document (media, text or URL), metadata and, possibly, a
 
    !>**Warning**: Delete the item only if you are sure there will be no serious loss of information. See Activity Log to learn more.
 
-   ![Access the dashboard](/_assets/images/Editar_Itens_Selecionar_Lixeira-en.png)
+   ![Items list with the trash icon of an item highlighted](/_assets/images/Editar_Itens_Selecionar_Lixeira-en.png)
 
 ### Restore items from the trash
 
@@ -207,11 +207,11 @@ When you delete an item from a collection in Tainacan, it is sent to the trash. 
 
 1. Files sent to the trash are available in the collection's *"Trash"* tab;
 
-   ![Access the dashboard](/_assets/images/Restaurar_Item_da_Lixeira-en.png)
+   ![Collection “Trash” tab highlighted, with an arrow pointing to the deleted item](/_assets/images/Restaurar_Item_da_Lixeira-en.png)
 
 2. Click the arrow to the left of the *"trash icon"* of each item you want to restore. When you restore an item from the trash, it goes back to its previous status, *published* or *private*.
 
-   ![Access the dashboard](/_assets/images/Restaurar_botão-en.png)
+   ![Item in the trash with the restore arrow highlighted](/_assets/images/Restaurar_botão-en.png)
 
 ### Delete permanently
 
@@ -219,10 +219,10 @@ When you delete an item from a collection in Tainacan, it is sent to the trash. 
 
 1. Files sent to the trash are available in the collection's *"Trash"* tab;
 
-   ![Access the dashboard](/_assets/images/Deletar_Item_da_Lixeira-en.png)
+   ![Collection “Trash” tab highlighted, with an arrow pointing to the deleted item](/_assets/images/Deletar_Item_da_Lixeira-en.png)
 
 2. Click the *"trash icon"* to the right of the item information. Once an item is permanently deleted, it cannot be recovered.
 
-   ![Access the dashboard](/_assets/images/Deletar_Permanente_Item-en.png)
+   ![Item in the trash with the permanent delete icon highlighted](/_assets/images/Deletar_Permanente_Item-en.png)
 
 <!-- tabs:end -->

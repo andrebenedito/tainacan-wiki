@@ -48,15 +48,15 @@ New sets of _“metadata”_ can be developed according to the individual needs 
 
 1. Log in to WordPress with your _“username”_ and _“password”_;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the _“admin panel”_, click _“Tainacan”_;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. On the _“Repository”_ card (or in the _“Repository”_ side menu), click _“Metadata”_;
 
-   ![Access the dashboard](/_assets/images/070-en.png)
+   ![Tainacan home screen with “Metadata” highlighted on the Repository card](/_assets/images/070-en.png)
 
 4. To _“create a new metadatum”_, just click the _“metadata type”_ and it will appear last in the list on the left. You can also drag and drop, which lets you set the _“metadatum order”_ while creating it.
 
@@ -67,29 +67,29 @@ New sets of _“metadata”_ can be developed according to the individual needs 
 
 1. Log in to WordPress with your _“username”_ and _“password”_;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the _“admin panel”_, click _“Tainacan”_;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. Create a _“collection”_ as shown in [Collections](/collections);
 
 4. Open the _“collection”_ you created and click _“Metadata”_ in the _“collection”_ side menu;
 
-   ![Access the dashboard](/_assets/images/064-en.png)
+   ![Collection items list with an arrow pointing to “Metadata” in the side menu](/_assets/images/064-en.png)
 
 5. To _“create a new metadatum”_, just click the _“metadata type”_ and it will appear last in the list on the left. You can also drag and drop, which lets you set the _“metadatum order”_ while creating it. See [Metadata types](#metadata-types) to find the most suitable _“metadatum”_ for each kind of information;
 
 6. Each _“metadatum”_ has its own set of settings and functions. The settings open in a window. Below, we describe the general functions that can be set in almost every _“metadatum”_. See [Metadata types](#metadata-types) to learn about the settings specific to each type;
 
-   ![Access the dashboard](/_assets/images/071-en.png)
+   ![Settings window of the Câmera metadata, with the main fields highlighted](/_assets/images/071-en.png)
 
    **“Name”**: name of the _“Metadatum”_. For example: _“Item material”_, _“Conservation state”_, etc.;
 
    **“Description”**: a short description, useful to describe or explain how the _“metadatum”_ should be filled in. The description can be seen by hovering over the question mark next to the _“metadatum”_ while filling it in. With the **“Description below name”** option checked, it appears right below the _“metadatum”_ name;
 
-   ![Access the dashboard](/_assets/images/descricao_metadado-en.png)
+   ![Help tooltip with the description of the “Número de registro” metadata](/_assets/images/descricao_metadado-en.png)
 
    **“Placeholder”**: used by _metadata_ with a text field to give a short filling instruction. For example: _"Type the full name here..."_.
 
@@ -133,7 +133,7 @@ Below, we describe each of the available _“metadata types”_ and their settin
 
 For short, free text _“metadata”_. Does not allow paragraphs;
 
-![Access the dashboard](/_assets/images/066-en.png)
+![Field of a Text metadata in the item form](/_assets/images/066-en.png)
 
 ### Textarea
 
@@ -141,13 +141,13 @@ For longer, free text _“metadata”_. Allows paragraphs;
 
 > Note: Since version 1.5, formatted text (bold, italic, lists and links) can be used. To do this, turn on “Allow formatted text in text inputs” in the Tainacan Settings (“Input fields” section) and check “Use formatted text editor” in the _“metadatum”_ itself. The same applies to the main description of the _“item”_. In the public form of the Item Submission block, the field still has no formatting.
 
-![Access the dashboard](/_assets/images/067-en.png)
+![Field of a Textarea metadata in the item form](/_assets/images/067-en.png)
 
 ### Date
 
 For _“metadata”_ with full dates. If you do not have the full date, we suggest choosing other types for dates, such as _“Numeric”_ or _“Text”_. This _“metadatum”_ allows retrieving _“items”_ by time ranges with two types of filters. See [Filters](/filters) to learn more;
 
-![Access the dashboard](/_assets/images/076-en.png)
+![Field of a Date metadata, in the dd/mm/yyyy format](/_assets/images/076-en.png)
 
 ### Numeric
 
@@ -191,7 +191,7 @@ _“Taxonomy metadata”_ use a previously created _“taxonomy”_. This type o
 
 4. Choose the input type used when filling in the values of the _“metadatum”_;
 
-![Access the dashboard](/_assets/images/077-en.png)
+![Taxonomy metadata options with the “Input type” field highlighted](/_assets/images/077-en.png)
 
 ​■ **“Tag Input” input type**:
 
@@ -207,17 +207,17 @@ This input type helps the user know which terms are available to choose in a giv
 
 5. Check the _“Always visible options list”_ option if you are showing a checkbox or radio list and want the options list to be always visible while filling in. This option is only available for the _“Checkbox”_ input type;
 
-![Access the dashboard](/_assets/images/080-en.png)
+![Taxonomy metadata shown as a checkbox list with the terms](/_assets/images/080-en.png)
 
 6. If needed, turn on _“Allow new terms”_ to let new _“Taxonomy”_ terms be created when _“items”_ are added.
 
-![Access the dashboard](/_assets/images/081-en.png)
+![Taxonomy metadata options with “Allow new terms” highlighted](/_assets/images/081-en.png)
 
 ■ **“Link filtered by current collection”** and **“Link filtered by collections”**
 
 _“Taxonomy”_ terms become links on the _“Item”_ page. This lets the user visit a facet or a slice of the collection. For example: on the record of a gold coin, clicking the link of the term _"gold"_ takes the visitor to all _“items”_ classified with the same material. Since a _“Taxonomy”_ can be shared by different _“collections”_ in Tainacan, you can set whether the link gives access to items of other collections or only of the collection the item belongs to: _“Link filtered by current collection”_ limits the link to the collection of the _“item”_, and _“Link filtered by collections”_ lets you choose one or more collections.
 
-![Access the dashboard](/_assets/images/082-en.png)
+![“Link filtered by collections” option with the Minhas Fotos collection chosen](/_assets/images/082-en.png)
 
 ### Relationship
 
@@ -311,21 +311,21 @@ As explained in the section about creating metadata, _“metadata”_ can be cre
 
 1. Open the WordPress _“dashboard”_;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click _“Tainacan”_;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. On the _“Repository”_ card (or in the _“Repository”_ side menu), click _“Metadata”_ (metadata inherited by all collections);
 
-   ![Access the dashboard](/_assets/images/085-en.png)
+   ![Tainacan home screen with “Metadata” highlighted on the Repository card](/_assets/images/085-en.png)
 
    !> **Attention**: Changes to the settings of _“repository level metadata”_ can affect data already filled in and information in items that will be or have been created in the whole repository.
 
 4. Click the _“pencil icon”_ to the right of the _“metadatum”_ you want to edit;
 
-   ![Access the dashboard](/_assets/images/086-en.png)
+   ![Repository metadata with an arrow pointing to the pencil icon of a metadata](/_assets/images/086-en.png)
 
 5. When you finish the changes, click _“Save”_, or click _“Cancel”_ to give up;
 
@@ -335,23 +335,23 @@ As explained in the section about creating metadata, _“metadata”_ can be cre
 
 1. Open the WordPress _“dashboard”_;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click _“Tainacan”_;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. On the card of the _“collection”_ you want to edit, click _“Items list”_;
 
-   ![Access the dashboard](/_assets/images/087-en.png)
+   ![Tainacan home screen with an arrow pointing to “Items list” on the collection card](/_assets/images/087-en.png)
 
 4. Click _“Metadata”_ in the _“collection”_ side menu;
 
-   ![Access the dashboard](/_assets/images/088-en.png)
+   ![Collection items list with “Metadata” highlighted in the side menu](/_assets/images/088-en.png)
 
 5. Click the _“pencil icon”_ to edit the _“metadatum”_;
 
-   ![Access the dashboard](/_assets/images/089-en.png)
+   ![Collection metadata with the pencil icon of the Câmera metadata highlighted](/_assets/images/089-en.png)
 
 !> **Attention**: It is not possible to change the _“Metadata Type”_. For example, changing a _“metadatum”_ of type _“Text”_ to _“Textarea”_, or _“Numeric”_ to _“Date”_.
 
@@ -361,19 +361,19 @@ Delete _“Repository level Metadata”_:
 
 1. Open the WordPress _“dashboard”_;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click _“Tainacan”_;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. On the _“Repository”_ card (or in the _“Repository”_ side menu), click _“Metadata”_ (metadata inherited by all collections);
 
-   ![Access the dashboard](/_assets/images/085-en.png)
+   ![Tainacan home screen with “Metadata” highlighted on the Repository card](/_assets/images/085-en.png)
 
 4. Click the _“trash icon”_ to the right of the _“metadatum”_ you want to delete;
 
-   ![Access the dashboard](/_assets/images/090-en.png)
+   ![Repository metadata with an arrow pointing to the trash icon of a metadata](/_assets/images/090-en.png)
 
 !> **Attention**: When you click the _“trash icon”_, Tainacan asks whether you want to permanently delete the metadatum. Once you confirm, it leaves the list, and the interface offers no way to undo the deletion. Deleting _“repository level metadata”_ affects **all** data already filled in and information in _“items”_ already created in the whole repository. Before deleting the _“metadatum”_, it is recommended to only disable it (until you are sure the deletion will not lose information). Delete the _“metadatum”_ only if you are sure there will be no serious loss of information. See [Activities](/activities) to learn more.
 
@@ -381,24 +381,24 @@ Delete _“Repository level Metadata”_:
 
 1. Open the WordPress _“dashboard”_;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click _“Tainacan”_;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. On the card of the _“collection”_ you want to edit, click _“Items list”_;
 
-   ![Access the dashboard](/_assets/images/087-en.png)
+   ![Tainacan home screen with an arrow pointing to “Items list” on the collection card](/_assets/images/087-en.png)
 
 4. Click _“Metadata”_ in the _“collection”_ side menu;
 
-   ![Access the dashboard](/_assets/images/088-en.png)
+   ![Collection items list with “Metadata” highlighted in the side menu](/_assets/images/088-en.png)
 
 5. Click the _“trash icon”_ to delete the _“metadatum”_;
 
-   ![Access the dashboard](/_assets/images/091-en.png)
+   ![Collection metadata with the trash icon of the Câmera metadata highlighted](/_assets/images/091-en.png)
 
 !> **Attention:** Deleting _“Collection level Metadata”_ affects the information of all _“items”_ created in this _“collection”_. On the _“Metadata”_ edition screen (at repository or collection level), you can see the _“metadata already created”_ (or inherited) in the left column. Deleting the _“metadatum”_ also deletes its values in all the _“items”_ it applies to. Before deleting the _“metadatum”_, it is recommended to only disable it (until you are sure the deletion will not lose information). To _“disable a metadatum”_, just click the switch next to the _“edit pencil”_.
 
-![Access the dashboard](/_assets/images/092-en.png)
+![Collection metadata with the enable and disable switch of the Câmera metadata highlighted](/_assets/images/092-en.png)
