@@ -8,9 +8,9 @@ Não existe uma poção mágica para resolver esse problema. Em alguns casos, ta
 
 Uma abordagem intermediária pode ser a criação de tabelas índice (index tables) e divisão de termos (tokenizing strings).
 
-A partir da versão 1.5, o próprio Tainacan ordena os resultados da busca textual por relevância, sem depender de outro plugin. Veja [como funciona essa ordenação](/pt-br/search.md#ordenação-por-relevância).
-
 Considerando todas essas opções, noaa abordagem foi filtrar a consulta SQL contruida pelo objeto WordPress WP_Query e incluir as pesquisas nos valores de metadados e taxonomias. Esssa abordagem é a mesma que o plugin "[Search Everything](https://wordpress.org/plugins/search-everything/)" utiliza.
+
+A partir da versão 1.5, o próprio Tainacan ordena os resultados da busca textual por relevância, sem depender de outro plugin. Veja [como funciona essa ordenação](/pt-br/search.md#ordenação-por-relevância).
 
 Essa abordagem talvez cause lentidão nas buscas, especialmente no campo livre de busca por palavra-chave.
 
