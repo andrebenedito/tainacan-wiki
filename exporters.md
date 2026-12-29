@@ -8,7 +8,7 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
 
 1. Go to the *WordPress Dashboard*:
 
-   ![Access the dashboard](/_assets/images/exportador_01-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/exportador_01-en.png)
 
 2. In the left sidebar, click Tainacan:
 
@@ -68,7 +68,7 @@ With Tainacan you can export your collections or your Taxonomies (Controlled Voc
 
 1. Go to the WordPress dashboard;
 
-   ![Access the dashboard](/_assets/images/exportador_01-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/exportador_01-en.png)
 
 2. In the left sidebar, click "Tainacan";
 

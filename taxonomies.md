@@ -18,23 +18,23 @@ Each *taxonomy* has a set of *terms*. For example, a *genre taxonomy* can have *
 
 1. Go to the WordPress dashboard;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click Tainacan;
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. Click *"Taxonomies"*;
 
-   ![Access the dashboard](/_assets/images/093-en.png)
+   ![Tainacan home screen with “Taxonomies” highlighted on the Repository card](/_assets/images/093-en.png)
 
 4. Click *"New Taxonomy"*;
 
-   ![Access the dashboard](/_assets/images/094-en.png)
+   ![Taxonomies list with the “New Taxonomy” button highlighted](/_assets/images/094-en.png)
 
 5. Fill in the fields you want. The *terms* are on the same screen, in the *"Terms"* area:
 
-   ![Access the dashboard](/_assets/images/095-en.png)
+   ![Taxonomy creation form, with name, description, slug, status and the Terms area](/_assets/images/095-en.png)
 
    a) **"Name"**: name of the *taxonomy*;
 
@@ -60,17 +60,17 @@ Each *taxonomy* has a set of *terms*. For example, a *genre taxonomy* can have *
 
 6. Then, in the "Terms" area, click "New Term"
 
-   ![Access the dashboard](/_assets/images/096-en.png)
+   ![Editing the Categorias taxonomy with the Terms area highlighted](/_assets/images/096-en.png)
 
 ### Create Terms
 
 1. Click "New Term". To create several at once, use "Multiple terms";
 
-![Access the dashboard](/_assets/images/097-en.png)
+![Editing the taxonomy with the “New Term” button highlighted](/_assets/images/097-en.png)
 
 2. Fill in the following fields for each *term* to be created:
 
-![Access the dashboard](/_assets/images/098-en.png)
+![“Create a new term” window, with name, image, description, parent term and cover page](/_assets/images/098-en.png)
 
 a. **"Image"**: you can add an image that appears when the *term* of a *taxonomy* is viewed, depending on the settings and on the theme. The default Tainacan theme shows this image on the *taxonomy term* page;
 
@@ -107,15 +107,15 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 1. Go to the WordPress dashboard;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click "Tainacan";
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. Click "Taxonomies";
 
-   ![Access the dashboard](/_assets/images/093-en.png)
+   ![Tainacan home screen with “Taxonomies” highlighted on the Repository card](/_assets/images/093-en.png)
 
 4. Click the *taxonomy* you want in the *list of taxonomies*:
 
@@ -127,29 +127,29 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 1. Go to the WordPress dashboard;
 
-![Access the dashboard](/_assets/images/050-en.png)
+![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click "Tainacan";
 
-![Access the dashboard](/_assets/images/051-en.png)
+![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. Click "Taxonomies";
 
-![Access the dashboard](/_assets/images/093-en.png)
+![Tainacan home screen with “Taxonomies” highlighted on the Repository card](/_assets/images/093-en.png)
 
 4. Click the *taxonomy* you want in the *list of taxonomies*;
 
 5. Find the *term* in the "Terms" area;
 
-![Access the dashboard](/_assets/images/096-en.png)
+![Editing the Categorias taxonomy with the Terms area highlighted](/_assets/images/096-en.png)
 
 6. In the *list of terms*, hover over the term you want and click the *pencil icon* on the right to open the edition fields of this *term*;
 
-![Access the dashboard](/_assets/images/099-en.png)
+![Terms list with the pencil icon of a term highlighted](/_assets/images/099-en.png)
 
 7. Change the fields you want;
 
-![Access the dashboard](/_assets/images/099-en.png)
+![Terms list with the pencil icon of a term highlighted](/_assets/images/099-en.png)
 
 8. Click:
 
@@ -163,19 +163,19 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 1. Go to the WordPress dashboard;
 
-   ![Access the dashboard](/_assets/images/050-en.png)
+   ![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click "Tainacan";
 
-   ![Access the dashboard](/_assets/images/051-en.png)
+   ![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. Click "Taxonomies";
 
-   ![Access the dashboard](/_assets/images/093-en.png)
+   ![Tainacan home screen with “Taxonomies” highlighted on the Repository card](/_assets/images/093-en.png)
 
 4. Click the *trash icon* on the right of the *taxonomy* you want to delete;
 
-![Access the dashboard](/_assets/images/102-en.png)
+![Taxonomies list with the trash icon of a taxonomy highlighted](/_assets/images/102-en.png)
 
 !> **Attention**: a warning is shown to confirm this action. *Deleting the taxonomy* also *deletes the information* in *metadata*, *items* and *collections* that use this *taxonomy*. Delete the *taxonomy* only if you are sure there will be no serious loss of information. See [Activities](/activities) to learn more.
 
@@ -183,20 +183,20 @@ Since version 1.0, you can use a taxonomy to classify the collections themselves
 
 1. Go to the WordPress dashboard;
 
-![Access the dashboard](/_assets/images/050-en.png)
+![WordPress login screen, with the username and password fields](/_assets/images/050-en.png)
 
 2. In the left sidebar, click "Tainacan";
 
-![Access the dashboard](/_assets/images/051-en.png)
+![WordPress dashboard with the Tainacan item highlighted in the left sidebar](/_assets/images/051-en.png)
 
 3. Click "Taxonomies";
 
-![Access the dashboard](/_assets/images/093-en.png)
+![Tainacan home screen with “Taxonomies” highlighted on the Repository card](/_assets/images/093-en.png)
 
 4. Click the *taxonomy* you want in the *list of taxonomies*;
 
 5. In the "Terms" area, hover over the *term* you want to delete and click the *trash icon* on the right;
 
-![Access the dashboard](/_assets/images/101-en.png)
+![Terms list with the trash icon of a term highlighted](/_assets/images/101-en.png)
 
 !> **Attention**: a warning is shown to confirm this action. *Deleting the term* also *deletes this value* in *metadata*, *items* and *collections* that use this *taxonomy*.
