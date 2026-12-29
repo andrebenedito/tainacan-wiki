@@ -156,7 +156,7 @@ A partir da versão 1.1, a opção **“Blocos Tainacan ativados”** permite de
 
 ## 4. Formulários de Submissão de Itens com reCAPTCHA
 
-Esta seção permite configurar o Google reCAPTCHA para maior segurança ao usar o [bloco de Submissão de Itens](./blocks-item.md#formulário-de-submissão-de-itens). Antes da versão `1.0.0` esta seção era acessível via um submenu do menu Admin Tainacan e agora foi movida para esta página.
+Esta seção permite configurar o Google reCAPTCHA para maior segurança ao usar o [bloco de Submissão de Itens](/pt-br/block-item#formulário-de-submissão-de-itens). Antes da versão `1.0.0` esta seção era acessível via um submenu do menu Admin Tainacan e agora foi movida para esta página.
 
 ### Configurações Disponíveis:
 

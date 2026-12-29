@@ -6,7 +6,7 @@ Uma “coleção” é um grupo de “itens” que compartilham um mesmo conjunt
 
 Para cada “coleção” você pode configurar um conjunto diferente de metadados, entretanto, eles podem compartilhar taxonomias em comum, o que significa, por exemplo, que você pode navegar por itens de um “País” e obter resultados de “pinturas” e de “filmes” nos resultados.
 
-> [!TIP] Consulte a seção [Taxonomias](#taxonomias) para saber mais
+> [!TIP] Consulte a seção [Taxonomias](/pt-br/taxonomies) para saber mais
 
 
 
@@ -187,7 +187,7 @@ Para cada “coleção” você pode configurar um conjunto diferente de metadad
 
 7. Clique em “Concluir” para salvar a alteração.
 
-   ![Botão “Concluir”, para salvar a alteração de status da coleção para removê-la do lixo](pt-br\_assets\images\salvar-alteracao-de-status-da-colecao.png)
+   ![Botão “Concluir”, para salvar a alteração de status da coleção para removê-la do lixo](/_assets/images/salvar-alteracao-de-status-da-colecao-ptbr.png)
 
 ### Excluir coleções permanentemente
 

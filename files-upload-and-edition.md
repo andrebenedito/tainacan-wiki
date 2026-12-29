@@ -1,111 +1,123 @@
-> [!NOTE]
-This page is in _Brazilian Portuguese_ only so far. **If you can, please help us translate it to _English_.**
+# Files upload and edition
 
-# Inserir e editar arquivos
+Although it can be a URL to an external source, a Tainacan item usually has its Document set as a file, such as an image, video, audio or PDF, stored in the WordPress database. It can also have attachments - also files - that give more information about the item. On this page we cover some processes for submitting these files, adding items in bulk from files and editing images directly in the _WordPress_ dashboard;
 
-Apesar de poder ser uma URL para uma fonte externa, um item no Tainacan costuma ter seu Documento configurado como um arquivo, tal como uma imagem, vídeo, áudio ou PDF, que fica armazenado no banco de dados do WordPress. Além disso, pode se ter anexos - também arquivos - que oferecem mais informações sobre este item. Nesta página cobriremos alguns processos que podem ser feitos para submissão destes arquivos, adição em massa de itens a partir de arquivos e a edição de imagens diretamente pelo painel do _WordPress_;
+## Understanding the submission flow
 
-## Entendendo o fluxo de submissão
+All files used in Tainacan can also be seen in the _WordPress Media Library_, but there are differences between the upload flow of the media library and that of Tainacan itself. The image below helps us understand a bit of what happens behind the scenes:
 
-Todas os arquivos utilizados no Tainacan também podem ser visualizados na _“Biblioteca de Mídia do WordPress”_, mas existem diferenças entre o fluxo de inserção feito pela bilioteca de mídias e pelo próprio Tainacan. A imagem a seguir nos auxilia a entender um pouco o que acontece por trás dos panos:
+![Differences in the file upload flow](/_assets/images/uploads-en.png  ':class=alignwide')
 
-![Diferenças no fluxo de upload de arquivos](pt-br/_assets/images/uploads.png  ':class=alignwide')
-
-Ao se enviar uma arquivo diretamente para a _“Biblioteca de Mídia do WordPress”_, este arquivo é armazenado na estrutura de pastas de uploads do _WordPress_, seguindo um sistema de pastas como o demonstrado, onde os arquivos estão organizados por data. Esta organização pode ser alterada no próprio _WordPress_ ou por uso de plugins.
+When you upload a file directly to the _WordPress Media Library_, it is stored in the _WordPress_ uploads folder structure, following a folder system like the one shown, where files are organized by date. This organization can be changed in _WordPress_ itself or with plugins.
 
 > [!NOTE]
-> Quando se adiciona um Documento ou Anexo para algum item do Tainacan, porém, o envio no modal de mídias que o Tainacan abre faz com que o arquivo seja armazenado em uma outra estrutura, que usa dos IDs da coleção e do item atual. Por conta disso, ao se abrir um modal de mídias a partir da tela de edição de itens do Tainacan, **só serão mostrados ali arquivos que possuem vínculo com o item e a opção de enviar novos**.
+> When you add a Document or Attachment to a Tainacan item, however, uploading it in the media modal opened by Tainacan stores the file in another structure, which uses the IDs of the current collection and item. Because of this, when you open a media modal from the Tainacan item editing screen, **it only shows files linked to the item and the option to upload new ones**.
 
-Desta maneira podemos garantir por exemplo, controle de privacidade dos arquivos (que ainda pode ser melhorado como [explicado neste artigo](/pt-br/optimization#blindando-o-wordpress)). Note que os itens privados terão um início diferente: \_x\_.
+This way we can ensure, for example, privacy control of the files (which can still be improved, as [explained in this article](/optimization#hardening-wordpress)). Note that private items have a different prefix: \_x\_.
 
 > [!WARNING]
-> Surge desta organização o impedimento de que mais de um arquivo seja usado por dois itens, por exemplo. Isto é importante porém, pois sem esta restrição a privacidade dos mesmos não poderia ser garantida, já que um item poderia ser público e outro privado.
+> This organization means that one file cannot be used by two items, for example. This matters, though, because without this restriction their privacy could not be guaranteed, since one item could be public and the other private.
 
-Portanto:
+So:
 
-1. Para um arquivo ser utilizado pelo item, ele precisa ser enviado específicamente para este item.
-2. Um arquivo enviado diretamente para a _“Biblioteca de Mídia do WordPress”_ só pode ser referenciado no item através do seu link público, porém não "
-   pertencerá" ao item;
+1. For a file to be used by an item, it must be uploaded specifically to that item.
+2. A file uploaded directly to the _WordPress Media Library_ can only be referenced in the item through its public link, but it will not "belong" to the item;
 
-É comum o desejo de se usar arquivos enviados para a biblioteca de mídias em itens porque este espaço costuma ter acesso imediato, ao se entrar no admin do WordPress. Além disto, enviar item a item vários arquivos pode ser tedioso, porém temos dois caminhos para ser resolver isso, que mencionamos mais a frente: a [adição em massa de itens a partir de arquivos](#adição-em-massa-de-arquivos) e [importação de arquivos e anexos via CSV](/pt-br/importers#importar-arquivos-e-anexos);
+People often want to use files uploaded to the media library in items, because this area is right at hand when you enter the WordPress admin. Also, uploading many files item by item can be tedious. There are two ways to solve this, which we mention further on: [adding items in bulk from files](#bulk-adding-files) and [importing files and attachments via CSV](/importers#import-files-and-attachments);
 
-## Biblioteca de mídia do WordPress
+## WordPress Media Library
 
-Como mencionado, todos os arquivos utilizados no Tainacan ficam armazenados na _“Biblioteca de Mídia do WordPress”_, onde também podem ser feitas edições em arquivos que forem imagens.
+As mentioned, all files used in Tainacan are stored in the _WordPress Media Library_, where files that are images can also be edited.
 
-### Inserir imagens
+### Upload images
 
-1. Acesse o _“painel de controle”_ do _WordPress_;
+1. Go to the _WordPress_ _dashboard_;
 
-2. Na barra lateral esquerda, clique em _“Mídia”_ e então em _“Biblioteca”_;
+2. In the left sidebar, click _"Media"_ and then _"Library"_;
 
-3. Na tela da _“Biblioteca de mídia”_ clique em _“Adicionar nova”_ no canto superior esquerdo;
+3. On the _"Media Library"_ screen, click _"Add Media File"_ in the upper left corner;
 
-4. Arraste ou selecione a _“imagem”_ que deseja adicionar.
+4. Drag or select the _image_ you want to add.
 
-   ![Inserir imagem na biblioteca](_assets/gifs/inserindo-imagens-biblioteca.gif)
+   ![Upload an image to the library](/_assets/gifs/inserindo-imagens-biblioteca-en.gif)
 
-### Editar imagens
+### Edit images
 
-1. Acesse o painel de controle do _WordPress_;
+1. Go to the _WordPress_ dashboard;
 
-2. Na barra lateral esquerda clique em `Mídia` e então em `Biblioteca`;
+2. In the left sidebar, click `Media` and then `Library`;
 
-3. Selecione a imagem que deseja editar;
+3. Select the image you want to edit;
 
-4. Clique em `Editar imagem`;
+4. Click `Edit Image`;
 
-5. Realize as edições desejadas:
+5. Make the edits you want, with the buttons at the top of the image:
 
-   **“Recortar”**;
+   **"Crop"**: drag over the image to choose the area, or fill in the **"Crop Image"** fields, and click **"Apply Crop"**;
 
-   **“Rotacionar para a esquerda”**;
+   **"Scale"**: opens **"Scale Image"**, to change the width and height;
 
-   **“Rotacionar para a direita”**;
+   **"Image Rotation"**: opens a menu with the options to rotate 90° left, rotate 90° right, **"Rotate 180°"**, **"Flip vertical"** and **"Flip horizontal"**.
 
-   **“Virar na vertical”**;
+6. Click **"Save Edits"**. If you change your mind, use **"Undo"** or **"Cancel Editing"**.
 
-   **“Virar na horizontal”**;
-
-   **“Redimensionar a imagem”**;
-
-   **“Recorte da imagem”**.
-
-![Inserir imagen na biblioteca](_assets/gifs/editando-imagens-biblioteca.gif)
+![Edit an image in the library](/_assets/gifs/editando-imagens-biblioteca-en.gif)
 
 ---
 
-## Inserir imagem ao item
+## Content extracted from the document
 
-As imagens podem ser inseridas diretamente ao item, sem que antes sejam adicionadas a Biblioteca de mídia. Existem três formas de realizar essa ação:
+When the "PDF content extraction" option is on in the Settings (see [PDF Indexing](/indexing-pdf.md)), Tainacan extracts the text of the item document for search. Since version 1.2, this text can be checked and corrected. To do this, also turn on the "Document content editing" option in the collection settings, under "Item edition form options". Then:
 
-- **Inserir a imagem individualmente em cada item;**
-- **Inserir imagens em sequência em um conjunto de itens;**
-- **Inserir imagens em massa.**
+1. In the item editing form, click the **"Document content"** button, next to the icons to edit and remove the document;
+2. In the window that opens, correct the extracted text and save;
+3. If you prefer, use the window button to request a new extraction and check the result.
 
-A ação de inserir imagens individualmente é indicada para os casos em que existem poucos itens em que imagens serão adicionadas. A inserção de imagens em sequência é adequada para um conjunto de itens, que pode abranger de dois até todos os itens de uma mesma página. Já a inserção de imagens em massa visa abranger uma grande quantidade de itens.
+> Note: The extraction does not do character recognition (OCR). PDFs that are only scanned images may have no text extracted.
 
-### Inserir imagem individualmente
+## Alternative text generated with AI
 
-1. Acesse o painel de controle do _WordPress_;
+Since version 1.2, Tainacan can generate the alternative text (alt) of images with artificial intelligence, using WordPress's own AI plugin. You need:
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+- WordPress 7.0 or higher, with the AI plugin installed;
+- An AI connector with a model able to read images, set up in "Settings" → "Connections";
+- Alternative text generation turned on in "Settings" → "AI", in WordPress.
 
-2. Na barra lateral esquerda, clique em _“Tainacan”_;
+With this, in the item form, below the "Alternative text" field, the **"Generate with AI"** button appears. Documents and attachments have the same option in the WordPress media library.
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+!>**Warning**: The image is sent to the server that runs the AI model, even if the item is private. We recommend not using this feature on private items or items with sensitive content.
 
-3. Selecione uma coleção;
+## Add an image to an item
 
-4. Selecione o _“item”_ desejado e clique em _“Editar item”_;
+Images can be added directly to the item, without first adding them to the Media Library. There are three ways to do this:
 
-   ![Acesse o painel de controle](_assets\images\selecione_a_imagem.png)
+- **Add the image to each item individually;**
+- **Add images in sequence to a set of items;**
+- **Add images in bulk.**
 
-5. Clique em _“Arquivo”_;
+Adding images individually is best when there are few items to receive images. Adding images in sequence suits a set of items, from two up to all items on the same page. Adding images in bulk is meant for a large number of items.
 
-   ![Acesse o painel de controle](_assets\images\138.png)
+### Add an image individually
 
-6. Selecione uma _“imagem”_ que já se encontra na _“Biblioteca de mídia”_ ou envie uma _“imagem”_ do seu computador;
+1. Go to the _WordPress_ dashboard;
+
+   ![Go to the dashboard](/_assets/images/050-en.png)
+
+2. In the left sidebar, click _"Tainacan"_;
+
+   ![Go to the dashboard](/_assets/images/051-en.png)
+
+3. Select a collection;
+
+4. Select the _item_ you want and click _"Edit item"_;
+
+   ![Go to the dashboard](/_assets/images/selecione_a_imagem-en.png)
+
+5. Click _"File"_. This button only appears when the _item_ has no document yet; if it already has one, click the pencil icon over the document to replace it;
+
+   ![Go to the dashboard](/_assets/images/138-en.png)
+
+6. Select an _image_ that is already in the _Media Library_ or upload an _image_ from your computer;
 
    <iframe
        width="560"
@@ -116,11 +128,11 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
        allowfullscreen>
    </iframe>
 
-7. Clique em _“Selecionar arquivo”_;
+7. Click _"Select file"_;
 
-   No _“rodapé da página”_ é exibida uma barra de progresso com as informações referentes:
+   At the _bottom of the page_, a progress bar shows:
 
-   * Última vez que as alterações realizadas foram salvas.
+   * The last time the changes were saved.
 
    <iframe
        width="560"
@@ -130,30 +142,31 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
        allowfullscreen>
    </iframe>
-   
-8. No canto inferior direito da tela clique em:
 
-![Acesse o painel de controle](_assets\images\141.png)
+8. In the lower right corner of the screen, click:
 
-- **“Enviar para a lixeira”**, para que o _“item”_ seja enviado para a lixeira;
-- **“Voltar para rascunho”**, para que o _“item”_ tenha seu _status_ alterado para _“rascunho”_;
-- **“Atualizar”**, para confirmar as alterações realizadas no “item”;
+![Go to the dashboard](/_assets/images/141-en.png)
 
-### Inserir imagem em sequência
+- **"Send to trash"**, to send the _item_ to the trash;
+- **"Finish"**, to confirm the changes made to the item.
 
-1. Acesse o _“painel de controle”_ do WordPress;
+> Note: to change the _status_ of the _item_ (for example, to _"Draft"_), use the _"Status"_ menu at the top of the form.
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+### Add images in sequence
 
-2. Na barra lateral esquerda, clique em _“Tainacan”_;
+1. Go to the WordPress _dashboard_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Go to the dashboard](/_assets/images/050-en.png)
 
-3. Selecione uma _“coleção”_;
+2. In the left sidebar, click _"Tainacan"_;
 
-4. Clique nas _“caixas de seleção”_ dos _“itens”_ que deseja editar;
+   ![Go to the dashboard](/_assets/images/051-en.png)
 
-   I. Todos os “itens” da página podem ser selecionados ao clicar em “Selecionar todos os itens da página”.
+3. Select a _collection_;
+
+4. Click the _checkboxes_ of the _items_ you want to edit;
+
+   I. All items on the page can be selected by clicking "Select all items on page".
 
    <iframe
        width="560"
@@ -163,24 +176,24 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
        allowfullscreen>
    </iframe>
-   
-5. Clique em “Ações em massa” e então em “Editar itens selecionados em sequência”;
 
-   ![Acesse o painel de controle](_assets\images\143.png)
+5. Click "Actions for the selection" and then "Edit selected items in sequence";
 
-6. Clique em “Arquivo”
+   ![Go to the dashboard](/_assets/images/143-en.png)
 
-   ![Acesse o painel de controle](_assets\images\138.png)
+6. Click "File" (or the pencil icon, if the item already has a document);
 
-7. Selecione uma “imagem” que já se encontra na “Biblioteca de mídia” ou envie uma “imagem” do seu computador;
+   ![Go to the dashboard](/_assets/images/138-en.png)
 
-8. Clique em “Selecionar arquivo”;
+7. Select an image that is already in the Media Library or upload an image from your computer;
 
-   I. No “rodapé da página” é exibida uma barra de progresso com as informações referentes:
+8. Click "Select file";
 
-   i. Item atual e total de itens;
+   I. At the bottom of the page, a progress bar shows:
 
-   ii. Última vez que as alterações realizadas foram salvas;
+   i. The current item and the total number of items;
+
+   ii. The last time the changes were saved;
 
    <iframe
        width="560"
@@ -191,16 +204,16 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
        allowfullscreen>
    </iframe>
 
-9. No canto inferior direito da tela, clique em:
+9. In the lower right corner of the screen, click:
 
-   I. “Anterior”, para voltar ao “item” anterior;
+   I. "Previous", to go back to the previous item;
 
-   II. “Salvar como Rascunho”, para que o “item” exibido tenha seu status alterado para “rascunho”;
+   II. "Next", to go to the following item.
 
-   III. “Atualizar”, para confirmar as alterações realizadas no “item” e ir para o próximo.
+   Changes are saved automatically, as the progress bar at the bottom shows.
 
-   ![Acesse o painel de controle](_assets\images\144.png)
+   ![Go to the dashboard](/_assets/images/144-en.png)
 
-### Adição em massa de arquivos
+### Bulk adding files
 
-> [!TIP] Consulte [Importando arquivos e anexos](/pt-br/importers#importar-arquivos-e-anexos) para aprender como inserir imagens em massa.
+> [!TIP] See [Import files and attachments](/importers#import-files-and-attachments) to learn how to add images in bulk.

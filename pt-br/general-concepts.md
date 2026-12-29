@@ -65,7 +65,7 @@ Cada metadado tem um conjunto de configurações possíveis. É um metadado obri
 
 É possível configurar metadados a nível de repositório, que serão herdados por todas coleções no repositório.
 
-> [Consulte a seção Coleções](#colecoes)
+> [Consulte a seção Coleções](#coleções)
 
 >  Também é possível "importar e exportar metadados predefinidos".
 
@@ -101,7 +101,7 @@ Cada objeto `Filter Types` possui suas próprias configurações e componentes d
 
 > `Filter Types` podem ser criados por meio de plug-ins e estender o conjunto padrão de tipos de filtros do Tainacan.
 
-Veja o artigo completo sobre uso dos **Filtros** [aqui](/pt-br/filtros). 
+Veja o artigo completo sobre uso dos **Filtros** [aqui](/pt-br/filters). 
 
 ## Taxonomias
 

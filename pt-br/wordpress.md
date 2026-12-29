@@ -14,9 +14,9 @@ Se preferir, você pode assistir os mesmos tutoriais em vídeo:
 
 Para iniciar, vamos até o link https://br.wordpress.org/download/ e vamos baixar o **wordpress** para **windows**.
 
-![](/_assets/images/wordpress_01.png)
+![](/_assets/images/wordpress_01-ptbr.png)
 
-Na figura acima, clique em **Baixar o WordPress 5.2.1** para fazer o download. Ao concluir o processo, vamos iniciar a instalação descompactando o arquivo baixado.
+Na figura acima, clique em **Baixar o WordPress** para fazer o download (o número da versão no botão muda a cada lançamento). Ao concluir o processo, vamos iniciar a instalação descompactando o arquivo baixado.
 
 <br><br>
 
@@ -86,13 +86,13 @@ Como é a primeira vez que abriremos o site, ele irá realizar as últimas confi
 
 <br><br>
 
-![](/_assets/images/wordpress_12.png)
+![](/_assets/images/wordpress_12-ptbr.png)
 
 Como já criamos o banco de dados, nós podemos clicar em **Vamos lá!** Para dar continuidade à instalação.
 
 <br><br>
 
-![](/_assets/images/wordpress_13.png)
+![](/_assets/images/wordpress_13-ptbr.png)
 
 Nesta tela, você deve inserir as seguintes informações:
 1. O nome do **banco** que você acabou de criar;
@@ -102,13 +102,13 @@ Nesta tela, você deve inserir as seguintes informações:
 
 <br><br>
 
-![](/_assets/images/wordpress_14.png)
+![](/_assets/images/wordpress_14-ptbr.png)
 
 No nosso caso, os dados ficaram como se vê na imagem acima. Ao final, clique no botão **Enviar**, no final da página.
 
 <br><br>
 
-![](/_assets/images/wordpress_15.png)
+![](/_assets/images/wordpress_15-ptbr.png)
 
 Essa tela informa que esta parte da instalação foi concluída. Clique no botão **Instalar**, conforme imagem acima.
 
@@ -116,13 +116,13 @@ Essa tela informa que esta parte da instalação foi concluída. Clique no botã
 
 ## Últimas informações ##
 
-![](/_assets/images/wordpress_16.png)
+![](/_assets/images/wordpress_16-ptbr.png)
 
 Se tudo der certo, esta tela surgirá. Aqui você irá definir dados como **Título do site**, **Nome de usuário** e **Senha** que serão utilizados para acessar o **Painel de Controle** (**admin**), **e-mail** do administrador do site e opção de **visibilidade** em sites como o **google**. Digite todos os campos da forma que achar melhor e em seguida, clique em **Instalar Wordpress**, no final da página.
 
 <br><br>
 
-![](/_assets/images/wordpress_17.png)
+![](/_assets/images/wordpress_17-ptbr.png)
 
 Tudo pronto. Agora o **Wordpress** está instalado. Clique em **Acessar** para visualizar o site.
 
@@ -130,19 +130,19 @@ Tudo pronto. Agora o **Wordpress** está instalado. Clique em **Acessar** para v
 
 ## O admin ##
 
-![](/_assets/images/wordpress_18.png)
+![](/_assets/images/wordpress_18-ptbr.png)
 
 A tela de login do **Painel de Controle** surgirá, como na imagem acima. Digite o **Nome de usuário** que escolheu e a **Senha** para poder acessar.
 
 <br><br>
 
-![](/_assets/images/wordpress_19.png)
+![](/_assets/images/wordpress_19-ptbr.png)
 
 Este é o **Painel de Controle** do **Wordpress**. Tudo o que há no site pode ser alterado nas opções deste painel. Para visualizar o site, clique no título escolhido, no topo, à esquerda, conforme marcado na imagem acima.
 
 <br><br>
 
-![](/_assets/images/wordpress_20.png)
+![](/_assets/images/wordpress_20-ptbr.png)
 **A home do wordpress**
 
 Pronto. Nas próximas vezes, caso prefira acessar diretamente o site, basta visitar o endereço `localhost/projeto_teste` (ou o nome escolhido).

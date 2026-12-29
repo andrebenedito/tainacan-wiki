@@ -73,7 +73,7 @@ Check on the [System Diagnostics Page](/optimization#system-check) if your serve
 
 If it still doesn't work, contact us on the list for analysis. Can you upload files to WordPress but not to Tainacan? What type of file format are you trying to upload? These are some information that can help us get started.
 
-Other questions can be found [here](/optimization#blindando-o-wordpress).
+Other questions can be found [here](/optimization#hardening-wordpress).
 
 ### Some error occurred in the process of importing or exporting items. What to do?
 

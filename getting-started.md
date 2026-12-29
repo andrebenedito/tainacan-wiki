@@ -111,7 +111,7 @@ But maybe I want to show a specific set of Categories on my homepage, and leave 
 
 ![Using the Terms List](/pt-br/_assets/gifs/getting-started-15.gif)
 
-All these Blocks have different displays and configurations. To better understand them, it is worth reading our [documentation](/#/gutenberg-blocks).
+All these Blocks have different displays and configurations. To better understand them, it is worth reading our [documentation](/gutenberg-blocks).
 
 ## Exploring Deeper
 

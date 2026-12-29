@@ -8,7 +8,7 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
 1. Acesse o painel de *Controle do WordPress*:
 
-   ![Acesse o painel de controle](\_assets\images\exportador_01.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\exportador_01.png)
 
    
 
@@ -86,7 +86,7 @@ Com o Tainacan é possível exportar suas coleções ou suas Taxonomias (Vocabul
 
 1. Acesse o “painel de controle” do WordPress; 
 
-   ![Acesse o painel de controle](\_assets\images\exportador_01.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\exportador_01.png)
 
 2. Na barra lateral esquerda, clique em “Tainacan”; 
 

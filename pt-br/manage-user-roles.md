@@ -2,9 +2,9 @@
 
 Desde a versão 0.15 do Tainacan, é possível configurar as **funções de usuários** no que diz respeito [às permisssões do Tainacan](/pt-br/capabilities.md). Assim fica fácil limitar o acesso de *Editores do Tainacan* à algumas configurações ou até mesmo dar para *Autores* do seu site WordPress algumas permissões de edição no painel administrativo do seu repositório.
 
-Esta função está disponibilizada pelo menu do plugin, que pode ser acessado no menu lateral do painel administrativo do WordPress:
+Esta função fica no menu do Tainacan, em "Outros" > "Funções de usuário":
 
-![Tela de Gestão de Funções de Usuários](/_assets/images/manage-user-roles-1.png)
+![Tela de Gestão de Funções de Usuários](/_assets/images/manage-user-roles-1-ptbr.png)
 
 Somente usuários que possuem a permissão de [Gerenciar Permissões de Usuários](/pt-br/capabilities#repositório-em-geral) poderão acessar esta tela.
 
@@ -16,26 +16,26 @@ Com esta divisão, seus usuários que possuírem apenas funções do Tainacan, n
 
 ## Editando uma Função de Usuário
 
-Ao clicar em *Editar* em qualquer uma das funções acima, a seguinte tela aparecerá:
+Ao clicar no ícone de lápis de qualquer uma das funções acima, a seguinte tela aparecerá:
 
-![Tela de Configuração de uma Função de Usuário, aba Repositório](/_assets/images/manage-user-roles-2.png)
+![Tela de Configuração de uma Função de Usuário, aba Repositório](/_assets/images/manage-user-roles-2-ptbr.png)
 
-Além do nome, é possível marcar nas caixas qual permissão está atribuida àquela função de usuário. Note que, como explicado na [página sobre permissões](/pt-br/capabilities), algumas permissões afetam outras. A permissão "Gerenciar Tainacan", neste caso, já concede à função todas as outras permissões por padrão.
+Além do nome, no campo "Nome do papel", é possível marcar nas caixas qual permissão está atribuida àquela função de usuário. Note que, como explicado na [página sobre permissões](/pt-br/capabilities), algumas permissões afetam outras. A permissão "Gerenciar o Tainacan", neste caso, já concede à função todas as outras permissões por padrão.
 
 Na aba "Coleções", podemos gerenciar não apenas permissões que afetam a todas as coleções, mas também especificar para certas coleções se haverá ou não uma permissão para aquela função:
 
-![Tela de Configuração de uma Função de Usuário, aba Coleções](/_assets/images/manage-user-roles-3.png)
+![Tela de Configuração de uma Função de Usuário, aba Coleções](/_assets/images/manage-user-roles-3-ptbr.png)
 
 Neste caso, qualquer permissão que for marcada para todas as coleções, afetará a permissão de mesmo nome ao se trocar para as coleções específicas.
 
 
 ## Criando funções do zero, ou a partir de outras
 
-![Criando uma função de usuário a partir de outra](/_assets/images/manage-user-roles-4.png ':size=220 :class=alignright')
+![Criando uma função de usuário a partir de outra](/_assets/images/manage-user-roles-4-ptbr.png ':size=220 :class=alignright')
 
-Pode ser desável criar uma função de usuário nova, com permisssões bem específicas. Neste caso, basta clicar em "Nova Função" no botão do canto superior esquerdo da tela de Funções do Usuário. Isto criará uma função limpa, sem nenhum permissão algum. 
+Pode ser desável criar uma função de usuário nova, com permisssões bem específicas. Neste caso, basta clicar no botão "Novo papel", ao lado do título da tela de Funções de usuário, e escolher "Em branco". Isto criará uma função limpa, sem nenhuma permissão. 
 
-Porém, se o que pretende-se é criar uma função com permissões muito parecidas das de um "Editor", salvas algumas exceções, um caminho mais simples pode ser feito: basta clicar na setinha para usar alguma função existente como *modelo*. A nova função agora terá as mesmas permissões que a modelo escolhida de início.
+Porém, se o que pretende-se é criar uma função com permissões muito parecidas com as de um "Tainacan Editor", salvas algumas exceções, um caminho mais simples pode ser feito: no mesmo menu do botão "Novo papel", em "Criar um papel baseado em:", escolha uma das funções do Tainacan como *modelo*. A nova função agora terá as mesmas permissões que a modelo escolhida de início.
 
 ## Configurando permissões específicas
 

@@ -17,7 +17,7 @@ Para apresentar vários termos em sequência e ainda dar um ar mais "dinâmico" 
 
 ### Configurações Iniciais do Bloco
 
-![Selecionando os termos no bloco](_assets/gifs/blocks-terms-carousel-1.gif)
+![Selecionando os termos no bloco](/_assets/gifs/blocks-terms-carousel-1-ptbr.gif)
 
 Para começar, escolha a Taxonomia de onde serão carregados os termos. Feito isto, escolha os termos que serão adicionados ao bloco. Você adiciona termos através do modal e os remove na própria lista, clicando no botão com "X" que aparece acima do termo inserido.
 
@@ -25,17 +25,17 @@ Com os termos carregadas, você pode notar que o carrossel não se move. Na verd
 
 ### Modos de Visualização do Termo
 
-![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-terms-carousel-2.gif)
+![Vendo o carrossel em ação no tema](/_assets/gifs/blocks-terms-carousel-2-ptbr.gif)
 
-Por padrão o Carrossel de Termos, assim com o [Carrossel de Coleções](/pt-br/blocks-collections#carrossel-de-coleções), vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da lista deste termo. Assim, o bloco te apresenta uma prévia de como é aquela listagem. Se ao invés da **Grade de Itens** você desejar exibir a **Imagem do Termo**, basta trocar nas configurações do bloco na barra lateral do editor.
+Por padrão o Carrossel de Termos, assim com o [Carrossel de Coleções](/pt-br/blocks-collections#carrossel-de-coleções), vai parecer bem diferente do [Carrossel de Itens](/pt-br/blocks-items#carrossel-de-itens), pois três imagens aparecem em cada unidade do carrossel. Estas imagens são de Itens, na verdade, os três primeiros itens da lista deste termo. Assim, o bloco te apresenta uma prévia de como é aquela listagem. Se ao invés da **Grade de Itens** você desejar exibir a **Miniatura** do termo, basta trocar nas configurações do bloco na barra lateral do editor.
 
 ### Opções do Carrossel
 
 Como em outros blocos, você pode escolher exibir ou não o nome do termo abaixo da imagem. As demais opções disponiveis pelo carrossel estão relacionadas à sua reprodução. São elas:
 
-- Loop Slides - Fazer com que, ao atingir o final da lista, o carrossel volte para o início;
-- Auto Play - Reproduzir automaticamente o carrossel;
-- Intervalo de tempo entre cada troca de termo;
+- "Fazer loop do último item para o primeiro" - Fazer com que, ao atingir o final da lista, o carrossel volte para o início;
+- "Auto Play" - Reproduzir automaticamente o carrossel;
+- Intervalo, em segundos, entre cada troca de termo;
 - Posição das Setas: De que maneira as setas de navegação do carrossel devem estar dispostas;
 
 <br>
@@ -55,7 +55,7 @@ Para começar, escolha a Taxonomia de onde serão carregados os termos. Feito is
 
 Com os itens carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo.
 
-![Configurações Iniciais do Bloco](/_assets/gifs/blocks-terms-list-1.gif)
+![Configurações Iniciais do Bloco](/_assets/gifs/blocks-terms-list-1-ptbr.gif)
 
 ### Configurações da Exibição de Termos
 
@@ -69,6 +69,6 @@ O modo padrão é a grade de termos, que mostrará as imagens dos termos (185px 
 
 #### ** Lista de Termos **
 
-A lista de termos permite uma visão mais simplificada, com imagens menores (54px _x_ 54px) e os nomes ao lado. Neste modo, você pode escolher não mostrar a imagem, o ideal para termos que não possuem imagens.
+A lista de termos permite uma visão mais simplificada, com imagens menores (54px _x_ 54px) e os nomes ao lado. Neste modo, a opção "Imagem" permite não mostrar a imagem, o ideal para termos que não possuem imagens. Ela só aparece no modo lista.
 
 <!-- tabs:end -->

@@ -1,71 +1,65 @@
-> [!NOTE] This page is in *Brazilian Portuguese* only so far. **If you can, please help us translate it to *English*.**
-
 # Facets Blocks
 
-As **Facetas** são uma boa maneira oferecer uma visão dos seus itens a partir de uma filtragem. No Tainacan, chamamos de _faceta_ uma listagem de itens que se encontra filtrada por algum valor de metadado. Por exemplo, se uma coleção tem um metadado _Gênero Musical_, então os itens da mesma podem ter neste metadado valores como "Rock", "MPB", "Funk", "Rock Alternativo"... Se existe um metadado _Nacionalidade_, então provavelmente os possíveis valores do metadado serão "Argentino", "Brasileiro", "Chileno"... E ao criarmos um filtro para estes metadados, temos a visão de quantos itens possuem cada um destes atributos. Estas são _facetas da lista de itens_. 
+**Facets** are a good way to offer a view of your items through filtering. In Tainacan, we call a _facet_ a list of items filtered by some metadatum value. For example, if a collection has a _Music Genre_ metadatum, its items may have values such as "Rock", "MPB", "Funk", "Alternative Rock"... If there is a _Nationality_ metadatum, the possible values will probably be "Argentinian", "Brazilian", "Chilean"... And when we create a filter for these metadata, we see how many items have each of these attributes. These are _facets of the items list_.
 
-No caso de metadados tipo Taxonomia, isto ganha uma nova dimensão, já que os termos (os possíveis valores deste metadado) possuem imagem, descrição e uma [página especial própria no Tainacan](/pt-br/tainacan-pages#páginas-de-itens-de-um-termo), que lista todos os itens que possuem aquele termo. Com isto, pode-se criar o conceito de "Exposições" ou "Coleções Virtuais", que agregam itens de mais de uma coleção com atributos em comum a partir de uma taxonomia.
+For Taxonomy metadata, this gains a new dimension, since terms (the possible values of this metadatum) have an image, a description and a [special page of their own in Tainacan](/tainacan-pages#term-item-pages), which lists all items that have that term. This makes it possible to create "Exhibitions" or "Virtual Collections", which bring together items from more than one collection with attributes in common through a taxonomy.
 
-Para exibir estes tipo de listagem, usam-se os blocos de faceta, que além do link para a listagem filtrada, nos mostram quantos itens aquela faceta possui.
+To show this kind of list, we use facet blocks, which, besides the link to the filtered list, show how many items each facet has.
 
-> [!NOTE] Observe que os Blocos de Facetas são diferentes dos [Blocos de Termos](/pt-br/blocks-terms), pois nem toda faceta precisa ser de uma Taxonomia. Posso ter uma faceta que mostra por exemplo, itens por um atributo de data _Ano de Criação_. Neste caso os nomes das facetas seriam "1999", "2001", "2005"... Outra diferença importante é que nos Blocos de Termos, podemos mostrar termos que ainda não possuem nenhum item associado a ele. Já nas facetas, mostramos aquelas que já são usadas por algum item.
+> [!NOTE] Note that Facets Blocks are different from [Terms Blocks](/blocks-terms), because not every facet needs to come from a Taxonomy. I can have a facet that shows, for example, items by a date attribute such as _Year of Creation_. In this case the facet names would be "1999", "2001", "2005"... Another important difference is that in Terms Blocks we can show terms that have no item associated with them yet. In facets, we only show those already used by some item.
 
-Atualmente o Tainacan oferece um bloco de faceta:
+Tainacan currently offers one facet block:
 
-1. [Lista de Facetas](#lista-de-facetas)
-
+1. [Facets List](#facets-list)
 
 ---------
 
+## Facets List
 
-## Lista de Facetas
+### Initial Block Settings
 
-### Configurações Iniciais do Bloco
+To start, click "Select facets" and choose the source to search for metadata. You can search both repository-level metadata and those of a specific collection. Then the metadata of that source are listed. Now choose from which of them the related facets should be loaded. If you choose a Taxonomy metadatum, the images set for the terms appear and, with the "Link term facets to term page" option on, the links lead to the [Term Items List](/tainacan-pages#term-item-pages). Otherwise, there are no images and the links lead to a filtered version of the [Collection Items List](/tainacan-pages#collection-item-pages) or of the [Repository Items List](/tainacan-pages#repository-items-page).
 
-Para começar, escolha a origem da busca por metadados. Você pode procurar tanto por metadados nível repositório quando de uma coleção específica. Feito isto, serão listados os metadados daquela fonte. Agora escolha de qual deles deverão ser carregadas as facetas relacionadas. Se a sua escolha for um metadado tipo Taxonomia, aparecerão as imagens configuradas para os termos e os links levarão para a [Lista de Itens do Termo](/pt-br/tainacan-pages#páginas-de-itens-de-um-termo). Caso contrário, não haverão imagens e os links levarão para uma versão filtrada da [Lista de Itens da Coleção](/pt-br/tainacan-pages#páginas-de-itens-de-uma-coleção) ou da [Lista de Itens do Repositório](/pt-br/tainacan-pages#página-de-items-do-repositório).
+![Initial Block Settings](/_assets/gifs/blocks-facets-list-1-en.gif)
 
-![Configurações Iniciais do Bloco](/pt-br/_assets/gifs/blocks-facets-list-1.gif)
+With the facets loaded, we can make some settings available in the side panel while the block is active.
 
-Com as facetas carregadas, podemos realizar algumas configurações que estão disponíveis no painel lateral, quando estamos com o bloco ativo.
+![List of Facets Block settings](/_assets/images/blocks_facets_list_1-en.png ':size=200 :class=alignright')
 
-![Lista de Configurações do Bloco Facetas](/pt-br/_assets/images/blocks_facets_list_1.png ':size=200 :class=alignright')
+### General Facets Settings
 
-### Configurações do Gerais das Facetas
-
-Por padrão, são carregadas apenas 12 facetas no seu bloco. Para carregar mais facetas por vez, aumente o **Número Máximo de Facetas** no painel lateral. Também pode-se mostrar um **botão de "Carregar Mais Facetas"** logo abaixo da lista, que fará uma nova requisição e incrementará a lista atual (note que apesar de exibido no editor, este botão terá efeito apenas no documento publicado ou pré-visualizado). Caso queira oferecer uma busca textual simples, habilite a opção de **Mostrar Barra de Busca**.
+By default, only 12 facets are loaded in your block. To load more facets at a time, increase the **Maximum number of facets** in the side panel. You can also turn on the **Display load more** option, which places a button with an arrow right below the list; it makes a new request and adds to the current list (note that although it is shown in the editor, this button only works in the published or previewed document). If you want to offer a simple text search, enable the **Display search bar** option.
 
 <div style="max-width: calc(100% - 240px);">
 
-![Configurando o carregamento de facetas](/pt-br/_assets/gifs/blocks-facets-list-2.gif)
+![Setting up how facets are loaded](/_assets/gifs/blocks-facets-list-2-en.gif)
 
 </div>
 
-No caso de facetas oriundas de metadados tipo Taxonomia, são carregas facetas de qualquer termo que seja valor em algum item. Pode ser desejado, porém, que só sejam mostradas facetas de termos **filhos de um termo em específico**, ou apenas termos raiz, aqueles que **não são filhos de nenhum outro termo**. Para configurar isso, pode-se selecionar o **Termo Pai** no painel lateral.
+For facets from Taxonomy metadata, facets of any term that is a value in some item are loaded. You may want, though, to show only facets of terms that are **children of a specific term**, or only root terms, those that **are not children of any other term**. To set this up, use the **Select parent term** button in the side panel.
 
-### Opções de Exibição das Facetas
+### Facets Display Options
 
-Este bloco oferece três modos de visualização. Para todos eles é possível habilitar ou não a opção de mostrar a contagem de itens ao lado do nome da faceta.
-
+This block offers three view modes. In all of them you can choose whether to show the item count next to the facet name.
 
 <!-- tabs:start -->
 
-#### ** Grade de Facetas **
+#### ** Facets Grid **
 
-O modo padrão é a grade de facetas, que mostrará as miniaturas das facetas (185px _x_ 185px) relacionadas a termos de taxonomias, com seus nomes e número de itens abaixo. Neste modo, você pode configurar se deve ou não ser mostrado a imagem da faceta e se deseja um espaço maior entre as facetas. Lembrando que quanto maior o espaçamento, menos facetas cabem por linha.
+The default mode is the facets grid, which shows the thumbnails of facets (185px _x_ 185px) related to taxonomy terms, with their names and number of items below. In this mode, you can choose the label style, place the name inside the image, set the number of columns and increase the space between facets. Remember that the more spacing, the fewer facets fit per line.
 
-![Configurando o bloco no modo grade](/pt-br/_assets/gifs/blocks-facets-list-3.gif)
+![Setting up the block in grid mode](/_assets/gifs/blocks-facets-list-3-en.gif)
 
-#### ** Lista de Facetas **
+#### ** Facets List **
 
-A lista de facetas permite uma visão mais simplificada, com miniaturas menores (54px _x_ 54px) e os nomes ao lado. Neste modo, você pode escolher não mostrar a miniatura, o ideal para facetas que não possuem imagens. 
+The facets list gives a simpler view, with smaller thumbnails (54px _x_ 54px) and the names beside them. In this mode, the "Image" option lets you hide the thumbnail, which is ideal for facets without images.
 
-![Configurando o bloco no modo lista](/pt-br/_assets/gifs/blocks-facets-list-4.gif)
+![Setting up the block in list mode](/_assets/gifs/blocks-facets-list-4-en.gif)
 
-#### ** Nuvem de Facetas **
+#### ** Facets Cloud **
 
-Por fim, o bloco de facetas possui um modo especial, inspirado nas _nuvens de tags_ frequentemente vistas em blogs. Com ele, a lista de facetas é mostrada centralizada e cada faceta tem um tamanho de fonte ajustado segundo uma razão de quantos itens estão associados à ela. Assim, facetas com vários itens tem proporcionalmente maior destaque. Esta proporção pode ser ajustada no painel lateral ao lado, na opção **Taxa de Crescimento** das configurações da nuvem.
+Finally, the facets block has a special mode, inspired by the _tag clouds_ often seen on blogs. With it, the facets list is shown centered and each facet has a font size adjusted according to how many items are associated with it. So facets with many items get proportionally more prominence. This ratio can be adjusted in the side panel, in the **Growth rate for facets according to items count.** option.
 
-![Configurando o bloco no modo nuvem](/pt-br/_assets/gifs/blocks-facets-list-5.gif)
+![Setting up the block in cloud mode](/_assets/gifs/blocks-facets-list-5-en.gif)
 
 <!-- tabs:end -->
-

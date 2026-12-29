@@ -2,7 +2,7 @@
 
 Since Tainacan `1.0.0` Administrators or user with the `tnc_rep_edit_users` capability can style certain aspects of the Tainacan Admin Appearance in an advanced *per-user-role* basis. This means mostly hiding elements, controlling certain default features (such as the presence of the WordPress Admin menu) and dashboard cards.
 
-![Screenshot of the user edit role form, with the Admin Appearance page](./_assets/images/admin-appearance-1.png)
+![Screenshot of the user edit role form, with the Admin Appearance page](/_assets/images/admin-appearance-1-en.png)
 
 As explained in our [Roles and Capabilities](./manage-user-roles.md) page, you can edit a User Role by accessing Tainacan Admin menu -> "Others" -> "User Roles". From the Roles list, you select to edit the desired role. The options stored in the "Repository" and "Collection" tabs have a more strict control on the access and modifiability of certain Tainacan data, however there are certain cases where you'll want to tweak things in a more aesthetic way.
 
@@ -124,7 +124,7 @@ Options related to the item page inside the admin. Most of this exist to make a 
 
 Here is an example of how far you can get with customizations as the ones mentioned above:
 
-![Screenshot of the item edit form with the Admin Appearance tweaked to a tabbed layout with cleaner menus](./_assets/images/admin-appearance-2.png)
+![Screenshot of the item edit form with the Admin Appearance tweaked to a tabbed layout with cleaner menus](/_assets/images/admin-appearance-2-en.png)
 
 > [!WARNING]
 > As much powerful as these settings are, we advice to use it carefully. For starters, as we mentioned, some options conflict with each other or with existing controls (collection-level settings, user-role-level capabilities), which may put you into confusing situations. Also deviating from the original UI for some users and not for others may implicate in having to educate users in different ways according to their profile. The navigation features are specially risky because they affect how part of the browsing flow was originally planned in the Admin. Some of the options above are even a bit experimental, which means we may consider changing it in the future. 

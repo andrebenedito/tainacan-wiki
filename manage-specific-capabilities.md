@@ -1,19 +1,15 @@
-> [!NOTE] This page is in *Brazilian Portuguese* only so far. **If you can, please help us translate it to *English*.**
-
 # Manage Specific Capabilities
 
-A partir da versão 0.15 do Tainacan, ao acessar o Painel Administrativo do Tainacan, é possível acessar, tanto a nível repositório, quanto a nível de uma coleção, a tela de configuração de Permisssões:
+Since Tainacan version 0.15, in the Tainacan Admin Panel you can open the Capabilities settings screen, both at the repository level and at the level of a collection:
 
-> [!NOTE]
-> Inserir captura de tela
+![Capabilities screen related to a collection.](/_assets/images/manage-specific-capabilities-1-en.png)
 
-Nesta tela, estão listadas todas as permissões que de alguma maneira tem haver com aquele repositório ou com aquela coleção. Pode-se também filtrar a lista por funções de usuário que possuam aquela permissão.
+This screen lists every capability that is in some way related to that repository or that collection. You can also filter the list by the user roles that have each capability.
 
-Editando uma permissão, pode-se ver quais funções a possuem. As funções são separadas em dois grupos: 
- * **Funções herdadas** são aquelas que não possuem especificamente esta permissão, porém possuem uma outra permissão, de importância maior, que afeta esta permissão. Por exemplo, Administradores costumam ter a permissão "Gerenciar Tainacan", que os dispensa de te qualquer outra permissão configurada, já que esta permissão garante o acesso de todas as outras. Para remover este tipo de permissão, é preciso desmarcar a permissão de maior peso primeiro, para depois configurar quais específicas devem ter.
- * **Funções associadas** são as que de fato podem ser associadas ou não para esta permissão.
+When you edit a capability, you can see which roles have it. Roles are split into two groups:
+ * **Inherited roles** are those that do not have this capability specifically, but have another, more important capability that covers it. For example, Administrators usually have the "Manage Tainacan" capability, which makes any other capability unnecessary, since it grants access to all the others. To remove this kind of capability, you first need to uncheck the more important capability, and then set which specific ones the role should have.
+ * **Associated roles** are those that can actually be associated, or not, with this capability.
 
-> [!NOTE]
-> Inserir captura de tela
+![Editing the roles associated with a specific capability.](/_assets/images/manage-specific-capabilities-2-en.png)
 
-Para ter acesso à estas telas, é preciso que o usuário tenha uma função com a permissão [Gerenciar Permissões de Usuários](capabilities#repositório-em-geral) ou [Gerenciar Permissões de Usuários da Coleção](capabilities#coleção)
+To reach these screens, the user needs a role with the [Manage Users](/capabilities#repository-in-general) or [Edit users permissions](/capabilities#collection) capability.

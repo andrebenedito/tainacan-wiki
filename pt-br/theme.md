@@ -16,7 +16,7 @@ Além de inserir um novo campo no seu painel administrativo do _WordPress_, onde
 
 Desenvolver um tema compatível não é complicado e também não precisa ser feito do zero, já que muitos podem ser gerados a partir de [temas filhos](https://codex.wordpress.org/pt-br:Temas_Filhos "ingnore") de outros já existentes. Aqui na Wiki temos [uma sessão inteira](/dev/creating-compatible-themes.md) dedicada a ensinar isto para desenvolvedores.
 
-Atualmente existe um tema desenvolvido pela comunidade do Tainacan e publicado no [repositório oficial do WordPress](https://br.wordpress.org/themes/). Os demais estão disponíveis via GitHub. Para instalar temas, acesse o painel de instalação de temas do WordPress e siga os passos na [seção de instalação](gerir-temas-no-wordpress).
+Atualmente existe um tema desenvolvido pela comunidade do Tainacan e publicado no [repositório oficial do WordPress](https://br.wordpress.org/themes/). Os demais estão disponíveis via GitHub. Para instalar temas, acesse o painel de instalação de temas do WordPress e siga os passos na [seção de instalação](#gerir-temas-no-wordpress).
 
 ### Tainacan Interface
 
@@ -42,7 +42,15 @@ Este é o tema padrão do projeto Tainacan e está disponível nos repos oficiai
 - Blocos Gutenberg padrão estilizados de acordo com a identidade visual do tema;
 - Suporte a barra lateral;
 
-![Algumas telas do Tema Tainacan Interface](/_assets/gifs/themes-tainacan-interface.gif)
+![Algumas telas do Tema Tainacan Interface](/_assets/gifs/themes-tainacan-interface-ptbr.gif)
+
+A ordem das seções da página do item é escolhida em **Aparência → Personalizar → Tainacan single item pages → Elementos e layout da página de item**, na opção **"Ordem das seções na tela."**. Há três layouts:
+
+![As três ordens de seções da página do item no tema Tainacan Interface: Documento - Anexos - Metadados, Metadados - Documento - Anexos e Documento - Metadados - Anexos](/_assets/images/tema-tainacan-interface-layouts-ptbr.png)
+
+A mudança aparece na prévia ao lado e vale depois de clicar em "Publicar":
+
+![Personalizar aberto em Elementos e layout da página de item, com a opção Ordem das seções na tela em destaque](/_assets/images/tema-tainacan-interface-ordem-secoes-ptbr.png)
 
 ### Blocksy
 
@@ -81,7 +89,7 @@ Este tema WordPress foi desenvolvido por uma equipe de voluntários vinculados a
 - Carrossel de notícias na página inicial;
 - Customização de sessões da página inicial via plugins;
 
-![Algumas telas do Tema IDG-WP](/_assets/gifs/themes-idg-wp.gif)
+![Algumas telas do Tema IDG-WP](/_assets/gifs/themes-idg-wp-ptbr.gif)
 
 ### Veganos (Tema Filho)
 
@@ -95,7 +103,7 @@ Criado para o projeto [Covid-19 - UnB em Ação](http://repositoriocovid19.unb.b
 - Integração padrão com abarra de links e acessibilidade do Governo Federal;
 - Integração com a barra de menus da UnB (caso não queira usar ela, basta puxar da [branch 'not-unb'](https://github.com/tainacan/tainacan-unb-covid-19/tree/not-unb ":ignore") do GitHub);
 
-![Algumas telas do Tema Veganos](/_assets/gifs/themes-veganos.gif)
+![Algumas telas do Tema Veganos](/_assets/gifs/themes-veganos-ptbr.gif)
 
 ### Rife Free (Tema Filho)
 
@@ -108,13 +116,13 @@ Este é um [tema filho](https://github.com/tainacan/rife-free-child ":ignore") d
 - Animações e efeitos de transição;
 - Listagem de posts em formado de blocos, opcionalmente em uma lista de três colunas;
 
-![Algumas telas do Tema Rife Free](/_assets/gifs/themes-rife-free.gif)
+![Algumas telas do Tema Rife Free](/_assets/gifs/themes-rife-free-ptbr.gif)
 
 ### Twenty Twenty (Tema Filho)
 
 Todo ano o WordPress lança um "tema oficial", que vem ativado por padrão em suas instalações e que costuma ter um design popular, com boa aplicação dos blocos gutenberg além de testes de acessibilidade e responsibidade. Criamos, para validar nossos testes com o plugin, um tema filho do [TwentyTweny](https://wordpress.org/themes/twentytwenty/ ":ignore"), disponível [neste link](https://github.com/tainacan/TwentyTwentyChild ":ignore").
 
-![Algumas telas do Tema Twenty Twenty](/_assets/gifs/themes-twentytwenty.gif)
+![Algumas telas do Tema Twenty Twenty](/_assets/gifs/themes-twentytwenty-ptbr.gif)
 
 ---
 

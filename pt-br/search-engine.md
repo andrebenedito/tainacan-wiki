@@ -1,6 +1,6 @@
 # Mecanismo de Busca
 
-Em adição à [busca facetada](faceted-search.md), que permite os usuários filtrar itens por metadados específicos,o Tainacan ainda permite uma busca textual livre.
+Em adição à [busca facetada](/pt-br/blocks-facets), que permite os usuários filtrar itens por metadados específicos,o Tainacan ainda permite uma busca textual livre.
 
 Por padrão, ao usar a opção de busca textual livre, o WordPress busca somente dentro do Título (post_title) e Descrição (post_content). Essa opção é claramente limitada, dessa forma discutimos aqui a abordagem que o Tainacan utiliza para lidar com essa limitação.
 

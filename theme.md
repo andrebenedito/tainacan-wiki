@@ -8,7 +8,7 @@ One of the reasons why _WordPress_ is so famous and versatile is its diversity o
 On this page we talk about:
 
 - What are [the themes that offer the best compatibility](#compatible-themes) for Tainacan and,
-- [How to install and manage themes](#manage-themes) in your _WordPress_.
+- [How to install and manage themes](#manage-themes-on-wordpress) in your _WordPress_.
 
 ## Compatible Themes
 
@@ -16,7 +16,7 @@ Besides inserting a new field in your _WordPress_ admin panel, where you access 
 
 Developing a compatible theme is not complicated and also does not need to be done from scratch, since many can be generated from [child themes](https://developer.wordpress.org/themes/advanced-topics/child-themes/) of others that already exist. Here on the Wiki we have [an entire session](/dev/creating-compatible-themes.md) dedicated to teaching this to developers.
 
-Currently, there is a theme developed by the Tainacan community and published in [WordPress official repository](https://wordpress.org/themes/). The others are available via GitHub. To install themes, access the WordPress theme installation panel and follow the steps in the [installation section](manage-themes).
+Currently, there is a theme developed by the Tainacan community and published in [WordPress official repository](https://wordpress.org/themes/). The others are available via GitHub. To install themes, access the WordPress theme installation panel and follow the steps in the [installation section](#manage-themes-on-wordpress).
 
 ### Tainacan Interface
 
@@ -42,7 +42,15 @@ This is the standard theme of the Tainacan project and is available in the offic
 - Standard Gutenberg blocks stylized according to the visual identity of the theme;
 - Sidebar support;
 
-![Some screens of the Tainacan Interface theme](/pt-br/_assets/gifs/themes-tainacan-interface.gif)
+![Some screens of the Tainacan Interface theme](/_assets/gifs/themes-tainacan-interface-en.gif)
+
+The order of the item page sections is chosen in **Appearance → Customize → Tainacan single item pages → Items page layout and elements**, in the **"Layout sections order."** option. There are three layouts:
+
+![The three section orders of the item page in the Tainacan Interface theme: Document - Attachments - Metadata, Metadata - Document - Attachments and Document - Metadata - Attachments](/_assets/images/tema-tainacan-interface-layouts-en.png)
+
+The change shows in the preview beside it and takes effect after clicking "Publish":
+
+![Customize open in Items page layout and elements, with the Layout sections order option highlighted](/_assets/images/tema-tainacan-interface-ordem-secoes-en.png)
 
 ### Blocksy
 
@@ -67,7 +75,7 @@ The second most recommended that we mention here is not a child theme, but a pop
 - Automatic "More" dropdown button added to menu when number of items doesn't fit into current screen;
 - Many other layout options available thanks to the theme features;
 
-![Some screens from Blocksy theme](/pt-br/_assets/gifs/themes-blocksy.gif)
+![Some screens from Blocksy theme](/_assets/gifs/themes-blocksy-en.gif)
 
 ### Identidade do Governo (IDG-WP)
 
@@ -81,7 +89,7 @@ This WordPress theme was developed by a team of volunteers linked to the former 
 - News carousel on the home page;
 - Customization of sessions on the home page via plugins;
 
-![Some screens from IDG-WP theme](/pt-br/_assets/gifs/themes-idg-wp.gif)
+![Some screens from IDG-WP theme](/_assets/gifs/themes-idg-wp-en.gif)
 
 ### Veganos (Child Theme)
 
@@ -95,7 +103,7 @@ Created for the project [Covid-19 - UnB in Action](http://repositoriocovid19.unb
 - Standard integration with the Federal Government's link holder and accessibility;
 - Integration with the UnB menu bar (if you don't want to use it, just pull from the [branch 'not-unb'](https://github.com/tainacan/tainacan-unb-covid-19/tree/not-unb ":ignore") of GitHub);
 
-![Some screens from Veganos theme](/pt-br/_assets/gifs/themes-veganos.gif)
+![Some screens from Veganos theme](/_assets/gifs/themes-veganos-en.gif)
 
 ### Rife Free (Child theme)
 
@@ -108,13 +116,13 @@ This is a [child theme](https://github.com/tainacan/rife-free-child ":ignore") f
 - Animations and transition effects;
 - List of posts in blocks, optionally in a list of three columns;
 
-![Algumas telas do Tema Rife Free](/pt-br/_assets/gifs/themes-rife-free.gif)
+![Some screens from Rife Free theme](/_assets/gifs/themes-rife-free-en.gif)
 
 ### Twenty Twenty (Child theme)
 
 Every year WordPress releases an "official theme", which is activated by default in its installations and usually has a popular design, with good application of gutenberg blocks in addition to accessibility and responsiveness tests. To validate our tests with the plugin, we created a child theme of [TwentyTweny](https://wordpress.org/themes/twentytwenty/ ":ignore"), available [at this link](https://github.com/tainacan/TwentyTwentyChild ":ignore").
 
-![Algumas telas do Tema Twenty Twenty](/pt-br/_assets/gifs/themes-twentytwenty.gif)
+![Some screens from Twenty Twenty theme](/_assets/gifs/themes-twentytwenty-en.gif)
 
 ---
 

@@ -19,23 +19,23 @@ Os *“termos”* podem ter hierarquia, o que significa que quando você procura
 
 1. Acesse o painel de controle do WordPress;
 
-   ![Acesse o painel de controle](\_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em Tainacan;
 
-   ![Acesse o painel de controle](\_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](\_assets\images\051.png)
 
 3. Clique em *“Taxonomias”;* 
 
-   ![Acesse o painel de controle](\_assets\images\093.png)
+   ![Tela inicial do Tainacan com “Taxonomias” destacado no cartão Repositório](\_assets\images\093.png)
 
 4. Clique em *“Nova Taxonomia”*; 
 
-   ![Acesse o painel de controle](\_assets\images\094.png)
+   ![Lista de taxonomias com o botão “Nova Taxonomia” destacado](\_assets\images\094.png)
 
 5. Preencha os campos desejados. Os *“termos”* ficam na mesma tela, na área *“Termos”*: 
 
-   ![Acesse o painel de controle](\_assets\images\095.png)
+   ![Formulário de criação de taxonomia, com nome, descrição, slug, status e a área Termos](\_assets\images\095.png)
 
    a) **“Nome”**: nome da *“taxonomia”*; 
 
@@ -61,17 +61,17 @@ Os *“termos”* podem ter hierarquia, o que significa que quando você procura
 
 6. Em seguida, na área “Termos”, clique em “Novo Termo” 
 
-   ![Acesse o painel de controle](\_assets\images\096.png)
+   ![Edição da taxonomia Categorias com a área Termos destacada](\_assets\images\096.png)
 
 ### Criar Termos
 
 1.Clique em “Novo Termo”. Para criar vários de uma vez, use “Múltiplos termos”;
 
-![Acesse o painel de controle](\_assets\images\097.png)
+![Edição da taxonomia com o botão “Novo Termo” destacado](\_assets\images\097.png)
 
 2.Preencha os campos a seguir de acordo com cada “termo” a ser criado:
 
-![Acesse o painel de controle](\_assets\images\098.png)
+![Janela “Criar um termo novo”, com nome, imagem, descrição, termo pai e página de capa](\_assets\images\098.png)
 
 a. **“Imagem”**: É possível adicionar uma imagem que aparece na visualização do “termo” de uma “taxonomia”, dependendo das configurações e do tema adotado. O tema padrão do Tainacan exibe essa imagem na página do “termo da taxonomia”;
 
@@ -108,15 +108,15 @@ A partir da versão 1.0, é possível usar uma taxonomia para classificar as pr�
 
 1. Acesse o “painel de controle” do WordPress; 
 
-   ![Acesse o painel de controle](\_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em “Tainacan”; 
 
-   ![Acesse o painel de controle](\_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](\_assets\images\051.png)
 
 3. Clique em “Taxonomias”; 
 
-   ![Acesse o painel de controle](\_assets\images\093.png)
+   ![Tela inicial do Tainacan com “Taxonomias” destacado no cartão Repositório](\_assets\images\093.png)
 
 4. Clique na “taxonomia” desejada na “lista de taxonomias”:
 
@@ -128,29 +128,29 @@ A partir da versão 1.0, é possível usar uma taxonomia para classificar as pr�
 
 1.Acesse o “painel de controle” do WordPress;
 
-![Acesse o painel de controle](\_assets\images\050.png)
+![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2.Na barra lateral esquerda, clique em “Tainacan”;
 
-![Acesse o painel de controle](\_assets\images\051.png)
+![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](\_assets\images\051.png)
 
 3.Clique em “Taxonomias”;
 
-![Acesse o painel de controle](\_assets\images\093.png)
+![Tela inicial do Tainacan com “Taxonomias” destacado no cartão Repositório](\_assets\images\093.png)
 
 4.Clique na “taxonomia” desejada na “lista de taxonomias”;
 
 5.Localize o “termo” na área “Termos”;
 
-![Acesse o painel de controle](\_assets\images\096.png)
+![Edição da taxonomia Categorias com a área Termos destacada](\_assets\images\096.png)
 
 6.Na “lista de termos”, passe o mouse sobre o termo desejado e clique no “ícone de Lápis” à direita para abrir os campos de edição deste “termo”;
 
-![Acesse o painel de controle](\_assets\images\099.png)
+![Lista de termos com o ícone de lápis de um termo destacado](\_assets\images\099.png)
 
 7.Altere os campos desejados;
 
-![Acesse o painel de controle](\_assets\images\099.png)
+![Lista de termos com o ícone de lápis de um termo destacado](\_assets\images\099.png)
 
 8.Clique em:
 
@@ -166,19 +166,19 @@ A partir da versão 1.0, é possível usar uma taxonomia para classificar as pr�
 
 1. Acesse o “painel de controle” do WordPress;
 
-   ![Acesse o painel de controle](\_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em “Tainacan”;
 
-   ![Acesse o painel de controle](\_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](\_assets\images\051.png)
 
 3. Clique em “Taxonomias”;
 
-   ![Acesse o painel de controle](\_assets\images\093.png)
+   ![Tela inicial do Tainacan com “Taxonomias” destacado no cartão Repositório](\_assets\images\093.png)
 
 4. Clique no “ícone lixeira” à direita na “taxonomia” que você deseja apagar;
 
-![Acesse o painel de controle](\_assets\images\102.png)
+![Lista de taxonomias com o ícone de lixeira de uma taxonomia destacado](\_assets\images\102.png)
 
 !>**Atenção**: um aviso será exibido para confirmar esta ação. A “exclusão da taxonomia” implica, também, na “exclusão das informações” em “metadados”, “itens” e “coleções” que usam esta “taxonomia”. Exclua a “taxonomia” somente se tiver certeza de que não haverá perdas graves de informação. Consulte Registro de Atividades para saber mais.
 
@@ -186,20 +186,20 @@ A partir da versão 1.0, é possível usar uma taxonomia para classificar as pr�
 
 1.Acesse o “painel de controle” do WordPress;
 
-![Acesse o painel de controle](\_assets\images\050.png)
+![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2.Na barra lateral esquerda, clique em “Tainacan”;
 
-![Acesse o painel de controle](\_assets\images\051.png)
+![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](\_assets\images\051.png)
 
 3.Clique em “Taxonomias”;
 
-![Acesse o painel de controle](\_assets\images\093.png)
+![Tela inicial do Tainacan com “Taxonomias” destacado no cartão Repositório](\_assets\images\093.png)
 
 4.Clique na “taxonomia” desejada na “lista de taxonomias”;
 
 5.Na área “Termos”, passe o mouse sobre o “termo” que você deseja apagar e clique no “ícone lixeira” à direita;
 
-![Acesse o painel de controle](\_assets\images\101.png)
+![Lista de termos com o ícone de lixeira de um termo destacado](\_assets\images\101.png)
 
 !>Atenção: um aviso será exibido para confirmar esta ação. A “exclusão do termo” implica também na “exclusão deste valor” em “metadados”, “itens” e “coleções” que usam esta “taxonomia”.

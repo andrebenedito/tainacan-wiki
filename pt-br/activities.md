@@ -6,7 +6,7 @@ Todas as ações realizadas no Tainacan são registradas e podem ser consultadas
 
 Ao clicar em “Ver alterações”, em uma “atividade”, é exibida uma janela com:
 
-![Acesse o painel de controle](_assets\images\103.png)
+![Janela “Ver alterações” de uma atividade, com os valores antes e depois da mudança](_assets\images\103.png)
 
 ​	a. “**Descrição da atividade”**;
 
@@ -28,15 +28,15 @@ Reúne atividades como criação, edição e exclusão de “coleções”, “m
 
 1. Acesse o painel de controle do *WordPress*;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em Tainacan;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No menu lateral “Repositório”, clique em “Atividades”;
 
-   ![Acesse o painel de controle](_assets\images\104.png)
+   ![Tela inicial do Tainacan com “Atividades” destacado no menu lateral “Repositório”](_assets\images\104.png)
 
 4. Nesta página você pode filtrar as “atividades” por:
 
@@ -46,7 +46,7 @@ Reúne atividades como criação, edição e exclusão de “coleções”, “m
 
    c. **Busca geral**, no campo “Digite e tecle Enter...”.
 
-   ![Acesse o painel de controle](_assets\images\105.png)
+   ![Atividades do repositório, com setas para a busca geral, a busca por usuário e o intervalo de datas](_assets\images\105.png)
 
    
 
@@ -56,19 +56,19 @@ Reúne “atividades” como criação, edição e exclusão de “itens”, con
 
 1. Acesse o painel de controle do *WordPress*;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em Tainacan
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão da “Coleção” que você deseja, clique em “Lista de itens” e depois, no menu lateral da coleção, em “Atividades”;
 
-   ![Acesse o painel de controle](_assets\images\106.png)
+   ![Lista de itens de uma coleção com “Atividades” destacado no menu lateral da coleção](_assets\images\106.png)
 
 4. Nesta página você pode “filtrar as atividades” por:
 
-   ![Acesse o painel de controle](_assets\images\107.png)
+   ![Atividades da coleção, com setas para a busca geral, a busca por usuário e o intervalo de datas](_assets\images\107.png)
 
    ​	a. **“Intervalo de Datas”**;
 
@@ -84,23 +84,23 @@ Reúne “atividades” como criação, edição e exclusão de “valores no it
 
 1. Acesse o painel de controle do *WordPress*;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em Tainacan
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão da “Coleção” que você deseja, clique em “Lista de itens” e, depois, abra o “Item” onde você deseja checar as “atividades”;
 
-   ![Acesse o painel de controle](_assets\images\108.png)
+   ![Lista de itens da coleção, com uma seta apontando o item a abrir](_assets\images\108.png)
 
 4. No rodapé do “item”, clique em “Ver registro de atividades”;
 
-   ![Acesse o painel de controle](_assets\images\109.png)
+   ![Página do item com o botão “Ver registro de atividades” destacado no rodapé](_assets\images\109.png)
 
 5. Nesta página você pode “filtrar as atividades” por:
 
-   ![Acesse o painel de controle](_assets\images\110.png)
+   ![Atividades do item, com setas para a busca, a busca por usuário e o intervalo de datas](_assets\images\110.png)
    
    a. **“Intervalo de Datas”**;
    

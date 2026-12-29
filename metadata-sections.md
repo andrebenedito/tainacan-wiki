@@ -1,56 +1,88 @@
-> [!NOTE]
-This page is in _Brazilian Portuguese_ only so far. **If you can, please help us translate it to _English_.**
+# Metadata Sections
 
-# Seções de Metadados
+Since version 0.19, Tainacan has **Metadata Sections**. They are a way to organize long lists of metadata into visual and structural groups, which give more power to cataloguing an item's data. In the admin panel, metadata sections are shown as _collapsible_ panels, but on the public page of an item they can be displayed in different ways, depending on the theme settings. They can, for example, be shown as tabs, or give one section more visual prominence than another.
 
-A partir da versão 0.19, o Tainacan conta com o recurso das **Seções de Metadados**. Elas constituem uma maneira de se organizar longas listas de metadados em agrupamentos visuais e estruturais, que dão mais poder para catalogação dos dados de um item. No painel administrativo, seções de metadadas são mostradas como painéis _colapsáveis_, mas na página pública de um item podem ser exibidas de diferentes maneiras, a depender das configurações do tema. Podem por exemplo, ser mostradas como abas, ou dando prioridade para a exibição de alguma com mais destaque visual do que a outra.
+In this article we describe:
 
-Neste artigo descrevemos:
+- The [general features](#metadata-sections-features) of a metadata section;
+- How to [create and edit](#creating-and-editing-sections) a metadata section;
+- How to [remove a section](#removing-sections);
+- How to [view the metadata section](#viewing-sections-on-the-item-page) on the public item page;
 
-- As [características gerais](#características-das-seções-de-metadados) de uma seção de metadados;
-- Como [criar e editar](#criando-e-editando-seções) uma seção de metadados;
-- Como [remover uma seção](#removendo-seções) de metadados;
-- Como [visualizar a seção de metadados](#visualizando-seções-na-página-do-item) na página pública do item;
+We assume here that you are already familiar with the concept and the editing flow of metadata. If not, [see Metadata](/metadata.md).
 
-Parte-se aqui do pressuposto que você já está familiarizado com o conceito e com o fluxo de edição de metadados. Caso contrário, [consulte Metadados](/pt-br/metadata.md).
+## Metadata Sections features
 
-## Características das Seções de Metadados
+- Every section has a **Name and Description**, which are shown on the item filling page, if set;
+- Every collection already has a section as soon as it is created, the **_Default Section_**, whose initial name is "Metadata".
+- The **_default section_ cannot be removed**, and its privacy is always tied to the privacy of the collection;
+- Other **sections can be public or private**, and their privacy applies to the metadata in them;
+- Sections can be disabled, which means their metadata will not be shown when items are displayed or filled, even though the data still exists;
+- Sections can hold any number of metadata, and these can be moved from one section to another at any time;
+- Sections **can only be removed when they have no metadata** in them;
+- The order of the sections can also be changed;
+- Sections can be **conditional**, appearing only when a metadatum from another section has a certain value (since version 0.20). See [Conditional sections](#conditional-sections);
+- **There are no sections in the repository-level metadata settings**. When inherited by collections, repository metadata appear in the _default section_. From there they can be moved to other sections if needed.
 
-- Toda seção possui um **Nome e Descrição**, que serão exibidos na página de preenchimento do item, se forem configurados;
-- Toda coleção já possui uma seção logo que criada, a chamada **_Seção Padrão_**, cujo nome de início é "Metadados".
-- A **_seção padrão_ não pode ser removida** e também e sua privacidade está sempre atrelada à privacidade da coleção;
-- Demais **seções podem ser públicas ou privadas**, o que implica que sua privacidade implica na privacidade dos metadados que estão nela;
-- As seções podem ser desabilitadas, implicando que seus metadados não serão mostrados na hora de se exibir ou preencher itens, mesmo os dados ainda existindo;
-- As seções podem possuir um número indefinido de metadados dentro de si, e estes podem ser trocados de uma seção para outra, a qualquer momento;
-- As seções **só podem ser removidas quando não possuem metadados** dentro de si;
-- A ordem das seções também pode ser alterada;
-- **Não existem seções nas configurações de metadados nível repositório**. Quando herdados nas coleções, os metadados de repositório aparecerão na _seção padrão_. De lá podem ser ordenados para outras seções se for necessário.
+## Creating and Editing Sections
 
-## Criando e Editando Seções
+As mentioned before, unlike metadata, sections only exist at the collection level. There is also the default section, which already exists in every collection. So, to create a new section:
 
-Como mencionado anteriormente, diferentemente dos metadados, a seção só existe à nível de coleção. Há também a chamada seção padrão, que já existe em toda coleção. Para se criar uma nova seção, portanto, deve-se:
+1. Go to the metadata settings page of a collection;
+2. Below the "Available Metadata Types" list there is the "Add new section" button. It can be clicked, or dragged and dropped between sections.
 
-1. Acessar a página de configuração dos metadados de uma coleção;
-2. Abaixo da lista de "tipos de metadados disponveis" estará o botão de "Criar nova seção de metadados". Ele pode ser clicado ou arrastado e soltado para regiões entre seções.
-3. Ao se clicar, o formulário de edição de seção aparecerá, onde é necessário preencher pelo menos o Nome da seção. Os demais campos são opcionais;
-4. Com a seção criada, uma nova área que pode receber metadados estará disponível, abaixo de seu título. Para esta área podem ser levados tando novos metadados (arrastando-se tipos de metadado para ela), quanto metadados existentes, oriundos da seção padrão ou de outras já criadas.
-5. Também pode ser trocada a ordem entre seções, movendo as com o arrastar e soltar, ou usando as setas ao lado do ícone de arraste.
+   ![Add new section button](/_assets/images/metadata-sections-1-en.png)
 
-## Removendo Seções
+3. Clicking it opens the section editing form, where you need to fill at least the section name. The other fields are optional;
 
-A remoção de seções só pode ser feita caso esta não seja a seção padrão e não existam nenhum metadado dentro desta.
+   ![Metadata section form](/_assets/images/metadata-sections-2-en.png)
 
-1. Primeiramente, remova ou exclua os metadados existentes na seção desejada;
-2. Clique no botão de lixeira no canto direito da seção;
+4. Once the section is created, a new area that can receive metadata becomes available below its title. You can bring to this area both new metadata (by dragging metadata types to it) and existing metadata, from the default section or from other sections.
 
-## Visualizando Seções na Página do Item
+   ![New section with its metadata](/_assets/images/metadata-sections-3-en.png)
 
-No painel adminstrativo do Tainacan, as seções são vistas como divisores de maior hierarquia na lista de metadados da página do item. Na página de edição do item, estes divisores podem inclusive ser recolhidos, escondendo-se assim todos os seus metadados. Na página pública do item, porém, existem diversas formas através das quais pode-se desejar ver uma seção. Cabe aos [desenvolvedores de temas](/dev/creating-compatible-themes) implementarem estas seções, fazendo uso das [funções que carregam as seções](https://github.com/tainacan/tainacan/blob/develop/src/classes/theme-helper/template-tags.php ":ignore"). Se não houver este cuidado, os metadados serão exibidos sem separação das funções, embora ainda respeitando a ordem em que estão nas seções. Felizmente, tanto para o [Tainacan Interface](/pt-br/theme.md#tainacan-interface), quanto para o [Blocksy](/pt-br/theme.md#tainacan-interface), já foram implementadas algumas visualizações de exemplo. As demonstrações a seguir usam o tema Tainacan Interface, mas é importante saber que as seções não estão limitadas à elas:
+5. You can also change the order of the sections, by dragging and dropping them or using the arrows next to the drag icon.
 
-1. Com o tema Tainacan Interface ativado, acesse às configurações da sua coleção.
-2. No formulário de configuração, haverá uma área cinza com as configurações do tema. Escolha lá qual layout você deseja usar para mostrar as seções. As opções são:
-   1. Padrão - Uma divisão simples com identação e uma linha separando as seções;
-   2. Abas - Cada seção fica contida em uma aba;
-   3. _Colapses_ - Cada seção fica em um painel recolhível, similar ao comportamento do editor. Vários painéis podem ser abertos de uma vez, mas apenas o primeiro está de início;
-   4. Acordeão - Igual aos _colapses_, porém somente um pode estar aberto por vez;
-3. Salve a configuração e acesse a página pública de um item no seu site com o tema ativado.
+   ![Section arrows and drag icon](/_assets/images/metadata-sections-4-en.png)
+
+
+## Conditional sections
+
+Since version 0.20, a section can be shown only when a metadatum from another section gets a certain value. For example: a "Restoration data" section that only appears when the "Was it restored?" metadatum is filled with "Yes".
+
+1. In one section, create the metadatum that will be the condition, for example of the Selection type, with the options "Yes" and "No";
+2. Edit the other section, the one that should appear under the condition, and set the "Conditional section rules": choose the metadatum that will be the condition and the value (or values) that make the section appear;
+
+   ![Conditional section rules](/_assets/images/metadata-sections-5-en.png)
+
+3. Remember that metadata inside a conditional section cannot be required;
+4. Save the section.
+
+In the item editing form, the conditional section stays disabled until the condition is met. On the public item page, it is not shown while the condition is not met.
+
+![Conditional section disabled in the item form](/_assets/images/metadata-sections-6-en.png)
+
+
+> Note: Since version 1.5, when the condition uses a metadatum of a hierarchical taxonomy, a child term also meets the condition of its parent term. For example, a section conditioned on the term "Mammals" now appears for an item classified as "Cats".
+
+## Removing Sections
+
+A section can only be removed if it is not the default section and has no metadata in it.
+
+1. First, move or delete the metadata in the section;
+2. Click the trash button in the right corner of the section;
+
+   ![Section trash button](/_assets/images/metadata-sections-7-en.png)
+
+
+## Viewing Sections on the Item Page
+
+In the Tainacan admin panel, sections are seen as the highest-level dividers in the metadata list of the item page. On the item editing page, these dividers can even be collapsed, hiding all their metadata. On the public item page, though, there are many ways you may want to see a section. It is up to [theme developers](/dev/creating-compatible-themes) to implement these sections, using the [functions that load the sections](https://github.com/tainacan/tainacan/blob/develop/src/classes/theme-helper/template-tags.php ":ignore"). Without this, metadata are displayed with no separation between sections, although still respecting their order in the sections. Fortunately, for both [Tainacan Interface](/theme.md#tainacan-interface) and [Blocksy](/theme.md#blocksy), some example displays have already been implemented. The demonstrations below use the Tainacan Interface theme, but sections are not limited to it:
+
+1. With the Tainacan Interface theme active, go to your collection settings.
+2. The settings form has a grey area with the theme settings. Choose there which layout you want to use to show the sections. The options are:
+   1. Default - A simple division with indentation and a line separating the sections;
+   2. Tabs - Each section is in a tab;
+   3. _Collapses_ - Each section is in a collapsible panel, similar to the editor. Several panels can be open at once, but only the first one is open at first;
+   4. Accordion - Like _collapses_, but only one can be open at a time;
+3. Save the settings and open the public page of an item on your site with the theme active.

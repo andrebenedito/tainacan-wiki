@@ -16,21 +16,21 @@ Na página de configuração de toda “Coleção”, há um campo que permite h
 
 1. Acesse a “coleção” onde você pretende habilitar a “submissão de itens” e clique em "Configurações";
 
-   ![Acesse o painel de controle](_assets\images\120.png)
+   ![Lista de itens da coleção com “Configurações” destacado no menu lateral](_assets\images\120.png)
 
 2. Na seção “Opções de submissão de itens”, habilite a função "Permitir a submissão de item";
 
-   ![Acesse o painel de controle](_assets\images\121.png)
+   ![Configurações da coleção com a opção “Permitir a submissão de item” destacada](_assets\images\121.png)
 
 3. Com este campo habilitado, esta coleção poderá ser listada para o bloco de submissão de itens, sobre o qual falaremos em breve. Ao habilitar a função, novas opções surgem, como mostrada na captura de tela a seguir:
 
-   ![Acesse o painel de controle](_assets\images\122.png)
+   ![Opções de submissão de itens habilitadas, com usuário anônimo, status padrão e reCAPTCHA](_assets\images\122.png)
 
 **“Permitir a submissão por usuários anônimos”**: diz respeito a quais usuários poderão enviar este formulário. Por padrão, não é qualquer pessoa que visita o site, mas pelo menos pessoas cadastradas no sistema do seu WordPress que tem este poder. Se habilitado, mesmo pessoas que nunca logaram no site poderão enviar informações.
 
 Se estiver no seu interesse abrir sua “coleção” para usuários anônimos, é importante entender que os “itens” não terão registro de “quem” os criou. No sistema administrativo, o campo “Criado por” conterá apenas a informação “anônimo”. Pode ser útil, neste caso, criar um “Metadado” que identifique o **autor da submissão**, como por exemplo, um “metadado tipo Texto” chamado “Nome do usuário”, marcado como obrigatório.
 
-**“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se não escolher “Publicado”. As opções são “Publicado”, “Privado”, “Pendente” (aguardando revisão antes de publicar) e “Rascunho”. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
+**“Status padrão”**: Todo “item” criado pelo formulário, terá um “status padrão”. Para garantir que os “itens” possam ser validados antes de irem parar na coleção pública, recomenda-se não escolher “Publicado”. Prefira “Pendente”, que deixa o “item” aguardando revisão antes de publicar. “Privado” e “Rascunho” são alternativas. A principal diferença é que “itens rascunho” não precisam ter sido completados, portanto nem toda validação de “metadados obrigatórios”, por exemplo, foi feita. “Itens privados” só serão vistos por usuários logados e com permissão para tal, possivelmente revisores do seu fluxo de aprovação de “itens”.
 
 > Nota: Se a “coleção” estiver configurada para “Exigir documento” (a partir da versão 1.5), o formulário de submissão também só aceita o envio com um documento preenchido. Consulte Coleções para saber mais.
 
@@ -42,15 +42,15 @@ Para ter seu formulário disponível para visitantes do site, é preciso criar u
 
 1. Acesse o “painel de controle” do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em “Posts” (caso queira inserir o bloco em um post) ou “Páginas” (caso queira inserir o bloco em uma página);
 
-   ![Acesse o painel de controle](_assets\images\123.png)
+   ![Painel do WordPress com “Posts” e “Páginas” destacados na barra lateral](_assets\images\123.png)
 
 3. Feito isto, uma busca pelo bloco _“Formulário de Submissão de Itens”_ na lista de blocos, te permitirá inserir o formulário;
 
-   ![Acesse o painel de controle](\_assets\images\submissao.png)
+   ![Editor de blocos com o bloco “Formulário de Submissão de Item Tainacan” destacado na busca](\_assets\images\submissao.png)
 
 4. De início, o bloco vem vazio, porque espera que você configure de qual _“coleção”_ este formulário se refere. Ao clicar no botão _“Selecione a Coleção destino”_, o modal apresentado mostrará apenas as _“coleções”_ configuradas para aceitar a submissão pública de _“itens”_, como mencionado[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/item-submission?id=configurando-a-coleção)[na sessão anterior](https://tainacan.github.io/tainacan-wiki/#/pt-br/item-submission?id=configurando-a-coleção);
 
@@ -95,11 +95,11 @@ Clique no “_bloco de submissão do item”_ e depois na _“engrenagem”_ que
 
 **“Mensagem de retorno da submissão”:** Configure os campos de retorno para o usuário após o preenchimento. O primeiro deles diz respeito a mensagem que vai ser mostrada quando o _“item”_ tiver sido submetido com sucesso no formulário;
 
-![Acesse o painel de controle](_assets\images\128.png)
+![Painel “Aviso sobre o envio”, com o título e a mensagem de confirmação](_assets\images\128.png)
 
 Depois do envio, a mensagem aparece como na imagem abaixo. Se você não preencher estes campos, o bloco usa um texto padrão, que pode aparecer em inglês:
 
-![Acesse o painel de controle](\_assets\images\form_submission.png)
+![Mensagem “Formulário enviado!” exibida depois do envio do formulário](\_assets\images\form_submission.png)
 
 Pode ser um bom lugar para informar, por exemplo, que a submissão está sendo avaliada pela equipe administrativa e que se aprovado, o _“item”_ será disponibilizado na listagem de _“itens da coleção”_.
 
@@ -107,7 +107,7 @@ Pode ser um bom lugar para informar, por exemplo, que a submissão está sendo a
 
 Como é possível notar na prévia do bloco, o _“formulário de submissão de itens”_ possui quatro grandes sessões, na seguinte ordem:
 
-![Acesse o painel de controle](_assets\images\129.png)
+![Painel “Rótulos das sessões”, com os rótulos de Documento, Miniatura, Anexos e Metadados](_assets\images\129.png)
 
 1. O “Documento principal do item”, que pode ser tanto um arquivo, quanto um texto puro ou um endereço online via link URL;
 2. A “Miniatura”, que representará o “item” nas listagens e que por padrão é gerada automaticamente a partir do “Documento”, mas pode ser submetida pelo usuário;
@@ -122,7 +122,7 @@ Estes rótulos podem fazer sentido na interface administrativa do Tainacan mas, 
 
 No painel “Entrada de Metadados”, você pode ver todos os campos que foram configurados na tela de “metadados” da configuração da “coleção”.
 
-![Acesse o painel de controle](_assets\images\130.png)
+![Painel “Campos de entrada dos metadados”, com os metadados da coleção marcados](_assets\images\130.png)
 
 Aqui você pode esconder alguns “metadados” que não considera apropriados para aparecerem neste formulário. Por exemplo, um campo que guarde a informação se aquele “item” foi aprovado após revisão, certamente não precisa estar no formulário público. Note, porém, que se o “metadado” em questão é “obrigatório”, ele não pode ser desabilitado, já que isto impediria a submissão.
 
@@ -130,9 +130,9 @@ Aqui você pode esconder alguns “metadados” que não considera apropriados p
 
 Este painel agrupa todas as funcionalidades de “esconder/mostrar” os demais elementos do formulário que não os “metadados”. Usando estas opções, você pode aproximar o layout do seu formulário com o de um formulário mais simples do seu site, ao invés de se assemelhar ao complexo e rico componente encontrado no “painel administrativo” do Tainacan:
 
-![Acesse o painel de controle](_assets\images\131.png)
+![Painel “Elementos do formulário”, com as opções de esconder botões e seções](_assets\images\131.png)
 
-![Acesse o painel de controle](_assets\images\132.png)
+![Mais opções do painel “Elementos do formulário”: comentários, colapsar metadados e ajuda](_assets\images\132.png)
 
 
 
@@ -162,13 +162,13 @@ Este painel agrupa todas as funcionalidades de “esconder/mostrar” os demais 
 
 Por fim, é possível alterar um pouco da aparência do formulário. Embora a estética dos componentes pode variar de acordo com o “tema” usado, alguns ajustes podem ser feitos neste painel. Pode ser desejável se modificar o tamanho da fonte base (a fonte utilizada no “painel administrativo” é tipicamente menor do que a encontrada em posts e páginas) e claro, cores em geral. As cores constituem-se, no geral, de variações de cinza para mostrar linhas e texto, e duas cores primárias, que vem da interface Azul Turquesa do Tainacan. Estas são importantes para “links”, “botões”, “balões de ajuda” e “efeitos de mouse sobre itens”. Vale observar os efeitos resultantes na prévia do bloco para se ter uma ideia. As cores ficam na aba “Estilos” das configurações do bloco.
 
-![Acesse o painel de controle](_assets\images\133.png)
+![Opção “Cor de fundo” do formulário de submissão](_assets\images\133.png)
 
-![Acesse o painel de controle](_assets\images\134.png)
+![Opção “Cor de links e ativos principal” do formulário de submissão](_assets\images\134.png)
 
-![Acesse o painel de controle](_assets\images\135.png)
+![Opção “Cor de fundo dos balões de dica” do formulário de submissão](_assets\images\135.png)
 
-## Verificação reCAPCHA no formulário
+## Verificação reCAPTCHA no formulário
 
 É muito comum, em sites que possuem “formulários” como estes, que usuários mal intencionados realizem ataques ao servidor. Uma das maneiras mais comuns de se realizar isso é fazendo uso de robôs (scripts automatizados) que submetem diversas vezes informações ao “formulário”, seja com objetivo de espalhar SPAM, seja com objetivo de sobrecarregar o servidor e, possivelmente, derrubá-lo.
 
@@ -179,9 +179,9 @@ Para proteger seu site deste tipo de ataque, recomendamos fortemente o uso de um
 
 ### Configurando o reCAPTCHA no seu site
 
-No painel administrativo do Tainacan, vá em "Outros" -> "Configurações" e procure a seção "Formulário de Submissão de Itens com reCAPTCHA". Acessando ele, você encontrar dois campos que precisam ser preenchidos: A _chave do site_ e a _palavra secreta do site_.
+No painel administrativo do Tainacan, vá em "Outros" -> "Configurações" e procure a seção "Formulários de Submissão de Item com reCAPTCHA". Nela, você encontrará dois campos que precisam ser preenchidos: "Chave do Site do Google reCAPTCHA" e "Chave Secreta do Google reCAPTCHA".
 
-![Captura de tela do painel onde é configurado o site para usar o reCAPTCHA nos formulários de submissão de itens](pt-br/_assets/images/submissao-itens-captcha-1.png)
+![Captura de tela do painel onde é configurado o site para usar o reCAPTCHA nos formulários de submissão de itens](/_assets/images/submissao-itens-captcha-1-ptbr.png)
 
 Ambos os “campos” são obtidos no site do reCAPTCHA, quando você cadastra seu site neste link: https://www.google.com/reCAPTCHA/admin/create. Não esqueça de clicar em “Salvar alterações” ao concluir esta etapa.
 

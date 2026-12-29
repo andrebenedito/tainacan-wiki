@@ -46,7 +46,7 @@ Se o acervo faz parte de um museu que envia dados ao INBCM, crie a coleção pel
 ## No dia a dia
 
 - **Cadastrar uma obra:** crie um _“item”_, envie a reprodução como “Documento” e preencha a ficha.
-- **Publicar imagens com segurança:** ter a obra não dá o direito de reproduzi-la. Pela [Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), quem compra uma obra de arte plástica recebe o direito de expô-la, mas não o de reproduzi-la, salvo acordo em contrário (art. 77), e a autorização deve ser por escrito (art. 78). Em regra, os direitos patrimoniais duram setenta anos, contados de 1º de janeiro do ano seguinte à morte do autor (art. 41). Registre a situação de cada obra em Condições de reprodução.
+- **Publicar imagens das obras:** antes de publicar, consulte a [Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), sobre direitos autorais, e registre a situação de cada obra em Condições de reprodução.
 - **Montar uma seleção para uma exposição:** crie um _“item”_ para a exposição e relacione as obras.
 - **Deixar o público explorar o acervo:** crie [filtros](/pt-br/filters.md) por artista, técnica e local, e escolha os [modos de visualização](/pt-br/view-modes.md) que valorizam a imagem.
 - **Guardar dados internos:** deixe como “Privado” os metadados de valor de seguro e de localização.

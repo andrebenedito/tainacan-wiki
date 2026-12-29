@@ -8,9 +8,9 @@ After install the web server on your local machine, we will now install **wordpr
 
 To start, let's go to https://www.wordpress.org/download/ and download **wordpress** for **windows**.
 
-![](/_assets/images/wordpress_01.png)
+![](/_assets/images/wordpress_01-en.png)
 
-In the figure above, click on **Download WordPress 5.2.2** to download. At the end of the process, we will start the installation by unpacking the downloaded file.
+In the figure above, click on **Download WordPress** to download (the version number on the button changes with each release). At the end of the process, we will start the installation by unpacking the downloaded file.
 
 <br><br>
 
@@ -80,13 +80,13 @@ As it is the first time we open the site, it will perform the latest settings.
 
 <br><br>
 
-![](/_assets/images/wordpress_12.png)
+![](/_assets/images/wordpress_12-en.png)
 
 Since we have created the database, we can click on **Let's go!** to continue the installation.
 
 <br><br>
 
-![](/_assets/images/wordpress_13.png)
+![](/_assets/images/wordpress_13-en.png)
 
 On this screen, you must enter the following information:
 1. The name of the **bank** you just created;
@@ -96,13 +96,13 @@ On this screen, you must enter the following information:
 
 <br><br>
 
-![](/_assets/images/wordpress_14.png)
+![](/_assets/images/wordpress_14-en.png)
 
 In our case, the data is as shown in the image above. At the end, click on the **Submit** button at the bottom of the page.
 
 <br><br>
 
-![](/_assets/images/wordpress_15.png)
+![](/_assets/images/wordpress_15-en.png)
 
 This screen says that this part of the installation is complete. Click on the **Run the installation** button, as shown above.
 
@@ -110,13 +110,13 @@ This screen says that this part of the installation is complete. Click on the **
 
 ## Latest Information ##
 
-![](/_assets/images/wordpress_16.png)
+![](/_assets/images/wordpress_16-en.png)
 
 If all goes well, this screen will appear. Here you will define data such as **Site Title**, **Username** and **Password** that will be used to access the **Control Panel** (**admin**), **e-mail** from the site administrator and **visibility** option on sites such as **google**. Enter all the fields as you think better, and then click on **Install Wordpress** at the bottom of the page.
 
 <br><br>
 
-![](/_assets/images/wordpress_17.png)
+![](/_assets/images/wordpress_17-en.png)
 
 OK, all ready. **Wordpress** is now installed. Click **Log in** to view the site.
 
@@ -124,19 +124,19 @@ OK, all ready. **Wordpress** is now installed. Click **Log in** to view the site
 
 ## The admin ##
 
-![](/_assets/images/wordpress_18.png)
+![](/_assets/images/wordpress_18-en.png)
 
 The login screen of the **Control Panel** will appear, as in the image above. Enter the **username** you have chosen and the **password** to access.
 
 <br><br>
 
-![](/_assets/images/wordpress_19.png)
+![](/_assets/images/wordpress_19-en.png)
 
 This is the **Wordpress Control Panel**. Everything on the site can be changed in the options in this panel. To view the site, click on the chosen title at the top left, as marked in the image above.
 
 <br><br>
 
-![](/_assets/images/wordpress_20.png)
+![](/_assets/images/wordpress_20-en.png)
 **The Wordpress home**
 
 That's it. In the next times, if you prefer to access the site directly, just visit the address `localhost/project_test` (or the name chosen). To access the **Control Panel** directly, simply visit the address `localhost/project_test/wp-admin` (or the chosen name instead of **project_test**)

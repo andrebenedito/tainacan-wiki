@@ -1,19 +1,18 @@
 # Plugin: PDF Exposer
 
-This plugin adds an exposer option for rendering **PDF files** containing information from items, similar to an archival report.
+Este plugin adiciona uma opção de expositor que gera **arquivos PDF** com as informações dos itens, parecidos com um relatório de arquivo.
 
-## Introduction
+## Introdução
 
-By default, every Tainacan list or item offers what we call *Exposers* or *Alternative URLs*, which are ways to visualize your data in a different format, such as our own *JSON API*, a basic *HTML Table* and *CSV files*. They are acessible via the button "View as..". This plugin adds an extra exposer option, that renders a PDF file of the desired items list.
+Por padrão, toda lista ou item do Tainacan oferece o que chamamos de *Expositores* ou *URLs alternativas*: formas de ver os dados em outro formato, como a nossa *API JSON*, uma *Tabela HTML* simples e *arquivos CSV*. Eles ficam no botão "Ver como...". Este plugin adiciona mais uma opção de expositor, que gera um arquivo PDF da lista de itens desejada.
 
-## Instalation
+## Instalação
 
-Download the [.zip](https://github.com/tainacan/wp-plugin-tainacan-pdf-generate/archive/master.zip) file from [the GitHub repository](https://github.com/tainacan/wp-plugin-tainacan-pdf-generate) and follow the install instructions described in [our plugins install secion](/plugins#instaling-a-plugin).
+Baixe o arquivo [.zip](https://github.com/tainacan/wp-plugin-tainacan-pdf-generate/archive/master.zip) do [repositório no GitHub](https://github.com/tainacan/wp-plugin-tainacan-pdf-generate) e siga as instruções da [seção de instalação de plugins](/pt-br/plugins#instalando-os-plugins).
 
-Activate our plugin on the *WordPress* administrative panel section for plugins.
+Ative o plugin na seção de plugins do painel administrativo do *WordPress*.
 
-## Configuration
+## Configuração
 
 
-## Usage
-
+## Uso

@@ -593,24 +593,92 @@ img.medium-zoom-image {
     font-size: 1.125rem;
     padding: 10px 13px;
 }
-/* Same height for every card: room for two lines of title */
+/* Compact cards: small icon, same height for every card (room for two lines of title) */
+.home-row-even {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+.home-row-even::before,
+.home-row-even::after {
+    content: none;
+}
+.home-row-even .home-col {
+    width: auto;
+    padding: 0;
+}
+.home-row-even .home-panel {
+    margin-bottom: 0;
+}
+.home-row-even .home-panel .panel-body {
+    box-sizing: border-box;
+    height: 48px;
+    padding: 8px;
+}
+.home-row-even .home-panel .panel-body p {
+    margin: 0;
+    line-height: 1;
+}
+.home-row-even .home-panel .panel-body img {
+    width: 32px;
+    height: 32px;
+    margin: 0;
+}
 .home-row-even .panel-heading {
     display: flex;
     align-items: center;
     justify-content: center;
     box-sizing: border-box;
-    height: calc(2 * 1.4em + 20px);
-    padding: 10px 4px;
-    font-size: 1rem;
-    line-height: 1.4;
+    height: calc(2 * 1.3em + 10px);
+    padding: 5px 4px;
+    font-size: 0.9375rem;
+    line-height: 1.3;
 }
 .home-row-even .panel-heading p {
     line-height: inherit;
 }
-@media screen and (min-width: 1161px) and (max-width: 1400px) {
-    .home-row-even .home-col {
-        padding-left: 6px;
-        padding-right: 6px;
+@media screen and (max-width: 960px) {
+    .home-row-even {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* Buttons with a small icon */
+.home-buttons p {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 12px;
+}
+.home-buttons a,
+.home-buttons a:hover {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: #187181;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+.home-buttons a:hover,
+.home-buttons a:focus-visible {
+    background: #0d4a52;
+}
+.home-buttons img {
+    width: 28px;
+    height: 28px;
+    margin: 0;
+}
+@media screen and (max-width: 768px) {
+    .home-buttons p {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .home-buttons a,
+    .home-buttons a:hover {
+        gap: 6px;
+        padding: 10px 8px;
+        font-size: 0.9375rem;
     }
 }
 .home-panel .panel-heading a,

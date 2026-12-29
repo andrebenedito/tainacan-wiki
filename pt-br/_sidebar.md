@@ -9,7 +9,7 @@
   - [Instalando em uma máquina Windows local](pt-br/xampp.md 'Instalando o plugin em uma máquina Windows local (sem servidor) - Tainacan Wiki')
   - [Otimização](pt-br/optimization.md 'Estratégias para Otimização do plugin Tainacan - Tainacan Wiki')
   - [Hospedagem](pt-br/hosting.md 'Opções de Hospedagem do Plugin Tainacan - Tainacan Wiki')
-  - [Tainacan CLI](pt-br/tainacan-cli.md.md 'Tainacan WP-CLI')
+  - [Tainacan CLI](pt-br/tainacan-cli.md 'Tainacan WP-CLI')
 - Usando o Tainacan
   - [Conhecendo o Painel](pt-br/admin-panel.md 'Conheça o painel administrativo do Tainacan - Tainacan Wiki')
   - [Coleções](pt-br/collections.md 'O que são e como gerenciar Coleções no Tainacan - Tainacan Wiki')
