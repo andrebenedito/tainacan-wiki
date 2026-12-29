@@ -105,17 +105,17 @@ A partir da versão 0.21.7, o filtro de **Intersecção** (“Intersecção de d
 
 1. Acesse o painel de Controle do *WordPress*; 
 
-      ![Acesse o painel de controle](\_assets\images\Painel_Adm_WordPress.png)
+      ![Painel do WordPress com a barra lateral esquerda destacada](\_assets\images\Painel_Adm_WordPress.png)
 
 2. Na barra lateral esquerda, clique em *“Tainacan”*: 
 
-      ![Acesse o painel de controle](\_assets\images\Painel_Acesso_Tainacan.png)
+      ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](\_assets\images\Painel_Acesso_Tainacan.png)
 
   3. *“Filtros a nível de Repositório”*:
 
       ○ No cartão “Repositório” da tela inicial (ou no menu lateral “Repositório”), clique em “Filtros” para configurar “filtros” que serão herdados por todas as “coleções”. Devem ser pensados para permitir a navegação a partir de informações globais com vocabulários objetivos. Por exemplo: “Tipo de arquivo”, “Data do registro do item”, “Estado de Conservação” e etc.).
 
-      ![Acesse o painel de controle](\_assets\images\Acessar_Filtros_Repositorio.png)
+      ![Tela inicial do Tainacan com “Filtros” destacado no cartão Repositório](\_assets\images\Acessar_Filtros_Repositorio.png)
 
   4. Crie Filtros a nível de **Coleções**.
 
@@ -123,11 +123,11 @@ A partir da versão 0.21.7, o filtro de **Intersecção** (“Intersecção de d
 
       ○ Crie ou escolha a “coleção” que deseja criar novos filtros. Consulte “Criar coleção” e “Criar metadados” para saber mais.
 
-      ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+      ![Tela inicial do Tainacan com uma seta para “Lista de itens” no cartão da coleção](\_assets\images\Selecao_Colecao.png)
 
       I. No menu lateral da “coleção” selecionada, clique em “Filtros”;
 
-      ![Acesse o painel de controle](\_assets\images\Acessar_Filtros_Colecao.png)
+      ![Lista de itens da coleção com “Filtros” destacado no menu lateral da coleção](\_assets\images\Acessar_Filtros_Colecao.png)
 
       II. Para criar “filtros a nível de coleção”, é necessário que sejam criados anteriormente “metadados” na respectiva “coleção” (consulte Criar metadados) e, então, estes “metadados” estarão disponíveis para serem configurados como “filtros”.
 
@@ -142,17 +142,17 @@ Não existe diferença no processo de criação de *“filtros no nível reposit
 
 1. Escolha um *“metadado”* na lista de *“Metadados disponíveis”*;
 
-   ![Acesse o painel de controle](\_assets\images\Criar_FIltro_Repositorio_Metadados_Disponiveis.png)
+   ![Filtros do repositório com a lista “Metadados disponíveis” destacada](\_assets\images\Criar_FIltro_Repositorio_Metadados_Disponiveis.png)
 
   2. Clique no *“metadado”* ou arraste-o para a esquerda para criar o *“filtro”*. Se a lista for longa, use a busca no topo de *“Metadados disponíveis”*:
 
      I. Será exibida uma tela para você escolher o “tipo do filtro”. Os “tipos de filtros” variam conforme os “tipos de metadados”. Consulte os Tipos de Filtros disponíveis ou Tipos de Metadados para saber mais;
 
-     ![Acesse o painel de controle](\_assets\images\Criar_Filtro_Selecao_Tipo.png)
+     ![Janela “Tipos de Filtro disponíveis”, com a lista de tipos destacada](\_assets\images\Criar_Filtro_Selecao_Tipo.png)
 
      II. Você pode pré-visualizar como cada “filtro” será exibido na página da sua “coleção”. Para isso, passe o mouse sobre cada tipo disponível para o “metadado” selecionado, como visto na imagem anterior.
 
-     ![Acesse o painel de controle](\_assets\images\Criar_Filtro_Pre-visualizar_tipo.png)
+     ![Janela “Tipos de Filtro disponíveis” com a pré-visualização do tipo Lista de marcações](\_assets\images\Criar_Filtro_Pre-visualizar_tipo.png)
 
   3. Selecione o *“tipo do filtro”* desejado. Uma tela de configurações do *“filtro”* irá abrir. Preencha os campos conforme desejar: 
 
@@ -164,11 +164,11 @@ Não existe diferença no processo de criação de *“filtros no nível reposit
 
      > **Nota:** As configurações disponíveis para cada *“filtro”* criado variam conforme o *“tipo de filtro”* e *“tipo de metadado”*. Em caso de dúvidas, clique no *“ícone interrogação”* para saber mais. 
 
-     ![Acesse o painel de controle](\_assets\images\Criar_Filtro_Configuracoes.png)
+     ![Formulário do novo filtro, com os campos de configuração destacados](\_assets\images\Criar_Filtro_Configuracoes.png)
 
   4. Clique em *“Salvar”*; 
 
-     ![Acesse o painel de controle](\_assets\images\Criar_Filtro_Salvar.png)
+     ![Formulário do novo filtro com o botão “Salvar” destacado](\_assets\images\Criar_Filtro_Salvar.png)
 
 5. Uma vez salvo, o *“filtro”* criado aparecerá na barra lateral esquerda na visualização da *“coleção”*. 
 

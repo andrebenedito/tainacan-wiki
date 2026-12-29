@@ -102,21 +102,21 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
 
 1. Acesse o painel de controle do _WordPress_;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. Selecione uma coleção;
 
 4. Selecione o _“item”_ desejado e clique em _“Editar item”_;
 
-   ![Acesse o painel de controle](_assets\images\selecione_a_imagem.png)
+   ![Lista de itens com uma seta para o ícone de lápis de um item](_assets\images\selecione_a_imagem.png)
 
 5. Clique em _“Arquivo”_. Esse botão só aparece quando o _“item”_ ainda não tem documento; se já tiver, clique no ícone de lápis sobre o documento para trocá-lo;
 
-   ![Acesse o painel de controle](_assets\images\138.png)
+   ![Formulário de criação de item com o botão “Arquivo” destacado na área Documento](_assets\images\138.png)
 
 6. Selecione uma _“imagem”_ que já se encontra na _“Biblioteca de mídia”_ ou envie uma _“imagem”_ do seu computador;
 
@@ -146,7 +146,7 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
    
 8. No canto inferior direito da tela clique em:
 
-![Acesse o painel de controle](_assets\images\141.png)
+![Formulário do item com o seletor de status destacado e setas para os botões do rodapé](_assets\images\141.png)
 
 - **“Enviar para lixeira”**, para que o _“item”_ seja enviado para a lixeira;
 - **“Concluir”**, para confirmar as alterações realizadas no “item”.
@@ -157,11 +157,11 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
 
 1. Acesse o _“painel de controle”_ do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. Selecione uma _“coleção”_;
 
@@ -180,11 +180,11 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
    
 5. Clique em “Ações para a seleção” e então em “Editar itens selecionados em sequência”;
 
-   ![Acesse o painel de controle](_assets\images\143.png)
+   ![Menu “Ações para a seleção” aberto, com “Editar itens selecionados em sequência” indicado](_assets\images\143.png)
 
 6. Clique em “Arquivo” (ou no ícone de lápis, se o “item” já tiver documento);
 
-   ![Acesse o painel de controle](_assets\images\138.png)
+   ![Formulário de criação de item com o botão “Arquivo” destacado na área Documento](_assets\images\138.png)
 
 7. Selecione uma “imagem” que já se encontra na “Biblioteca de mídia” ou envie uma “imagem” do seu computador;
 
@@ -213,7 +213,7 @@ A ação de inserir imagens individualmente é indicada para os casos em que exi
 
    As alterações são salvas automaticamente, como mostra a barra de progresso do rodapé.
 
-   ![Acesse o painel de controle](_assets\images\144.png)
+   ![Edição em sequência de um item, com setas para os botões “Anterior” e “Próximo”](_assets\images\144.png)
 
 ### Adição em massa de arquivos
 

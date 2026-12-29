@@ -14,7 +14,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 1. Acesse o painel de controle do *WordPress*;
 
-   ![Acesse o painel de controle](\_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em “Tainacan”;
 
@@ -22,13 +22,13 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” desejada;
 
-   ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+   ![Tela inicial do Tainacan com uma seta para “Lista de itens” no cartão da coleção](\_assets\images\Selecao_Colecao.png)
 
 4. Clique em “Adicionar novo(a)”, no canto superior esquerdo e, selecione a opção desejada:
 
    ● Clique em “Adicionar um item” para enviar apenas um “item”;
 
-   ![Acesse o painel de controle](\_assets\images\Criar_Itens_Adicionar_novo.png)
+   ![Menu “Adiciona novo(a)” aberto, com “Adicionar um item” indicado](\_assets\images\Criar_Itens_Adicionar_novo.png)
 
    ● Clique em “Adicionar itens em massa”, para adicionar “itens” em lote. Consulte Ações em Massa para saber mais; 
 
@@ -103,7 +103,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    > Nota: Na lista de “itens” da “coleção”, os “itens” pendentes aparecem na aba “Pendente”.
 
-   ![Acesse o painel de controle](\_assets\images\Criar_Itens_Status_item.png)
+   ![Formulário do item com as opções de status abertas: Publicado, Privado, Pendente e Rascunho](\_assets\images\Criar_Itens_Status_item.png)
 
 8. Defina se o “item” poderá receber comentários;
 
@@ -111,7 +111,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    b. Os comentários podem ser gerenciados na seção de comentários do “painel do WordPress”. Saiba mais na documentação do WordPress;
 
-   ![Acesse o painel de controle](\_assets\images\Criar_Itens_Permitir_Comentarios.png)
+   ![Formulário de criação de item com a opção “Permitir Comentários” destacada](\_assets\images\Criar_Itens_Permitir_Comentarios.png)
 
    > Nota: A partir da versão 0.21.12, o formulário pode exibir a seção “Data da publicação” (o rótulo pode ser alterado nas configurações da coleção), com o autor do “item”, o slug (a parte da URL que identifica o “item”), o status e a opção de comentários. Essa seção só aparece se o administrador da “coleção” ativar ao menos uma das opções “Permitir mudar o slug do item”, “Permitir mudar o autor do item” ou “Permitir habilitar comentários nos itens”, em “Opções do formulário de edição de item”, nas configurações da “coleção”. Ao trocar o autor, um aviso é exibido e a mudança só vale depois de confirmada. Atenção: o autor original pode perder a permissão de editar o “item”.
 
@@ -148,7 +148,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 1. Acesse o painel de controle do WordPress;
 
-   ![Acesse o painel de controle](\_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em “Tainacan”;
 
@@ -156,7 +156,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” desejada;
 
-   ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+   ![Tela inicial do Tainacan com uma seta para “Lista de itens” no cartão da coleção](\_assets\images\Selecao_Colecao.png)
 
 4. Clique no “ícone lápis”, localizado próximo às informações do “item” que deseja editar:
 
@@ -166,7 +166,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    ● Os “itens” não podem ser migrados de uma “coleção” para outra
 
-   ![Acesse o painel de controle](\_assets\images\Editar_Itens_Selecionar_Lapis.png)
+   ![Lista de itens com o ícone de lápis de um item destacado](\_assets\images\Editar_Itens_Selecionar_Lapis.png)
 
 5. Para concluir a edição do "item", escolha entre as opções do rodapé:
 
@@ -176,7 +176,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    > Nota: Para mudar o status do “item” (por exemplo, voltar para “Rascunho”), use o seletor de status no canto superior direito do formulário. Até a versão 0.21.11, o rodapé tinha as opções “Atualizar”, “Enviar para a lixeira” e “Voltar para rascunho”.
 
-   ![Acesse o painel de controle](\_assets\images\Editar_itens_lixeira_rascunho_atualizar.png)
+   ![Formulário do item com os botões “Enviar para lixeira” e “Concluir” destacados](\_assets\images\Editar_itens_lixeira_rascunho_atualizar.png)
 
    
 #### ** Excluir **
@@ -184,7 +184,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 1. Acesse o painel de controle do WordPress; 
 
-   ![Acesse o painel de controle](\_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](\_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em "Tainacan”;
 
@@ -192,7 +192,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
 3. Na seção “Coleções”, clique em “Lista de itens” no cartão da “coleção” desejada;
 
-   ![Acesse o painel de controle](\_assets\images\Selecao_Colecao.png)
+   ![Tela inicial do Tainacan com uma seta para “Lista de itens” no cartão da coleção](\_assets\images\Selecao_Colecao.png)
 
 4. Clique no "ícone lixeira”, localizado próximo as informações do “item” que deseja excluir:
 
@@ -202,7 +202,7 @@ O “Item” é o conjunto de um documento (“mídia”, “texto” ou “URL�
 
    !>**Atenção**: Exclua o “item" somente se tiver certeza de que não haverá perdas graves de informação. Consulte Registro de atividades para saber mais.
 
-   ![Acesse o painel de controle](\_assets\images\Editar_Itens_Selecionar_Lixeira.png)
+   ![Lista de itens com o ícone de lixeira de um item destacado](\_assets\images\Editar_Itens_Selecionar_Lixeira.png)
 
 ### Restaurar itens da lixeira
 
@@ -211,11 +211,11 @@ Quando você exclui um *“item”* de uma *“coleção”* no Tainacan, ele é
 1. Os arquivos enviados para a lixeira estão disponíveis na aba *“Lixo”* da coleção; 
 
 
-   ![Acesse o painel de controle](\_assets\images\Restaurar_Item_da_Lixeira.png)
+   ![Aba “Lixo” da coleção destacada, com uma seta para o item excluído](\_assets\images\Restaurar_Item_da_Lixeira.png)
 
 2. Clique na seta localizada à esquerda do *“ícone lixeira”* de cada *“item”* que deseja restaurar. Ao restaurar um *“item”* da lixeira, ele volta para o seu status anterior, *“publicado”* ou *“privado”*. 
 
-   ![Acesse o painel de controle](\_assets\images\Restaurar_botão.png)
+   ![Item na lixeira com a seta de restaurar destacada](\_assets\images\Restaurar_botão.png)
 
 ### Excluir permanentemente
 
@@ -223,11 +223,11 @@ Quando você exclui um *“item”* de uma *“coleção”* no Tainacan, ele é
 
 1. Os arquivos enviados para a lixeira estão disponíveis na aba *“Lixo”* da *“coleção”*; 
 
-   ![Acesse o painel de controle](\_assets\images\Deletar_Item_da_Lixeira.png)
+   ![Aba “Lixo” da coleção destacada, com uma seta para o item excluído](\_assets\images\Deletar_Item_da_Lixeira.png)
 
 2. Clique no *“ícone lixeira”*, localizado à direita das informações do *“item”*. Ao deletar permanentemente um *“item”,* não será possível fazer sua recuperação. 
 
-   ![Acesse o painel de controle](\_assets\images\Deletar_Permanente_Item.png)
+   ![Item na lixeira com o ícone de excluir permanentemente destacado](\_assets\images\Deletar_Permanente_Item.png)
 
    
 <!-- tabs:end -->

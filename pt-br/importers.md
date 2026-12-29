@@ -199,29 +199,29 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
 1. Acesse o painel de controle do _WordPress_;
 
-   ![Acesse o painel de controle](_assets\images\Painel_Adm_WordPress.png)
+   ![Painel do WordPress com a barra lateral esquerda destacada](_assets\images\Painel_Adm_WordPress.png)
 
 2. Na barra lateral esquerda, clique em Tainacan;
 
-   ![Acesse o painel de controle](_assets\images\Painel_Acesso_Tainacan.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\Painel_Acesso_Tainacan.png)
 
 3. Acesse a seção “Importadores”;
 
-   ![Acesse o painel de controle](_assets\images\Acesso_Importadores.png)
+   ![Tela inicial do Tainacan com “Importadores” destacado no menu lateral](_assets\images\Acesso_Importadores.png)
 
 4. Na seção “Importadores Disponíveis”, selecione “CSV”;
 
-   ![Acesse o painel de controle](_assets\images\Acesso_Importador_CSV.png)
+   ![Importadores disponíveis, com o importador CSV destacado](_assets\images\Acesso_Importador_CSV.png)
 
 5. Faça o upload do arquivo “.csv” no campo “Arquivo Fonte”;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Seleção_Arquivo_CSV.png)
+   ![Importador CSV com o campo “Arquivo fonte” destacado](_assets\images\Importador_Seleção_Arquivo_CSV.png)
 
 6. Selecione ou crie uma “Coleção Destino” para indicar onde os “itens” serão criados;
 
     \*.Selecionando criar uma nova coleção em branco, ao concluir a “coleção”, você será redirecionado para o “Importador” novamente.
 
-   ![Acesse o painel de controle](_assets\images\Importador_Seleção_Colecao.png)
+   ![Importador CSV com uma seta para o campo “Coleção Destino”](_assets\images\Importador_Seleção_Colecao.png)
 
 7. Configure os campos a seguir de acordo com as configurações realizadas no seu arquivo “.csv”:
 
@@ -235,7 +235,7 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
    e. **“Valor vazio”**: expressão utilizada no arquivo “.csv” para representar “metadados” que serão limpos durante atualização de “itens” já existentes numa “coleção”. A expressão padrão é [empty value].
 
-   ![Acesse o painel de controle](_assets\images\Importador_Parametros_Importacao.png)
+   ![Importador CSV com os parâmetros de importação destacados](_assets\images\Importador_Parametros_Importacao.png)
 
 8. Configure estes campos de acordo com suas preferências para importação:
 
@@ -245,17 +245,17 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
    I. De acordo com a documentação, aponte a URL no campo caminho para o servidor.
 
-   ![Acesse o painel de controle](_assets\images\Importador_Parametros_Importacao.png)
+   ![Importador CSV com os parâmetros de importação destacados](_assets\images\Importador_Parametros_Importacao.png)
 
 9. Clique em “Próximo”;
 
    > Nota: A partir da versão 1.4, o arquivo “.csv” enviado é apagado do servidor automaticamente quando o processo de importação termina ou falha.
 
-   ![Acesse o painel de controle](_assets\images\Importador_CSV_Proximo.png)
+   ![Importador CSV preenchido, com o botão “Próximo” destacado](_assets\images\Importador_CSV_Proximo.png)
 
 10. Na tela “Mapeamento de Metadados” é possível realizar o processo de-para entre os “metadados” previamente configurados no “.csv”;
 
-    ![Acesse o painel de controle](_assets\images\Importador_CSV_Tela_Mapeamento.png)
+    ![Mapeamento de Metadados CSV, com as colunas do arquivo e os seletores de metadado destacados](_assets\images\Importador_CSV_Tela_Mapeamento.png)
 
 11. Selecione “metadados” identificados no “.csv” (à esquerda) e seu correspondente da “coleção destino” (à direita) no Tainacan;
 
@@ -272,7 +272,7 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
      ○ Ou se você desejar criar todos de uma vez, clique em “Marcar todos os metadados para serem criados”.
 
-    ![Acesse o painel de controle](_assets\images\Marcar_todos_os_metadados_para_serem_criados.png)
+    ![Mapeamento de Metadados CSV com “Marcar todos os metadados para serem criados” destacado](_assets\images\Marcar_todos_os_metadados_para_serem_criados.png)
 
 12. Para criar novos “metadados” na “coleção”, selecione “Adicionar mais metadados”. Consulte Metadados para saber mais sobre a criação e os “tipos de metadados” existentes;
 
@@ -286,11 +286,11 @@ Nome,Assunto|taxonomy|multiple|required,Número de Registro|numeric|required|col
 
 13. Ao concluir, clique em “Executar” para iniciar o “processo de importação”;
 
-    ![Acesse o painel de controle](_assets\images\Importador_CSV_Mapeamento_Executar_Importacao.png)
+    ![Mapeamento de Metadados CSV preenchido, com o botão “Executar” destacado](_assets\images\Importador_CSV_Mapeamento_Executar_Importacao.png)
 
 14. Você será redirecionado para a tela “Processos”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os processos de importação já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, abra a linha do processo pela seta para ver o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
 
-    ![Acesse o painel de controle](_assets\images\Importador_CSV_Atividades_Processos.png)
+    ![Tela Processos com o processo do Importador CSV concluído destacado](_assets\images\Importador_CSV_Atividades_Processos.png)
 
 15. Uma vez terminado com sucesso o “processo de importação”, vá para a “coleção” destino da importação e revise se os “metadados”, “itens” e “valores” estão de acordo com o esperado.
 
@@ -346,35 +346,35 @@ Uma vez terminada a criação do seu arquivo “.csv” com os termos desejados,
 
 1. Acesse o painel de controle do _WordPress_;
 
-   ![Acesse o painel de controle](_assets\images\Painel_Adm_WordPress.png)
+   ![Painel do WordPress com a barra lateral esquerda destacada](_assets\images\Painel_Adm_WordPress.png)
 
 2. Na barra lateral esquerda, clique em Tainacan;
 
-   ![Acesse o painel de controle](_assets\images\Painel_Acesso_Tainacan.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\Painel_Acesso_Tainacan.png)
 
 3. Acesse a seção “Importadores”;
 
-   ![Acesse o painel de controle](_assets\images\Acesso_Importadores.png)
+   ![Tela inicial do Tainacan com “Importadores” destacado no menu lateral](_assets\images\Acesso_Importadores.png)
 
 4. Na seção “Importadores Disponíveis”, selecione “Vocabulário CSV”;
 
-   ![Acesse o painel de controle](_assets\images\Acesso_Importador_Vocabulario_CSV.png)
+   ![Importadores disponíveis, com o importador Vocabulário CSV destacado](_assets\images\Acesso_Importador_Vocabulario_CSV.png)
 
 5. Configure o campo “Delimitador CSV” de acordo com o caractere delimitador do seu arquivo “.csv”;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Vocabulario_CSV_parametros.png)
+   ![Importador Vocabulário CSV com uma seta para o campo “Delimitador CSV”](_assets\images\Importador_Vocabulario_CSV_parametros.png)
 
 6. Selecione o arquivo “.csv” para upload;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Vocabulario_CSV_selecao_arquivo.png)
+   ![Importador Vocabulário CSV com uma seta para o arquivo enviado](_assets\images\Importador_Vocabulario_CSV_selecao_arquivo.png)
 
 7. Crie ou escolha a “Taxonomia” de destino. Consulte Taxonomias para saber mais;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Vocabulario_CSV_selecao_taxonomia_destino.png)
+   ![Importador Vocabulário CSV com uma seta para o campo “Taxonomia destino”](_assets\images\Importador_Vocabulario_CSV_selecao_taxonomia_destino.png)
 
 8. Clique em “Executar”;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Vocabulario_CSV_Executar.png)
+   ![Importador Vocabulário CSV preenchido, com o botão “Executar” destacado](_assets\images\Importador_Vocabulario_CSV_Executar.png)
 
 9. Você será redirecionado para a tela “Processos”, onde poderá acompanhar o andamento do “processo de importação”. Esta tela exibe todos os “processos de importação” já realizados nesta instalação, do mais recente para o mais antigo. Quando o processo for concluído, abra a linha do processo pela seta para ver o “arquivo de registro” e, em caso de erros, o “arquivo de registro de erros”;
 
@@ -404,32 +404,32 @@ Ao contrário dos importadores de CSV, não estamos realmente “importando” d
 
 1. Acesse o painel de controle do _WordPress_;
 
-   ![Acesse o painel de controle](_assets\images\Painel_Adm_WordPress.png)
+   ![Painel do WordPress com a barra lateral esquerda destacada](_assets\images\Painel_Adm_WordPress.png)
 
 2. Na barra lateral esquerda, clique em Tainacan;
 
-   ![Acesse o painel de controle](_assets\images\Painel_Acesso_Tainacan.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\Painel_Acesso_Tainacan.png)
 
 3. Acesse a seção “Importadores”;
 
-   ![Acesse o painel de controle](_assets\images\Acesso_Importadores.png)
+   ![Tela inicial do Tainacan com “Importadores” destacado no menu lateral](_assets\images\Acesso_Importadores.png)
 
 4. Na seção “Importadores disponíveis”, selecione “Teste”;
 
-   ![Acesse o painel de controle](_assets\images\Acesso_Importador_Teste.png)
+   ![Importadores disponíveis, com o importador Teste destacado](_assets\images\Acesso_Importador_Teste.png)
 
 5. Preencha os primeiros campos como desejar. Se for criada uma segunda “coleção”, “metadados de relacionamento” poderão linkar seus “itens”;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Teste_Parametros.png)
+   ![Importador Teste com os campos das coleções destacados](_assets\images\Importador_Teste_Parametros.png)
 
 6. Se deseja importar imagens para os seus “itens”, marque “Adicionar imagens randômicas do Flickr” (as imagens vêm do serviço LoremFlickr). Nesse caso, é possível configurar dimensões específicas (“altura” x “largura”) ou deixar 0 para que elas sejam aleatórias. Você também pode definir um “termo” de busca para “filtrar” o conteúdo da imagem;
 
    a. Embora diversas, as imagens fornecidas pelo LoremFlickr possuem tamanho bem reduzido. Isso significa que mesmo não passando parâmetros elas podem vir pequenas e se comportar de maneira inesperada em alguns “modos de visualização”, caso estes esperem recortes maiores que o mínimo criado pelo “importador”.
 
-   ![Acesse o painel de controle](_assets\images\Importador_Teste_Parametros_LoremFLickr.png)
+   ![Importador Teste com as opções de imagens do Flickr destacadas](_assets\images\Importador_Teste_Parametros_LoremFLickr.png)
 
 7. Realize a importação clicando em “Executar”;
 
-   ![Acesse o painel de controle](_assets\images\Importador_Teste_Executar_Importacao.png)
+   ![Importador Teste preenchido, com o botão “Executar” destacado](_assets\images\Importador_Teste_Executar_Importacao.png)
 
 8. Uma vez terminado com sucesso o “processo de importação”, vá para as “coleções” criadas e revise se os “metadados”, “itens” e “valores” estão de acordo com o esperado.

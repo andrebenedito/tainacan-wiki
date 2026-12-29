@@ -48,15 +48,15 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
 1. Faça login no WordPress com seu _“nome de usuário”_ e _“senha”_;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. No _“painel administrativo”_, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão _“Repositório”_ (ou no menu lateral _“Repositório”_), clique em _“Metadados”_;
 
-   ![Acesse o painel de controle](_assets\images\070.png)
+   ![Tela inicial do Tainacan com “Metadados” destacado no cartão Repositório](_assets\images\070.png)
 
 4. Para “_criar um novo metadado”_, basta clicar no _“metadado”_ e ele aparecerá por último na listagem do lado esquerdo. Você também pode usar o recurso de arrastar e soltar, que permite a _“ordenação do metadado”_ durante sua criação.
 
@@ -67,29 +67,29 @@ Novas _“coleções”_ podem ser criadas também com um modelo de “_metadado
 
 1. Faça login no WordPress com seu _“nome de usuário”_ e _“senha”_;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. No _“painel administrativo”_ clique em _“Tainacan”;_
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. Crie uma _“coleção”_ como apresentado no tópico "_Criar Coleções_";
 
 4. Acesse a _“coleção”_ criada e clique em _“Metadados”_, no menu lateral da _“coleção”_;
 
-   ![Acesse o painel de controle](_assets\images\064.png)
+   ![Lista de itens da coleção com uma seta para “Metadados” no menu lateral](_assets\images\064.png)
 
 5. Para _“criar um novo metadado”_, basta clicar no _“metadado”_ e ele aparecerá por último na listagem do lado esquerdo. Você também pode usar o recurso de arrastar e soltar, que permite a _“ordenação do metadado”_ durante sua criação. Consulte[ ](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados)[Tipos de metadados](https://tainacan.github.io/tainacan-wiki/#/pt-br/metadata?id=tipos-de-metadados) para saber o _“metadado”_ mais adequado para cada tipo de informação;
 
 6. Cada _“metadado”_ criado tem um conjunto de configurações e funções individuais para configuração. As configurações abrem numa janela. Abaixo, descrevemos as funções gerais que podem ser configuradas em praticamente todos os _“metadados”_. Consulte a área de metadados para aprender a usar configurações específicas (linkar);
 
-   ![Acesse o painel de controle](_assets\images\071.png)
+   ![Janela de configuração do metadado Câmera, com os campos principais destacados](_assets\images\071.png)
 
    **“Nome”**: Nome do _“Metadado”_, Por exemplo: _“Material do item”_, _“Estado de conservação”_, e etc.;
 
    **“Descrição”**: Breve descrição, útil para descrever ou explicar como o _“metadado”_ deve ser preenchido. A descrição pode ser visualizada passando o cursor por sobre o ponto de interrogação, que fica ao lado do _“metadado”_, durante o preenchimento. Com a opção **“Descrição abaixo do nome”** marcada, ela aparece logo abaixo do nome do _“metadado”_;
 
-   ![Acesse o painel de controle](_assets\images\descricao_metadado.png)
+   ![Balão de ajuda com a descrição do metadado “Número de registro”](_assets\images\descricao_metadado.png)
 
    **“Placeholder”**: Campo usado por _metadados_ com campo de texto para dar uma curta instrução de preenchimento. Por exemplo: _"Digite aqui o nome completo..."_.
 
@@ -133,7 +133,7 @@ A seguir, descrevemos cada um dos _“tipos de metadados”_ disponíveis e suas
 
 Para _“metadados”_ de textos curtos e livres. Não permite a inserção de parágrafos;
 
-![Acesse o painel de controle](_assets\images\066.png)
+![Campo de um metadado do tipo Texto simples no formulário do item](_assets\images\066.png)
 
 ### Texto longo
 
@@ -141,13 +141,13 @@ Para _“metadados”_ de textos livres, mais longos. Permite a inserção de pa
 
 > Nota: A partir da versão 1.5, é possível usar texto formatado (negrito, itálico, listas e links). Para isso, ative “Permitir texto formatado em entradas de texto” nas Configurações do Tainacan (seção “Campos de entrada”) e marque “Usar editor de texto formatado” no próprio _“metadado”_. O mesmo vale para a descrição principal do _“item”_. No formulário público do bloco de Submissão de Itens, o campo continua sem formatação.
 
-![Acesse o painel de controle](_assets\images\067.png)
+![Campo de um metadado do tipo Texto longo no formulário do item](_assets\images\067.png)
 
 ### Data
 
 Para _“metadados”_ de datas completas no formato _“DD/MM/AAAA”_. Caso não tenha a data completa, sugerimos escolher outros campos para a inserção de datas, tais como _“numérico”_ e _“texto curto”_. Este _“metadado”_ permite a recuperação de _“itens”_ por intervalos de tempo em dois tipos de filtros. Acesse Filtros disponíveis para cada Tipo de Metadado para saber mais;
 
-![Acesse o painel de controle](_assets\images\076.png)
+![Campo de um metadado do tipo Data, no formato dd/mm/aaaa](_assets\images\076.png)
 
 ### Numérico
 
@@ -191,7 +191,7 @@ Para _“metadados”_ que possuem um pequeno conjunto de termos controlados. Di
 
 4.Escolha o tipo de entrada de informações durante o preenchimento dos valores no _“metadado”_;
 
-![Acesse o painel de controle](_assets\images\077.png)
+![Opções do metadado Taxonomia com o campo “Tipo de entrada” destacado](_assets\images\077.png)
 
 ​■**Entrada do tipo** **“Entrada de Etiquetas”**:
 
@@ -207,17 +207,17 @@ Este tipo de entrada ajuda o usuário a saber quais são os termos disponíveis 
 
 5.Marque a opção _“Lista de opções sempre visível”_ se você está exibindo uma lista de caixa de seleção ou entrada de rádio e deseja que, durante o preenchimento, a lista de opções esteja sempre visível. Esta opção só está disponível para a entrada do tipo _“Caixa de seleção”;_
 
-![Acesse o painel de controle](_assets\images\080.png)
+![Metadado Taxonomia exibido como lista de caixas de seleção com os termos](_assets\images\080.png)
 
 6.Se necessário, habilite _“Permitir termos novos”_ para autorizar que novos termos de _“Taxonomia”_ sejam criados durante o envio de _“itens”_.
 
-![Acesse o painel de controle](_assets\images\081.png)
+![Opções do metadado Taxonomia com “Permitir termos novos” destacado](_assets\images\081.png)
 
 ■**“Link filtrado pela coleção atual”** e **“Link filtrado por coleções”**
 
 Os termos de _“Taxonomia”_ se transformam em itens na página do _“Item”_. Isto dá ao usuário a possibilidade de visitar uma faceta ou recorte do acervo. Por exemplo: em uma ficha de uma moeda de ouro, ao clicar no link referente ao termo _"ouro"_ o visitante terá acesso a todos os _“itens”_ que foram classificados com o mesmo material. Como uma _“Taxonomia”_ pode ser compartilhada entre diferentes _“coleções”_ no Tainacan, você pode configurar se o link do _“item”_ vai dar acesso a itens de outras coleções ou somente da coleção em que o item está inserido: _“Link filtrado pela coleção atual”_ limita o link à coleção do _“item”_, e _“Link filtrado por coleções”_ permite escolher uma ou mais coleções.
 
-![Acesse o painel de controle](_assets\images\082.png)
+![Opção “Link filtrado por coleções” com a coleção Minhas Fotos escolhida](_assets\images\082.png)
 
 ### Relacionamento
 
@@ -311,21 +311,21 @@ Como detalhado na seção de criação de metadados, os _“metadados”_ podem 
 
 1. Acesse o _“painel de controle”_ do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão _“Repositório”_ (ou no menu lateral _“Repositório”_), clique em _“Metadados”_ (metadados que são herdados por todas as coleções);
 
-   ![Acesse o painel de controle](_assets\images\085.png)
+   ![Tela inicial do Tainacan com “Metadados” destacado no cartão Repositório](_assets\images\085.png)
 
    !>**Atenção**: As modificações em configurações de _“metadados a nível de repositório”_ podem afetar dados já preenchidos e informações em itens que serão ou já foram criados em todo o repositório.
 
 4. Clique no _“ícone de lápis”_ à direita do _“metadado”_ que deseja editar;
 
-   ![Acesse o painel de controle](_assets\images\086.png)
+   ![Metadados do repositório com uma seta para o ícone de lápis de um metadado](_assets\images\086.png)
 
 5. Ao concluir as alterações, clique em _“Salvar”_ ou clique em _“Cancelar”_ para abortar a missão;
 
@@ -335,23 +335,23 @@ Como detalhado na seção de criação de metadados, os _“metadados”_ podem 
 
 1. Acesse o _“painel de controle”_ do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão da _“coleção”_ que você deseja editar, clique em _“Lista de itens”_;
 
-   ![Acesse o painel de controle](_assets\images\087.png)
+   ![Tela inicial do Tainacan com uma seta para “Lista de itens” no cartão da coleção](_assets\images\087.png)
 
 4. Clique em _“Metadados”_, no menu lateral da _“coleção”_;
 
-![Acesse o painel de controle](_assets\images\088.png)
+![Lista de itens da coleção com “Metadados” destacado no menu lateral](_assets\images\088.png)
 
 5. Clique no _“ícone lápis”_ para editar o _“metadado”;_
 
-   ![Acesse o painel de controle](_assets\images\089.png)
+   ![Metadados da coleção com o ícone de lápis do metadado Câmera destacado](_assets\images\089.png)
 
 !>**Atenção**: Não é possível alterar o _“Tipo de Metadado”_. Por exemplo, alterar um _“metadado”_ do tipo “_Texto”_ para “_Texto Longo”_, ou “_Numérico”_ para _“Data”_.
 
@@ -361,19 +361,19 @@ Excluir _“Metadados a nível de Repositório”_:
 
 1. Acesse o _“painel de controle”_ do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão _“Repositório”_ (ou no menu lateral _“Repositório”_), clique em _“Metadados”_ (metadados que são herdados por todas as coleções);
 
-   ![Acesse o painel de controle](_assets\images\085.png)
+   ![Tela inicial do Tainacan com “Metadados” destacado no cartão Repositório](_assets\images\085.png)
 
 4. Clique no “_ícone de lixeira”_ à direita do _“metadado”_ que deseja excluir;
 
-   ![Acesse o painel de controle](_assets\images\090.png)
+   ![Metadados do repositório com uma seta para o ícone de lixeira de um metadado](_assets\images\090.png)
 
 !>**Atenção**: Ao clicar no _“ícone de lixeira”_, o Tainacan pergunta se você deseja excluir permanentemente o metadado. Depois de confirmar, ele sai da lista, e a interface não oferece um jeito de desfazer a exclusão. A exclusão de _“metadados a nível de repositório”_ afetam **todos** os dados já preenchidos e informações em _“itens”_ que já foram criados em todo o repositório. Antes da exclusão do _“metadado”_, recomenda-se que este seja somente desabilitado (até que haja certeza de que a exclusão não implicará na perda de informações). Exclua o _“metadado”_ somente se tiver certeza de que não haverá perdas graves de informação. Consulte [Registro de atividades](/pt-br/activities) para saber mais.
 
@@ -381,24 +381,24 @@ Excluir _“Metadados a nível de Repositório”_:
 
 1. Acesse o _“painel de controle”_ do WordPress;
 
-   ![Acesse o painel de controle](_assets\images\050.png)
+   ![Tela de acesso do WordPress, com os campos de usuário e senha](_assets\images\050.png)
 
 2. Na barra lateral esquerda, clique em _“Tainacan”_;
 
-   ![Acesse o painel de controle](_assets\images\051.png)
+   ![Painel do WordPress com o item Tainacan destacado na barra lateral esquerda](_assets\images\051.png)
 
 3. No cartão da _“coleção”_ que você deseja editar, clique em _“Lista de itens”_;
 
-   ![Acesse o painel de controle](_assets\images\087.png)
+   ![Tela inicial do Tainacan com uma seta para “Lista de itens” no cartão da coleção](_assets\images\087.png)
 
 4. Clique em _“Metadados”_, no menu lateral da _“coleção”_;
 
-   ![Acesse o painel de controle](_assets\images\088.png)
+   ![Lista de itens da coleção com “Metadados” destacado no menu lateral](_assets\images\088.png)
 
 5. Clique no _“ícone lixeira”_ para excluir o _“metadado”_;
 
-   ![Acesse o painel de controle](_assets\images\091.png)
+   ![Metadados da coleção com o ícone de lixeira do metadado Câmera destacado](_assets\images\091.png)
 
 !>**Atenção:** Excluir _“Metadados a nível de coleção”_ afeta as informações de todos os _“itens”_ criados nesta _“coleção”_; Na tela de edição de _“Metadados”_ (a nível de repositório ou a nível de coleção), é possível visualizar os _“metadados já criados”_ (ou herdados) na coluna à esquerda; A exclusão do _“metadado”_ implica, também, na exclusão de seus valores em todos os _“itens”_ aos quais se aplica. Antes da exclusão do _“metadado”_, recomenda-se que este seja somente desabilitado (até que haja certeza de que a exclusão não implicará na perda de informações). Para _“desabilitar um metadado”_, basta clicar no botão ao lado da _“caneta de edição”_.
 
-![Acesse o painel de controle](_assets\images\092.png)
+![Metadados da coleção com a chave de ativar e desativar do metadado Câmera destacada](_assets\images\092.png)
