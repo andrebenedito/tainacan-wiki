@@ -16,8 +16,6 @@ Você pode navegar ou buscar assuntos específicos no menu lateral, seguir um do
 - **Vou instalar e administrar:** veja a [Hospedagem](/pt-br/hosting), faça a [Instalação](/pt-br/instalacao), ajuste as [Configurações](/pt-br/settings-page) e defina as [Permissões e Usuários](/pt-br/users-roles).
 - **Sou desenvolvedor:** comece pela [Wiki de Desenvolvedores](/dev/) e conheça os [Plugins](/pt-br/plugins) e o [Tainacan CLI](/pt-br/tainacan-cli).
 
-**Guias por tipo de acervo (em preparação):** coleções biológicas, museológicas, artísticas e arquivísticas, cada uma com o vocabulário da sua área.
-
 ## Começar
 
 <div class="home-row home-row-even clearfix" style="text-align:center">
