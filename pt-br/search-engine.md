@@ -6,7 +6,9 @@ Por padrão, ao usar a opção de busca textual livre, o WordPress busca somente
 
 Não existe uma poção mágica para resolver esse problema. Em alguns casos, talvez para repositórios menores, uma simples modificação no modo como o WordPress consulta pelos posts, incluindo a relação entre metadados e taxonomias, pode dar aos usuários os resultados que procuram. Em outros casos, gestores dos repositórios talvez queiram utilizar soluções mais sofisticadas como ElasticSearch ou Solr para habilitar uma busca de texto em todo o conteúdo para seus usuários.
 
-Uma abordagem intermediária pode ser a criação de tabelas índice (index tables) e divisão de termos (tokenizing strings). Isso permitiria até ordenar os resultados baseados em relevância. (Existe ao menos um puglin pago no WordPress que faz isso)
+Uma abordagem intermediária pode ser a criação de tabelas índice (index tables) e divisão de termos (tokenizing strings).
+
+A partir da versão 1.5, o próprio Tainacan ordena os resultados da busca textual por relevância, sem depender de outro plugin. Veja [como funciona essa ordenação](/pt-br/search.md#ordenação-por-relevância).
 
 Considerando todas essas opções, noaa abordagem foi filtrar a consulta SQL contruida pelo objeto WordPress WP_Query e incluir as pesquisas nos valores de metadados e taxonomias. Esssa abordagem é a mesma que o plugin "[Search Everything](https://wordpress.org/plugins/search-everything/)" utiliza.
 
