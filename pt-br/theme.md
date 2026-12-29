@@ -44,6 +44,14 @@ Este é o tema padrão do projeto Tainacan e está disponível nos repos oficiai
 
 ![Algumas telas do Tema Tainacan Interface](/_assets/gifs/themes-tainacan-interface-ptbr.gif)
 
+A ordem das seções da página do item é escolhida em **Aparência → Personalizar → Tainacan single item pages → Elementos e layout da página de item**, na opção **"Ordem das seções na tela."**. Há três layouts:
+
+![As três ordens de seções da página do item no tema Tainacan Interface: Documento - Anexos - Metadados, Metadados - Documento - Anexos e Documento - Metadados - Anexos](/_assets/images/tema-tainacan-interface-layouts-ptbr.png)
+
+A mudança aparece na prévia ao lado e vale depois de clicar em "Publicar":
+
+![Personalizar aberto em Elementos e layout da página de item, com a opção Ordem das seções na tela em destaque](/_assets/images/tema-tainacan-interface-ordem-secoes-ptbr.png)
+
 ### Blocksy
 
 O segundo tema mais recomendado que mencionamos aqui não é um tema filho, mas um popular [tema disponível no repositório WordPress](https://br.wordpress.org/themes/blocksy/ ":ignore"). Sua integração com o Tainacan é possível via um plugin, também disponibilizado no [repositório do WordPress](https://br.wordpress.org/plugins/tainacan-blocksy/ ":ignore"). Tendo ambos o plugin e o tema (ou um tema filho deste) ativado, você terá a acesso a uma série de configurações disponíveis no menu Personalizar. Nós cobrimos estas opções em mais detalhes no [post de lançamento do plugin](https://tainacan.org/blog/2021/06/14/integrando-o-tema-blocksy-com-o-tainacan/ ":ignore") e vale a pena dar uma olhada na [página oficial do tema](https://creativethemes.com/blocksy/ ":ignore"). Para mencionar alguns dos seus recursos:
