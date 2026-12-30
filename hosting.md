@@ -14,14 +14,14 @@ On this page we list:
 
 ### WordPress installed
 
-Most essentially, your installation must include [WordPress](https://wordpress.org/ ":ignore"), or at least allow you to install it, with full access to the admin panel. Although Tainacan works with any WordPress version from 4.8 on, we recommend installations with the [most recent version](https://wordpress.org/download/releases/ ":ignore"), above 5.0, to take advantage of every feature, such as the [Gutenberg blocks](/gutenberg-blocks.md). You will need permission to install plugins to activate Tainacan (which, [as mentioned here](/faq.md#what-is-the-difference-between-wpcom-and-wporg), rules out some free plans such as those of [WordPress.com](https://wordpress.com/ ":ignore"));
+Most essentially, your installation must include [WordPress](https://wordpress.org/ ":ignore"), or at least allow you to install it, with full access to the admin panel. Tainacan 1.5.3 requires WordPress 6.5 or higher. We recommend the [most recent version](https://wordpress.org/download/releases/ ":ignore"), to take advantage of every feature, such as the [Gutenberg blocks](/gutenberg-blocks.md). You will need permission to install plugins to activate Tainacan (which, [as mentioned here](/faq.md#what-is-the-difference-between-wpcom-and-wporg), rules out some free plans such as those of [WordPress.com](https://wordpress.com/ ":ignore"));
 
 #### Some server requirements
 
 If your hosting plan includes an installed WordPress, these requirements are most likely already met, but if you are going to install one yourself, make sure you have:
 
 - `Apache` or `Nginx` running;
-- `PHP` version 5.6 or higher;
+- `PHP` version 7.4 or higher;
 - Expected `PHP` modules:
   - `curl`
   - `exif`
